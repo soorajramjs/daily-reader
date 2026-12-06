@@ -23,7 +23,9 @@ function retrieve(question: string, k = 10): Card[] {
   const ws = question
     .toLowerCase()
     .split(/[^a-z0-9₹$%.-]+/)
-    .filter((w) => w.length > 2 && !STOP.has(w));
+    .filter((w) => w.length > 2 && !STOP.has(w))
+    // crude stemming so "squeezed" finds "squeeze" and "categories" finds "category"
+    .map((w) => (w.length >= 7 ? w.slice(0, -3) : w.length >= 5 && w.endsWith("s") ? w.slice(0, -1) : w));
   if (!ws.length) return [];
   return cards
     .filter((c) => c.theme !== "new-products" || /product|launch|app|tool/i.test(question))

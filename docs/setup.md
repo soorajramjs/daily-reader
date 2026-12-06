@@ -11,7 +11,7 @@ npm run dev
 
 Open http://localhost:3000.
 
-`sync.py` reads the email archive from `DR_SOURCE`. The default is the `Digest Tracker` folder in my Readings folder. It only **reads** that folder and never writes there.
+`sync.py` reads the email archive from `DR_SOURCE`. Set it in `.env.local` (see `.env.example`), which is never committed. It only **reads** that folder and never writes there.
 
 ## 2. GitHub and Vercel (once)
 

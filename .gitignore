@@ -46,3 +46,6 @@ next-env.d.ts
 __pycache__/
 data/
 scripts/*.log
+
+.vercel
+.env*

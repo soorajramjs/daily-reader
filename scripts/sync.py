@@ -21,6 +21,7 @@ import sys
 from pathlib import Path
 
 INCLUDE_NOTES = False
+MAX_AI_PER_RUN = 100  # the switchboard key for this app allows 300 calls a day; the rest is left for Ask
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -32,8 +33,11 @@ for _env in (ROOT / ".env.local", ROOT / ".env"):
             if "=" in _ln and not _ln.lstrip().startswith("#"):
                 _k, _v = _ln.split("=", 1)
                 os.environ.setdefault(_k.strip(), _v.strip().strip('"'))
-DEFAULT_SOURCE = r"D:\OneDrive - CavinKare Private Limited\Readings till date\Digest Tracker"
-SOURCE = Path(os.environ.get("DR_SOURCE", DEFAULT_SOURCE))
+
+# Where the email archive lives. Set DR_SOURCE in .env.local (not committed).
+if not os.environ.get("DR_SOURCE"):
+    sys.exit("Set DR_SOURCE in .env.local to the folder holding Archive, Launch Pad and Commodity Watch.")
+SOURCE = Path(os.environ["DR_SOURCE"])
 
 FOLDERS = {"dr": "Archive", "lp": "Launch Pad", "cw": "Commodity Watch"}
 EDITION_NAMES = {"dr": "Daily Reader", "lp": "Launch Pad", "cw": "Commodity Watch"}
@@ -547,12 +551,14 @@ def ai_sharp_lines(cards: list[dict]) -> None:
     else:
         import urllib.request
         todo = [c for c in cards if c["id"] not in cache and c["theme"] != "new-products"]
-        print(f"AI: {len(todo)} new cards to write sharp lines for.")
+        print(f"AI: {len(todo)} cards without a sharp line; doing up to {MAX_AI_PER_RUN} now (newest first).")
+        todo = todo[:MAX_AI_PER_RUN]
         for n, c in enumerate(todo, 1):
             prompt = (
-                "Rewrite this as ONE sharp line for a busy FMCG or product person. Max 22 words. "
-                "Lead with the number if there is one. Use only facts given here; add nothing. "
-                "Plain English, no hype, no emoji.\n\n"
+                "Rewrite this as ONE sharp sentence for a busy FMCG or product person, max 24 words. "
+                "It must name who or what it is about (company, brand, category or market) and include "
+                "the most telling number, if any. Use only facts given here; add nothing. "
+                "Plain English, no hype, no emoji, no quotes. Reply with the sentence only.\n\n"
                 f"Headline: {c['headline']}\nDetail: {c.get('body','')}\nTake: {c.get('take','')}"
             )
             body = json.dumps({"model": "fast", "messages": [{"role": "user", "content": prompt}]}).encode()
