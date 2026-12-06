@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#161615"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#2c2c2a"/>
+  <text x="80" y="128" font-family="Segoe UI, system-ui, sans-serif" font-size="64" font-weight="700" fill="#e9e8e4">Daily Reader</text>
+  <text x="82" y="176" font-family="Segoe UI, system-ui, sans-serif" font-size="24" fill="#9a9993">Sharp insights for FMCG and product people, by day and by theme.</text>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="15" fill="#e9e8e4">
+    <rect x="80" y="214" rx="14" width="150" height="28" fill="none" stroke="#2c2c2a"/><text x="98" y="233">Daily Reader</text>
+    <rect x="240" y="214" rx="14" width="132" height="28" fill="none" stroke="#2c2c2a"/><text x="258" y="233">Launch Pad</text>
+    <rect x="382" y="214" rx="14" width="186" height="28" fill="none" stroke="#2c2c2a"/><text x="400" y="233">Commodity Watch</text>
+  </g>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <line x1="820" y1="70" x2="1120" y2="70" stroke="#e9e8e4" stroke-width="2"/>
+    <text x="820" y="100" font-size="12" fill="#9a9993" letter-spacing="1">COSTS · HYGIENE</text>
+    <text x="820" y="128" font-size="19" font-weight="700" fill="#e9e8e4">Squeeze of +21.5 points</text>
+    <line x1="820" y1="146" x2="1120" y2="146" stroke="#2c2c2a"/>
+    <text x="820" y="174" font-size="12" fill="#9a9993" letter-spacing="1">FMCG · CONSUMER</text>
+    <text x="820" y="202" font-size="19" font-weight="700" fill="#e9e8e4">ITC in talks for Vahdam</text>
+    <line x1="820" y1="220" x2="1120" y2="220" stroke="#2c2c2a"/>
+    <text x="820" y="246" font-size="14" fill="#8ab4e8">2,230 insights · 67 editions</text>
+  </g>
+</svg>

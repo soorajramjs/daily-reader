@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+    <img src="docs/assets/banner-light.svg" alt="Daily Reader: sharp insights for FMCG and product people" width="100%">
+  </picture>
+</p>
 
-## Getting Started
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16-1b1a17?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16">
+  <img src="https://img.shields.io/badge/runs%20on-Vercel%20Hobby-1b1a17?style=flat-square&logo=vercel&logoColor=white" alt="Runs on Vercel Hobby">
+  <img src="https://img.shields.io/badge/AI-optional-2f8a3c?style=flat-square" alt="AI optional">
+  <img src="https://img.shields.io/badge/non--commercial-hobby-6b6b66?style=flat-square" alt="Non-commercial hobby">
+</p>
 
-First, run the development server:
+<p align="center">
+  <b>Three daily emails, turned into one place to read and look things up.</b><br>
+  News, funding, research, search spikes, new products and monthly costs, by day and by theme.
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+<p align="center">
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#what-you-get">What you get</a> ·
+  <a href="#daily-update">Daily update</a> ·
+  <a href="docs/setup.md">Setup guide</a>
+</p>
+
+<br>
+
+## What is this
+
+Every weekday I get three emails: **The Daily Reader** (news, funding, research), **The Launch Pad** (what the world searched, what launched on Product Hunt) and, once a month, **Commodity Watch** (Indian wholesale prices read for FMCG).
+
+Each one is saved as a Markdown file. They were piling up in a folder where nobody, including me, could find anything again.
+
+This site splits every edition into small insight cards, then lets you read them by day, by theme, as one searchable list, or as swipe cards.
+
+## Why
+
+- **Emails are read once.** The useful part of a story on palm oil or quick-commerce margins comes weeks later, when the next one lands. Themes put them side by side.
+- **For people in FMCG and product.** Every card is short, carries its number, and links to the original source.
+- **No money involved.** It's a personal archive I share. No ads, no sign-up, no tracking.
+
+## Caveats
+
+- **The emails are the source.** Cards are cut from my emails and keep their wording. Check the linked article before quoting a number.
+- **My reading notes stay private.** The emails quote my own reading library ("From your notes"). The sync script leaves all of that out.
+- **Formats changed over time.** The early editions used five different layouts. The parser handles all of them, but a few cards from October read rougher.
+- **AI is optional.** Without a switchboard key, the site still works fully. Only the Ask box and the one-line Shorts rewrites stay off.
+
+## How it works
+
+<p align="center"><img src="docs/assets/how-it-works.svg" alt="Emails, then sync.py on my PC, then a GitHub push, then the Vercel site" width="100%"></p>
+
+1. The emails are written and archived as `.md` files (outside this repo).
+2. `scripts/sync.py` reads that folder, splits each edition into cards and writes `content/data.json` and `public/cards.json`.
+3. I push from GitHub Desktop. Vercel rebuilds the static site in about a minute.
+
+## What you get
+
+| | |
+|---|---|
+| **Today** | The latest day's editions, grouped by theme, with a date list on the left |
+| **Days** | Every day, newest first, with a one-line summary of each |
+| **Themes** | One consolidated page per theme across all editions, by month, with sub-filters |
+| **All insights** | Every card in one list: search it, or filter by theme, email and month |
+| **Shorts** | One insight at a time, swipe or arrow keys, shuffled each visit |
+| **Ask** | A question box that answers only from the cards and cites them (needs a switchboard key) |
+| **Full edition** | Every card from a single email, grouped by section |
+| **Dark mode** | Follows your system setting |
+
+<p align="center">
+  <img src="docs/assets/shots/today.png" alt="Today page" width="49%">
+  <img src="docs/assets/shots/theme-costs.png" alt="Costs and commodities theme page" width="49%">
+</p>
+
+## Daily update
+
+```powershell
+python scripts\sync.py
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open GitHub Desktop, commit, and push. A Windows scheduled task can run the sync for you; see [docs/setup.md](docs/setup.md).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Files that matter
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| File | What it does |
+|---|---|
+| `scripts/sync.py` | Reads the email archive, makes cards, optional AI one-liners |
+| `scripts/register-task.ps1` | Sets up the daily Windows task that runs the sync |
+| `content/data.json` | All editions and cards (made by the sync, committed) |
+| `public/cards.json` | Slim copy used by search, Shorts and All insights |
+| `src/app/api/ask/route.ts` | The Ask box: finds matching cards, asks the switchboard |
+| `src/lib/data.ts` | Helpers the pages use to read the data |
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Code: MIT. The card text comes from my own emails and summarises linked public sources. Please link back rather than copying it wholesale.
