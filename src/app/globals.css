@@ -80,6 +80,17 @@ h2.group-h { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; 
 .item blockquote { margin: 4px 0 8px; padding: 2px 0 2px 12px; border-left: 3px solid var(--line); font-style: italic; }
 .item .connects { font-size: 15px; background: var(--soft); border-radius: 6px; padding: 6px 10px; margin: 6px 0; }
 .item .connects span { font-weight: 600; }
+
+/* readings */
+.reading-row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.reading-row .name { font-weight: 600; font-size: 17px; margin-right: 8px; }
+.meta-inline { color: var(--muted); font-size: 14px; }
+.meta-inline b { color: var(--text); font-weight: 600; }
+.sub-h { font-size: 15px; margin: 20px 0 4px; }
+.pointers { margin: 8px 0 0; padding-left: 22px; }
+.pointers li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.pointers li::marker { color: var(--muted); font-size: 13px; }
+.ptext { white-space: pre-line; }
 .more { display: inline-block; margin-top: 10px; font-size: 14px; }
 
 .short-card { background: var(--soft); border-radius: 8px; padding: 14px 16px; margin-bottom: 22px; }

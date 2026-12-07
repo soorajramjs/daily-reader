@@ -339,6 +339,7 @@ def parse_notes(lines: list[str], date: str, ed_id: str) -> list[dict]:
             "tags": tags,
             "source": reading,
             "url": "",
+            "raw_line": " ".join([stripped[i], *block])[:800],  # used only to find the reading; removed before saving
         })
     return cards
 
@@ -686,6 +687,95 @@ def ai_sharp_lines(cards: list[dict]) -> None:
 
 
 # ---------------------------------------------------------------- main
+# ---------------------------------------------------------------- full reading library
+TYPE_LABELS = {
+    "Book summary": "Books",
+    "Industry report": "Reports",
+    "Podcast or talk": "Podcasts & talks",
+    "General notes": "My general notes",
+    "Company notes": "Company notes",
+    "Research paper": "Research papers",
+}
+NAME_PREFIX = re.compile(r"^(?:Book Summary|Full Summary|Summary|Paper)\s*[-~_:]\s*", re.I)
+
+
+def reading_name(file_key: str) -> str:
+    name = Path(file_key).stem
+    name = NAME_PREFIX.sub("", name)
+    name = re.sub(r"\s*\(1\)$", "", name)
+    return name.replace("_", " ").strip()
+
+
+def export_library() -> None:
+    """Every reading in my library (LIBRARY_STORE = the tagged store), in my exact words."""
+    store_path = os.environ.get("LIBRARY_STORE")
+    if not store_path or not Path(store_path).exists():
+        print("Library skipped: set LIBRARY_STORE in .env.local to the library's store.json.")
+        return
+    files = json.loads(Path(store_path).read_text(encoding="utf-8"))["files"]
+    out = []
+    for key, f in files.items():
+        name = reading_name(key)
+        kind = "Research paper" if key.startswith("Research Papers/") else f.get("type", "")
+        pointers = []
+        for p in f.get("pointers", []):
+            text = (p.get("text") or "").strip()
+            if len(text) < 4:
+                continue
+            if re.match(r"^(?:Book\s+)?(?:Full\s+)?Summary\s*[:~-]", text, re.I) and len(text) < 90:
+                continue  # the file's own title line
+            pointers.append({"t": text, "s": (p.get("section") or "").strip(), "g": p.get("tags", [])[:6]})
+        if not pointers:
+            continue
+        tags: dict[str, int] = {}
+        for p in pointers:
+            for t in p["g"]:
+                tags[t] = tags.get(t, 0) + 1
+        top = [t for t, _ in sorted(tags.items(), key=lambda x: -x[1])[:8]]
+        out.append({"name": name, "kind": TYPE_LABELS.get(kind, kind or "Other"), "added": f.get("modified", ""),
+                    "tags": top, "pointers": pointers})
+    out.sort(key=lambda r: (-len(r["pointers"]), r["name"].lower()))
+    (CONTENT / "library.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Wrote content/library.json: {len(out)} readings, {sum(len(r['pointers']) for r in out)} notes.")
+
+
+def link_notes_to_library(cards: list[dict]) -> None:
+    """Point each emailed note at the library reading it came from, by name."""
+    import difflib
+
+    store_path = os.environ.get("LIBRARY_STORE")
+    if not store_path or not Path(store_path).exists():
+        return
+    names = [reading_name(k) for k in json.loads(Path(store_path).read_text(encoding="utf-8"))["files"]]
+    key = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+    keyed = {key(n): n for n in names if key(n)}
+
+    def best(text: str) -> str | None:
+        k = key(text)
+        if not k:
+            return None
+        if k in keyed:
+            return keyed[k]
+        close = difflib.get_close_matches(k, keyed.keys(), n=1, cutoff=0.82)
+        if close:
+            return keyed[close[0]]
+        # the reading's name written somewhere in the text (e.g. a paper title with its own brackets)
+        found = [n for kk, n in keyed.items() if len(kk) >= 8 and kk in k]
+        return max(found, key=len) if found else None
+
+    for c in cards:
+        if c["theme"] != "my-notes":
+            continue
+        name = best(c["source"]) or best(" ".join([c["source"], *c.get("tags", []), c.get("raw_line", "")]))
+        if name:
+            c["source"] = c["section"] = name
+
+
+def drop_private_fields(cards: list[dict]) -> None:
+    for c in cards:
+        c.pop("raw_line", None)
+
+
 def collect() -> tuple[list[dict], list[dict]]:
     editions, cards = [], []
     for kind, folder in FOLDERS.items():
@@ -722,6 +812,8 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     args = set(sys.argv[1:])
     editions, cards = collect()
+    link_notes_to_library(cards)
+    drop_private_fields(cards)
     if "--check" in args:
         for e in sorted(editions, key=lambda e: e["id"]):
             print(f"{e['id']:<24} {e['count']:>4} cards   {e['file']}")
@@ -750,6 +842,7 @@ def main() -> None:
     pub.mkdir(exist_ok=True)
     (pub / "cards.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Wrote content/data.json: {len(editions)} editions, {len(cards)} cards. Newest: {editions[0]['date'] if editions else '-'}")
+    export_library()
     # Check every card against its source file; problems go to the log (see scripts/verify.py).
     try:
         import verify

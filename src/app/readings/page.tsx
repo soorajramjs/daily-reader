@@ -1,35 +1,28 @@
-import Link from "next/link";
-import { readings, shortDate } from "@/lib/data";
+import { readings, READING_KINDS } from "@/lib/data";
+import ReadingsFilter from "./ReadingsFilter";
 
 export const metadata = { title: "More of own readings" };
 
 export default function ReadingsPage() {
   const all = readings();
-  const total = all.reduce((n, r) => n + r.notes.length, 0);
+  const total = all.reduce((n, r) => n + r.pointers.length, 0);
+  const rows = all.map((r) => ({
+    slug: r.slug,
+    name: r.name,
+    kind: r.kind,
+    count: r.pointers.length || r.notes.length,
+    emailed: r.notes.length,
+    tags: r.tags.slice(0, 5),
+  }));
   return (
     <div className="page narrow">
       <h1>More of own readings</h1>
       <p className="lede">
-        The books, reports, talks and papers behind the &ldquo;From my notes&rdquo; section: {total} notes from{" "}
-        {all.length} readings, each in my own words. Pick a reading to see every note from it.
+        My whole reading library: {all.length} books, reports, talks and papers, with {total.toLocaleString("en-IN")}{" "}
+        notes in my own words. The ones marked &ldquo;in the Daily Reader&rdquo; have also appeared in an email, with
+        what they mean.
       </p>
-      {all.map((r) => (
-        <div key={r.slug} className="theme-row">
-          <h2>
-            <Link href={`/readings/${r.slug}`}>{r.name}</Link>{" "}
-            <span>
-              · {r.notes.length} {r.notes.length === 1 ? "note" : "notes"}
-            </span>
-          </h2>
-          {r.tags.length > 0 && <div className="note">{r.tags.slice(0, 5).join(" · ")}</div>}
-          <ul>
-            {r.notes.slice(0, 3).map((c) => (
-              <li key={c.id}>{c.headline}</li>
-            ))}
-          </ul>
-          <div className="src">Last shared {shortDate(r.last)}</div>
-        </div>
-      ))}
+      <ReadingsFilter rows={rows} kinds={READING_KINDS} />
     </div>
   );
 }

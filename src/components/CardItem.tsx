@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Card, THEMES, TYPE_NAME, shortDate, slugify } from "@/lib/data";
+import { Card, THEMES, TYPE_NAME, shortDate, readingSlugFor } from "@/lib/data";
 
 export default function CardItem({
   card,
@@ -84,7 +84,7 @@ function NoteItem({ card, showDate, showReading }: { card: Card; showDate: boole
       <div className="src">
         {showReading && card.source && (
           <>
-            From <Link href={`/readings/${slugify(card.source)}`}>{card.source}</Link>
+            From <Link href={`/readings/${readingSlugFor(card.source)}`}>{card.source}</Link>
           </>
         )}
         {card.tags && card.tags.length > 0 && <> · {card.tags.slice(0, 3).join(", ")}</>}

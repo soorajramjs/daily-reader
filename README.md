@@ -64,7 +64,7 @@ This site splits every edition into small insight cards, then lets you read them
 | **Themes** | One consolidated page per theme across all editions, by month, with sub-filters |
 | **All insights** | Every card in one list: search it, or filter by theme, email and month |
 | **Shorts** | One insight at a time, swipe or arrow keys, shuffled each visit |
-| **More of own readings** | Every reading behind the notes, with all its notes on one page |
+| **More of own readings** | My whole reading library: 121 books, reports, talks and papers, every note in my own words |
 | **Ask** | A question box that answers only from the cards and cites them (needs a switchboard key) |
 | **Full edition** | Every card from a single email, grouped by section |
 | **Dark mode** | Follows your system setting |

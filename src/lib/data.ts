@@ -1,4 +1,5 @@
 import raw from "../../content/data.json";
+import libraryRaw from "../../content/library.json";
 
 export type EditionType = "dr" | "lp" | "cw";
 
@@ -115,23 +116,74 @@ export const slugify = (s: string) =>
     .replace(/^-+|-+$/g, "")
     .slice(0, 80);
 
-export type Reading = { slug: string; name: string; notes: Card[]; tags: string[]; last: string };
+export type Pointer = { t: string; s: string; g: string[] };
+type LibReading = { name: string; kind: string; added: string; tags: string[]; pointers: Pointer[] };
+const library = libraryRaw as unknown as LibReading[];
 
-/** Every reading quoted in "From your notes", with its notes, newest first. */
+export type Reading = {
+  slug: string;
+  name: string;
+  kind: string;
+  tags: string[];
+  pointers: Pointer[]; // everything I wrote in this reading
+  notes: Card[]; // the ones already sent in the Daily Reader, with what they mean
+  last: string; // last time it featured in an email
+};
+
+const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+function matchLibrary(source: string): LibReading | undefined {
+  const k = key(source);
+  if (!k) return undefined;
+  return (
+    library.find((r) => key(r.name) === k) ??
+    library.find((r) => {
+      const rk = key(r.name);
+      return rk.startsWith(k.slice(0, 18)) || k.startsWith(rk.slice(0, 18));
+    })
+  );
+}
+
+let cached: Reading[] | null = null;
+/** Every reading in my library, plus any reading quoted in an email that isn't in the library. */
 export function readings(): Reading[] {
+  if (cached) return cached;
   const m = new Map<string, Reading>();
+  for (const r of library) {
+    const slug = slugify(r.name);
+    const prev = m.get(slug);
+    if (prev) {
+      // same reading saved twice (e.g. "X" and "X (1)"): merge, without repeating identical notes
+      const seen = new Set(prev.pointers.map((p) => p.t));
+      prev.pointers = [...prev.pointers, ...r.pointers.filter((p) => !seen.has(p.t))];
+      continue;
+    }
+    m.set(slug, { slug, name: r.name, kind: r.kind, tags: r.tags, pointers: r.pointers, notes: [], last: "" });
+  }
   for (const c of cards) {
     if (c.theme !== "my-notes") continue;
-    const name = c.source || "Other notes";
-    const slug = slugify(name) || "other-notes";
-    if (!m.has(slug)) m.set(slug, { slug, name, notes: [], tags: [], last: c.date });
+    const lib = matchLibrary(c.source);
+    const slug = lib ? slugify(lib.name) : slugify(c.source || "Other notes");
+    if (!m.has(slug))
+      m.set(slug, { slug, name: c.source || "Other notes", kind: "Other", tags: [], pointers: [], notes: [], last: "" });
     const r = m.get(slug)!;
     r.notes.push(c);
     for (const t of c.tags ?? []) if (!r.tags.includes(t)) r.tags.push(t);
     if (c.date > r.last) r.last = c.date;
   }
-  return [...m.values()].sort((a, b) => b.notes.length - a.notes.length || a.name.localeCompare(b.name));
+  cached = [...m.values()].sort(
+    (a, b) => b.pointers.length + b.notes.length - (a.pointers.length + a.notes.length) || a.name.localeCompare(b.name),
+  );
+  return cached;
 }
+
+/** The reading page a note's source links to. */
+export function readingSlugFor(source: string): string {
+  const lib = matchLibrary(source);
+  return slugify(lib ? lib.name : source);
+}
+
+export const READING_KINDS = ["Books", "Reports", "Podcasts & talks", "Research papers", "My general notes", "Company notes", "Other"];
 
 export function shortsPool(): Card[] {
   return cards.filter((c) => c.theme !== "new-products" && (c.sharp || c.figure || c.theme === "costs"));
