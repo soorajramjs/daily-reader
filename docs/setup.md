@@ -60,7 +60,7 @@ Both parts go through my [inference-switchboard](../../inference-switchboard), u
 
 ## 5. Private notes
 
-The emails quote my reading library ("From your notes", "Connects to your notes"). `sync.py` drops all of it by default (`INCLUDE_NOTES = False` at the top). Only change that if I decide to publish them.
+The emails quote my reading library ("From your notes", "Connects to your notes"). They are published (`INCLUDE_NOTES = True` at the top of `sync.py`). Set it to `False` to drop them again.
 
 ## 6. Checks
 

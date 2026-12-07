@@ -20,7 +20,7 @@ import re
 import sys
 from pathlib import Path
 
-INCLUDE_NOTES = False
+INCLUDE_NOTES = True  # "From your notes" + "Connects to your notes" are published
 MAX_AI_PER_RUN = 100  # the switchboard key for this app allows 300 calls a day; the rest is left for Ask
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,6 +48,7 @@ THEMES = {
     "ads-launches": "Ads & Brand Launches",
     "costs": "Costs & Commodities",
     "funding": "Funding",
+    "my-notes": "From My Notes",
     "research": "Research",
     "search-spikes": "What People Search",
     "new-products": "New Products",
@@ -162,7 +163,7 @@ def split_sections(lines: list[str]) -> dict[str, list[str]]:
     return out
 
 
-LIST_ITEM_RE = re.compile(r"^(?:-\s*)?\*\*(?!Connects)(.+?)\*\*\s*(?::|·|—|–|-)\s*(.+)$")
+LIST_ITEM_RE = re.compile(r"^(?:-\s*)?\*\*(?!Connects)(.+?)\*\*\s*(?::|·|—|–|-|\.)\s*(.+)$")
 
 
 def is_anchor(s: str) -> bool:
@@ -238,6 +239,106 @@ def parse_news(lines: list[str], date: str, ed_id: str) -> list[dict]:
             "body": " ".join(b for b in body if b),
             "source": clean(it["source"]),
             "url": it["url"],
+            "connects": tidy_connects(" ".join(connects)),
+        })
+    return cards
+
+
+def tidy_connects(text: str) -> str:
+    text = re.sub(r"^(?:-\s*)?Connects(?: to your notes)?\s*:\s*", "", text, flags=re.I).strip()
+    text = re.sub(r"\s+\.\s", ". ", text)
+    return text
+
+
+NOTE_HEAD_RE = re.compile(r"^(?:#+\s*)?(?:\*\*)?(\d{1,2})\.\s+(.+)$")
+READING_RE = re.compile(r"^\*?\(?\s*(Full Summary|Summary|Paper|Report|Book)\s*[-:~_]?\s*(.+?)\)?\*?$", re.I)
+
+
+def reading_and_tags(text: str) -> tuple[str, list[str]]:
+    m = READING_RE.match(text.strip().strip("*").strip())
+    body = (m.group(2) if m else text).strip().rstrip(")*").strip()
+    parts = [clean(p) for p in body.split(" · ") if clean(p)]
+    if not parts:
+        return "", []
+    reading = re.sub(r"^(?:Full Summary|Summary)\s*[-:~_]?\s*", "", parts[0]).strip()
+    return reading, parts[1:]
+
+
+def parse_notes(lines: list[str], date: str, ed_id: str) -> list[dict]:
+    """'From your notes': the quote exactly as written, its reading, what it means, why it matters."""
+    stripped = [norm(l) for l in lines]
+    cand = [i for i, s in enumerate(stripped) if NOTE_HEAD_RE.match(s)]
+    # Keep only headings in the edition's own style, numbered 1, 2, 3... (skips lists inside a note).
+    style = lambda s: "#" if s.startswith("#") else ("*" if s.startswith("**") else "")
+    heads, want = [], 1
+    first_style = style(stripped[cand[0]]) if cand else ""
+    for i in cand:
+        if style(stripped[i]) == first_style and int(NOTE_HEAD_RE.match(stripped[i]).group(1)) == want:
+            heads.append(i)
+            want += 1
+    cards = []
+    for n, i in enumerate(heads):
+        end = heads[n + 1] if n + 1 < len(heads) else len(stripped)
+        head = NOTE_HEAD_RE.match(stripped[i]).group(2)
+        block = [s for s in stripped[i + 1:end] if s and s not in ("~", "---")]
+        reading, tags, quote_lines = "", [], []
+        take = ""
+        title = head
+        # one-line forms: **Title** — ==quote== *(Summary: X · tags)*   or   **Title**: *"quote"* (Source)
+        one = re.match(r"^\*\*(.+?)\*\*\s*(?:—|:|–)\s*(.+)$", head)
+        if one:
+            title, rest = one.group(1), one.group(2)
+            groups = list(re.finditer(r"\*?\(([^()]+)\)\*?", rest))
+            pm = groups[-1] if groups else None
+            if pm:
+                reading, tags = reading_and_tags(pm.group(1))
+                after = clean(rest[pm.end():]).lstrip(". ").strip()
+                rest = rest[: pm.start()]
+                if after and not take:
+                    take = after
+            quote_lines.append(rest)
+        meaning = ""
+        text_after: list[str] = []
+        for s in block:
+            c = s.lstrip("-").strip()
+            plain = clean(c)
+            if not reading and READING_RE.match(c.strip("*").strip()):
+                reading, tags = reading_and_tags(c)
+                continue
+            if (not reading and quote_lines and not one and not s.startswith(">")
+                    and plain.count(" · ") >= 1 and not text_after and len(plain) < 160):
+                reading, tags = reading_and_tags(plain)
+                continue
+            if re.match(r"^\*{0,2}what it means", plain, re.I) or text_after:
+                text_after.append(plain)
+                continue
+            if re.match(r"^\*{0,2}(why it matters|my take)", plain, re.I):
+                text_after.append(plain)
+                continue
+            if not one:
+                quote_lines.append(c)
+        joined = " ".join(text_after)
+        joined = re.sub(r"\s*\(my take\)\s*", " ", joined)
+        mm = re.search(r"What it means\s*:?\s*(.+?)(?=\s*(?:Why it matters|My take)\b|$)", joined, re.I)
+        tm = re.search(r"(?:Why it matters|My take)\s*:?\s*(.+)$", joined, re.I)
+        meaning = mm.group(1).strip(" :") if mm else ""
+        take = tm.group(1).strip(" :") if tm else take
+        quote = clean(" ".join(q.lstrip(">").strip() for q in quote_lines))
+        quote = quote.strip(' *"“”')
+        title = clean(title).strip("*").strip()
+        if not title or not quote:
+            continue
+        cards.append({
+            "id": card_id(ed_id, "note", title),
+            "theme": "my-notes",
+            "section": reading or "My notes",
+            "headline": title,
+            "body": quote,
+            "meaning": meaning,
+            "take": take,
+            "tags": tags,
+            "source": reading,
+            "url": "",
         })
     return cards
 
@@ -362,6 +463,8 @@ def parse_daily_reader(path: Path) -> tuple[dict, list[dict]]:
     cards += parse_news(sec.get("news", []), date, ed_id)
     cards += parse_funding(sec.get("funding", []), date, ed_id)
     cards += parse_research(sec.get("research", []), date, ed_id)
+    if INCLUDE_NOTES:
+        cards += parse_notes(sec.get("notes", []), date, ed_id)
     edition = {
         "id": ed_id, "type": "dr", "name": EDITION_NAMES["dr"], "date": date,
         "title": subject_line(lines) or "The Daily Reader",
@@ -554,7 +657,7 @@ def ai_sharp_lines(cards: list[dict]) -> None:
         print("AI skipped: set SWITCHBOARD_URL and SWITCHBOARD_KEY (see .env.example).")
     else:
         import urllib.request
-        todo = [c for c in cards if c["id"] not in cache and c["theme"] != "new-products"]
+        todo = [c for c in cards if c["id"] not in cache and c["theme"] not in ("new-products", "my-notes")]
         print(f"AI: {len(todo)} cards without a sharp line; doing up to {MAX_AI_PER_RUN} now (newest first).")
         todo = todo[:MAX_AI_PER_RUN]
         for n, c in enumerate(todo, 1):
@@ -615,6 +718,8 @@ def collect() -> tuple[list[dict], list[dict]]:
 
 
 def main() -> None:
+    # The scheduled task writes to a log file; keep ₹ and other symbols from crashing it.
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     args = set(sys.argv[1:])
     editions, cards = collect()
     if "--check" in args:
@@ -638,12 +743,19 @@ def main() -> None:
     (CONTENT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     slim = [{"id": c["id"], "d": c["date"], "t": c["theme"], "e": c["edition"], "y": c["type"],
              "h": c["headline"], "b": c.get("body", "")[:400], "s": c.get("source", ""), "u": c.get("url", ""),
-             "x": c.get("sharp", ""), "k": c.get("take", "")[:300], "f": c.get("figure", ""), "c": c.get("section", "")}
+             "x": c.get("sharp", ""), "k": c.get("take", "")[:300], "f": c.get("figure", ""), "c": c.get("section", ""),
+             "m": c.get("meaning", "")[:300], "n": c.get("connects", "")[:300]}
             for c in cards]
     pub = ROOT / "public"
     pub.mkdir(exist_ok=True)
     (pub / "cards.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Wrote content/data.json: {len(editions)} editions, {len(cards)} cards. Newest: {editions[0]['date'] if editions else '-'}")
+    # Check every card against its source file; problems go to the log (see scripts/verify.py).
+    try:
+        import verify
+        verify.main()
+    except Exception as e:  # never block the sync on the checker
+        print(f"Verify skipped: {e}")
 
 
 if __name__ == "__main__":

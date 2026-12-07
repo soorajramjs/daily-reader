@@ -31,7 +31,7 @@ function retrieve(question: string, k = 10): Card[] {
     .filter((c) => c.theme !== "new-products" || /product|launch|app|tool/i.test(question))
     .map((c) => {
       const head = c.headline.toLowerCase();
-      const hay = `${c.headline} ${c.body} ${c.take ?? ""} ${c.section} ${c.source}`.toLowerCase();
+      const hay = `${c.headline} ${c.body} ${c.take ?? ""} ${c.meaning ?? ""} ${c.section} ${c.source}`.toLowerCase();
       let score = 0;
       for (const w of ws) {
         if (head.includes(w)) score += 3;
@@ -70,7 +70,7 @@ export async function POST(req: Request) {
   const context = found
     .map(
       (c, i) =>
-        `[${i + 1}] ${c.date} · ${TYPE_NAME[c.type]} · ${THEMES[c.theme]}\n${c.headline}\n${c.body}${c.take ? `\nWhy it matters: ${c.take}` : ""}`,
+        `[${i + 1}] ${c.date} · ${TYPE_NAME[c.type]} · ${THEMES[c.theme]}\n${c.headline}\n${c.theme === "my-notes" ? `Note from "${c.source}": ` : ""}${c.body}${c.meaning ? `\nWhat it means: ${c.meaning}` : ""}${c.take ? `\nWhy it matters: ${c.take}` : ""}`,
     )
     .join("\n\n");
 

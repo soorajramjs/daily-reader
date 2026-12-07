@@ -77,6 +77,9 @@ h2.group-h { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; 
 .item .take { color: var(--muted); font-size: 15px; }
 .item .take span { font-weight: 600; color: var(--text); }
 .src { font-size: 13px; color: var(--muted); }
+.item blockquote { margin: 4px 0 8px; padding: 2px 0 2px 12px; border-left: 3px solid var(--line); font-style: italic; }
+.item .connects { font-size: 15px; background: var(--soft); border-radius: 6px; padding: 6px 10px; margin: 6px 0; }
+.item .connects span { font-weight: 600; }
 .more { display: inline-block; margin-top: 10px; font-size: 14px; }
 
 .short-card { background: var(--soft); border-radius: 8px; padding: 14px 16px; margin-bottom: 22px; }

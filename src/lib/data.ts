@@ -16,6 +16,9 @@ export type Card = {
   figure?: string;
   take?: string;
   sharp?: string;
+  meaning?: string;
+  connects?: string;
+  tags?: string[];
 };
 
 export type Edition = {
@@ -102,6 +105,32 @@ export function pickFor(seed: string, pool: Card[]): Card | undefined {
   let h = 0;
   for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return pool[h % pool.length];
+}
+
+export const slugify = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80);
+
+export type Reading = { slug: string; name: string; notes: Card[]; tags: string[]; last: string };
+
+/** Every reading quoted in "From your notes", with its notes, newest first. */
+export function readings(): Reading[] {
+  const m = new Map<string, Reading>();
+  for (const c of cards) {
+    if (c.theme !== "my-notes") continue;
+    const name = c.source || "Other notes";
+    const slug = slugify(name) || "other-notes";
+    if (!m.has(slug)) m.set(slug, { slug, name, notes: [], tags: [], last: c.date });
+    const r = m.get(slug)!;
+    r.notes.push(c);
+    for (const t of c.tags ?? []) if (!r.tags.includes(t)) r.tags.push(t);
+    if (c.date > r.last) r.last = c.date;
+  }
+  return [...m.values()].sort((a, b) => b.notes.length - a.notes.length || a.name.localeCompare(b.name));
 }
 
 export function shortsPool(): Card[] {

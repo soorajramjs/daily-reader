@@ -12,7 +12,9 @@ export type Slim = {
   x: string; // sharp line (AI)
   k: string; // why it matters
   f: string; // figure
-  c: string; // section
+  c: string; // section (for notes: the reading)
+  m: string; // what it means (notes)
+  n: string; // connects to my notes (news)
 };
 
 let cache: Promise<Slim[]> | null = null;
@@ -30,6 +32,7 @@ export const THEME_NAMES: Record<string, string> = {
   research: "Research",
   "search-spikes": "What People Search",
   "new-products": "New Products",
+  "my-notes": "From My Notes",
 };
 
 export const TYPE_NAMES = { dr: "Daily Reader", lp: "Launch Pad", cw: "Commodity Watch" } as const;

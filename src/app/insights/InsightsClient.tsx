@@ -44,7 +44,7 @@ export default function InsightsClient() {
     if (ws.length) {
       list = list
         .map((c) => {
-          const hay = `${c.h} ${c.b} ${c.s} ${c.c} ${c.k}`.toLowerCase();
+          const hay = `${c.h} ${c.b} ${c.s} ${c.c} ${c.k} ${c.m} ${c.n}`.toLowerCase();
           const head = c.h.toLowerCase();
           let score = 0;
           for (const w of ws) {
@@ -126,14 +126,24 @@ export default function InsightsClient() {
               c.h
             )}
           </h3>
-          {c.b && <p>{c.b}</p>}
+          {c.b && (c.t === "my-notes" ? <blockquote>{c.b}</blockquote> : <p>{c.b}</p>)}
+          {c.m && (
+            <p>
+              <b>What it means:</b> {c.m}
+            </p>
+          )}
           {c.k && (
             <p className="take">
               <span>Why it matters:</span> {c.k}
             </p>
           )}
+          {c.n && (
+            <p className="connects">
+              <span>Connects to my notes:</span> {c.n}
+            </p>
+          )}
           <div className="src">
-            {c.s ? `${c.s} · ` : ""}
+            {c.s ? `${c.t === "my-notes" ? "From " : ""}${c.s} · ` : ""}
             <Link href={`/day/${c.d}`}>
               {niceDate(c.d)}, {TYPE_NAMES[c.y]}
             </Link>

@@ -43,7 +43,7 @@ This site splits every edition into small insight cards, then lets you read them
 ## Caveats
 
 - **The emails are the source.** Cards are cut from my emails and keep their wording. Check the linked article before quoting a number.
-- **My reading notes stay private.** The emails quote my own reading library ("From your notes"). The sync script leaves all of that out.
+- **My reading notes are included.** "From my notes" quotes my own reading library word for word, with what each note means. They are my pointers from books, reports and talks, not the works themselves.
 - **Formats changed over time.** The early editions used five different layouts. The parser handles all of them, but a few cards from October read rougher.
 - **AI is optional.** Without a switchboard key, the site still works fully. Only the Ask box and the one-line Shorts rewrites stay off.
 
@@ -64,6 +64,7 @@ This site splits every edition into small insight cards, then lets you read them
 | **Themes** | One consolidated page per theme across all editions, by month, with sub-filters |
 | **All insights** | Every card in one list: search it, or filter by theme, email and month |
 | **Shorts** | One insight at a time, swipe or arrow keys, shuffled each visit |
+| **More of own readings** | Every reading behind the notes, with all its notes on one page |
 | **Ask** | A question box that answers only from the cards and cites them (needs a switchboard key) |
 | **Full edition** | Every card from a single email, grouped by section |
 | **Dark mode** | Follows your system setting |

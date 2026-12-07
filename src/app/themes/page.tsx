@@ -12,6 +12,7 @@ const BLURB: Record<string, string> = {
   research: "Peer-reviewed papers on consumers, marketing and AI, in plain English.",
   "search-spikes": "What people searched for across India and 12 other markets, and why.",
   "new-products": "Featured Product Hunt launches, grouped by kind.",
+  "my-notes": "Notes from my own reading library, exactly as I wrote them, with what each means. See More of own readings.",
 };
 
 export default function ThemesPage() {

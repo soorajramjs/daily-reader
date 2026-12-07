@@ -10,7 +10,7 @@
     <rect x="290" y="60" width="210" height="96" rx="8" fill="#f6f5f2" stroke="#e6e4df"/>
     <text x="306" y="88" font-weight="700">sync.py (my PC)</text>
     <text x="306" y="112" font-size="13" fill="#6b6b66">splits each edition into</text>
-    <text x="306" y="130" font-size="13" fill="#6b6b66">cards, drops private notes</text>
+    <text x="306" y="130" font-size="13" fill="#6b6b66">cards, keeps my notes</text>
 
     <rect x="580" y="60" width="200" height="96" rx="8" fill="#f6f5f2" stroke="#e6e4df"/>
     <text x="596" y="88" font-weight="700">GitHub push</text>

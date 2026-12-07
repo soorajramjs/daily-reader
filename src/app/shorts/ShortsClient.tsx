@@ -88,8 +88,17 @@ export default function ShortsClient() {
               {THEME_NAMES[c.t]}
               {c.c && c.c !== THEME_NAMES[c.t] ? ` · ${c.c}` : ""}
             </div>
-            <div className="line">{c.x || c.h}</div>
-            {!c.x && c.b && <p className="detail">{c.b.length > 260 ? c.b.slice(0, 257).trimEnd() + "…" : c.b}</p>}
+            <div className="line">{c.t === "my-notes" ? c.h : c.x || c.h}</div>
+            {c.t === "my-notes" ? (
+              <>
+                <p className="detail">
+                  <i>&ldquo;{c.b.length > 260 ? c.b.slice(0, 257).trimEnd() + "…" : c.b}&rdquo;</i>
+                </p>
+                {c.m && <p className="detail">{c.m}</p>}
+              </>
+            ) : (
+              !c.x && c.b && <p className="detail">{c.b.length > 260 ? c.b.slice(0, 257).trimEnd() + "…" : c.b}</p>
+            )}
             {c.k && (
               <p className="detail note">
                 <b>Why it matters:</b> {c.k}
@@ -97,7 +106,7 @@ export default function ShortsClient() {
             )}
           </div>
           <div className="src">
-            {c.s ? `${c.s} · ` : ""}
+            {c.s ? `${c.t === "my-notes" ? "From " : ""}${c.s} · ` : ""}
             <Link href={`/day/${c.d}`}>
               {TYPE_NAMES[c.y]}, {niceDate(c.d)}
             </Link>
