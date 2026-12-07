@@ -215,10 +215,14 @@ def parse_news(lines: list[str], date: str, ed_id: str) -> list[dict]:
 
     for it in items:
         body: list[str] = [clean(it["lead"])] if it.get("lead") else []
-        for s in stripped[it["start"]:it["end"]]:
+        connects: list[str] = []
+        block = stripped[it["start"]:it["end"]]
+        for n, s in enumerate(block):
             if not s or s in ("~", "---"):
                 continue
-            if not INCLUDE_NOTES and mentions_notes(s):
+            if mentions_notes(s):
+                if INCLUDE_NOTES:
+                    connects = [clean(x) for x in block[n:] if x and x not in ("~", "---")]
                 break
             if s.startswith(("Five stories", "Three stories", "Consolidated edition", "Up to five")):
                 continue
