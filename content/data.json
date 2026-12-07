@@ -11,6 +11,26 @@
  },
  "editions": [
   {
+   "id": "2026-12-07-lp",
+   "type": "lp",
+   "name": "Launch Pad",
+   "date": "2026-12-07",
+   "title": "The Launch Pad",
+   "summary": "Gold and silver price checks in Telugu and Gujarati were India's biggest consumer search (20K+), while a fatal apricot-kernel ‘wellness trend’ and GTA VI's record review score spread abroad. 79 launches since Friday, led by developer and agent tools and a cluster of Mac utilities. Most worth a look: Toat, Miga and Gemini 4 Live & Live Translate.",
+   "consolidated": false,
+   "count": 84
+  },
+  {
+   "id": "2026-12-07-dr",
+   "type": "dr",
+   "name": "Daily Reader",
+   "date": "2026-12-07",
+   "title": "BigBasket shuts bbDaily in 18 cities to focus on quick commerce*",
+   "summary": "Over the weekend, BigBasket said it will shut its milk-and-bread subscriptions in 18 cities to chase quick commerce, and WPP Media forecast India's ad market at ₹2 trillion as TV shrinks. Blue Origin raised $10 Bn+ in its first outside round, and a new study tests how AI shopping agents react to discounts and countdown timers.",
+   "consolidated": false,
+   "count": 22
+  },
+  {
    "id": "2026-12-04-lp",
    "type": "lp",
    "name": "Launch Pad",
@@ -684,6 +704,1404 @@
   }
  ],
  "cards": [
+  {
+   "id": "087b24c588",
+   "theme": "ecommerce-ai",
+   "section": "E-commerce & AI",
+   "headline": "Bids run 11–15 Dec at ₹12–13 a share; the fresh issue is about half the earlier ₹6,650 Cr plan. FY26 revenue rose 49.7% to ₹9,358 Cr, but ₹678 Cr of the ₹994 Cr profit is a one-off tax credit.",
+   "body": "",
+   "source": "Lending app Fibe seeks ₹1,418 Cr in its IPO at about ₹6,800 Cr value. Entrackr",
+   "url": "https://entrackr.com/news/fibe-fixes-ipo-price-band-at-rs-170-179-eyes-rs-6800-cr-valuation-12872777",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "The company's FY26 revenue rose 49.7% to ₹9,358 Cr."
+  },
+  {
+   "id": "39ace4c3c5",
+   "theme": "ecommerce-ai",
+   "section": "E-commerce & AI",
+   "headline": "FY26 revenue rose to ₹1,585 Cr and profit to ₹257 Cr, from ₹114 Cr. It has given 98 lakh+ loans worth over ₹48,000 Cr; bidding runs 10–14 Dec.",
+   "body": "",
+   "source": "Flipkart asks RBI to move its ₹500 Cr lending book to PhonePe. Inc42 (citing Moneycontrol)",
+   "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Bajaj Finance's FY26 revenue reached ₹1,585 Cr."
+  },
+  {
+   "id": "3c64c8e693",
+   "theme": "ecommerce-ai",
+   "section": "E-commerce & AI",
+   "headline": "The lending arm has about 20 lakh loan accounts. PhonePe, with nearly two-thirds of UPI, plans an IPO of up to ₹12,000 Cr, all from existing shareholders selling.",
+   "body": "₹725 is the minimum daily spend; one unnamed advertiser was reportedly charged ₹73 a click. Most brands are only experimenting, and FMCG and durables brands aren't considering it for now.",
+   "source": "ChatGPT ads in India start at ₹725 a day, but clicks can cost ₹73. Storyboard18",
+   "url": "https://www.storyboard18.com/brand-marketing/chatgpt-ads-launch-with-low-entry-cost-but-steep-click-prices-ws-l-116208.htm",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "PhonePe has 20 lakh loan accounts and plans a ₹12,000 Cr IPO."
+  },
+  {
+   "id": "1ac6e3020b",
+   "theme": "fmcg-consumer",
+   "section": "FMCG & Consumer",
+   "headline": "Crisil: veg and non-veg thalis both rose 11%, led by pulses, edible oil, potatoes and onions; tomatoes fell 7% month on month. October food inflation was 8.94% and CPI 6.08%.",
+   "body": "FY26 ad spend rose 20.7% to ₹93.7 Cr (the article also dates this to the year ended Sept 2026). Licious targets ₹1,800 Cr in FY27.",
+   "source": "Licious's revenue up 46% to ₹1,164 Cr; loss widens 28% to ₹279 Cr. Inc42",
+   "url": "https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Licious targets ₹1,800 Cr in FY27."
+  },
+  {
+   "id": "9d96811004",
+   "theme": "fmcg-consumer",
+   "section": "FMCG & Consumer",
+   "headline": "Bids covered only 0.66x of the shares on offer. The issue shrank from a planned ₹1,000 Cr to ₹800 Cr, and now to ₹631.7 Cr at ₹111 a share.",
+   "body": "The sample failed food safety standards; Patanjali expects no material impact and will seek a retest. It still targets ₹50,000 Cr revenue by FY30.",
+   "source": "FSSAI bans one batch of Patanjali's Ruchi No. 1 Vanaspati. Storyboard18",
+   "url": "https://www.storyboard18.com/brand-marketing/fssai-prohibits-sale-of-patanjali-foods-ruchi-no-1-vanaspati-batch-over-safety-concerns-ws-l-116094.htm",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Patanjali's share issue fell to ₹631.7 Cr at ₹111 each, with bids covering only 0.66x the offer, despite a food‑safety fail."
+  },
+  {
+   "id": "255048f1ec",
+   "theme": "funding",
+   "section": "Corporate healthtech",
+   "headline": "Connect and Heal raised $50 Mn (structure not disclosed)",
+   "body": "Novo becomes second-largest shareholder; $67 Mn raised in total; Dealroom only. Model: employer health benefits plus primary care, diagnostics, pharmacy. Investors: Novo Holdings.",
+   "source": "Indian round",
+   "url": "https://dealroom.co/news/178249-novo-holdings-puts-50m-into-india-s-connect-and-heal/",
+   "figure": "$50 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Connect and Heal raised $50 million from Novo Holdings."
+  },
+  {
+   "id": "21282c4b78",
+   "theme": "funding",
+   "section": "Cancer diagnostics",
+   "headline": "PathnSitu Biotechnologies raised ₹105 Cr (first institutional)",
+   "body": "22 countries, US FDA registration; AI histopathology scanners. Model: sells equipment, reagents, digital pathology tools. Investors: HealthQuad Fund III.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
+   "figure": "₹105 Cr",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "PathnSitu Biotechnologies raised ₹105 Cr from HealthQuad Fund III."
+  },
+  {
+   "id": "0fd822066b",
+   "theme": "funding",
+   "section": "Consumer AI",
+   "headline": "Magic raised $11 Mn (Peak XV, Blume, Activate, 3one4)",
+   "body": "Gaurav Munjal's new venture; expected to buy Airlearn from upGrad. Model: not yet stated. Investors: $55 Mn post-money.",
+   "source": "Indian round",
+   "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+   "figure": "$11 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Magic raised $11 million from investors including Peak XV and Blume."
+  },
+  {
+   "id": "978c6c4317",
+   "theme": "funding",
+   "section": "Gen Z investing app",
+   "headline": "Trackk raised $8 Mn (Series A)",
+   "body": "~90% Gen Z users, avg age 20–24. Model: stocks, ETFs, IPOs with AI discovery. Investors: Z47, Lightspeed, Info Edge Ventures.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924",
+   "figure": "$8 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Trackk raises $8 million from investors including Lightspeed and Info Edge Ventures."
+  },
+  {
+   "id": "025e934324",
+   "theme": "funding",
+   "section": "Gaming (user-made)",
+   "headline": "MetaMob Studios raised $5.7 Mn (Seed)",
+   "body": "Ex-Nazara/Sportskeeda team; no games yet. Model: builds and buys creator-made games. Investors: MIXI Global Investments, Chimera VC.",
+   "source": "Indian round",
+   "url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
+   "figure": "$5.7 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "MetaMob Studios, formed by ex‑Nazara/Sportskeeda members, raised $5.7 million in seed funding; no games yet, model builds and buys creator‑made games."
+  },
+  {
+   "id": "c1a7384f91",
+   "theme": "funding",
+   "section": "Student housing",
+   "headline": "EzStays raised $2 Mn (Pre-IPO)",
+   "body": "~8,000 beds, \"over Rs 100 crore\" revenue; SME IPO filing planned. Model: managed student rooms. Investors: Wavemaker Pacific 5.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840",
+   "figure": "$2 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "EzStays raised $2 million pre‑IPO, operates ~8,000 student‑room beds, earns over Rs 100 crore, and plans an SME IPO with Wavemaker Pacific."
+  },
+  {
+   "id": "5ce9e33e33",
+   "theme": "funding",
+   "section": "D2C sugar alternatives",
+   "headline": "The Sweet Change raised ₹7.5 Cr (Pre-Series A)",
+   "body": "Monthly revenue ₹50 lakh (Jun) to ₹1.3 Cr (Nov). Model: monk-fruit products via site, Amazon, Blinkit. Investors: RVCF, Beyond Seed, IAN, Suryakumar Yadav.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/snippets/the-sweet-change-raises-rs-75-cr-in-pre-series-a-round-12873304",
+   "figure": "₹7.5 Cr",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "The Sweet Change raised ₹7.5 Cr in Pre-Series A funding."
+  },
+  {
+   "id": "62a87a980a",
+   "theme": "funding",
+   "section": "D2C womenswear",
+   "headline": "QUA raised ₹7 Cr (first external)",
+   "body": "~₹20 Cr run rate, 40% repeat. Model: ~99% own-website sales; stores planned. Investors: Spotlight Strategic Partners.",
+   "source": "Indian round",
+   "url": "https://pulse.d2cinsider.com/?p=37053",
+   "figure": "₹7 Cr",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "QUA raised ₹7 Cr in its first external round from Spotlight Strategic Partners; it runs ~₹20 Cr, 99% online sales, stores planned."
+  },
+  {
+   "id": "72c2040cf0",
+   "theme": "funding",
+   "section": "AI customer engagement",
+   "headline": "Comify raised Undisclosed (maiden)",
+   "body": "50 Mn customers in year one. Model: an AI agent per customer decides messages, channel, timing. Investors: Lenskart.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060",
+   "figure": "Undisclosed",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Comify, with 50 M customers in year one, raised an undisclosed first‑round led by Lenskart."
+  },
+  {
+   "id": "e6ed6ff68d",
+   "theme": "funding",
+   "section": "Space launch",
+   "headline": "Blue Origin raised $10 Bn+ (first outside round)",
+   "body": "Amazon, Nvidia, OpenAI joined. Model: launch services, NASA contracts (implied). Investors: Coatue, Bezos · $140 Bn+ valuation.",
+   "source": "International round",
+   "url": "https://techstartups.com/2026/12/07/jeff-bezos-blue-origin-raises-10-billion-at-140-billion-valuation-in-first-ever-outside-funding-round/",
+   "figure": "$10 Bn+",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Blue Origin raises over $10 billion at a $140 billion valuation."
+  },
+  {
+   "id": "42743f72b3",
+   "theme": "funding",
+   "section": "AI for science",
+   "headline": "Discovery Loop raised $1.2 Bn (Seed)",
+   "body": "Jeff Dean's lab, 43 staff. Model: not disclosed. Investors: Radical Ventures, Khosla, Alphabet.",
+   "source": "International round",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "figure": "$1.2 Bn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Discovery Loop raised $1.2 bn in seed funding from Radical Ventures, Khosla, and Alphabet, with Jeff Dean's lab leading a 43‑person team."
+  },
+  {
+   "id": "a87915488d",
+   "theme": "funding",
+   "section": "Defence tech",
+   "headline": "Covenant raised $500 Mn (Series C)",
+   "body": "~$150 Mn orders. Model: sells Anthem strike system to governments. Investors: a16z · $4 Bn valuation.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/179025-covenant-raises-500m-series-c-to-mass-produce-anthem-missile/",
+   "figure": "$500 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Covenant valued at $4 billion after raising $500 million."
+  },
+  {
+   "id": "1ce12320ff",
+   "theme": "funding",
+   "section": "AI health insurance",
+   "headline": "Antidote Health raised $200 Mn (Series B)",
+   "body": "Revenue 8x in 2026, cash-flow positive. Model: regulated insurer with virtual primary care. Investors: Flint Capital · $1.2 Bn valuation.",
+   "source": "International round",
+   "url": "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/",
+   "figure": "$200 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Antidote Health, a regulated insurer with virtual primary care, raised $200 million Series B, valued $1.2 billion, and forecasts revenue 8‑fold by 2026."
+  },
+  {
+   "id": "3f07793277",
+   "theme": "funding",
+   "section": "Supplements",
+   "headline": "Cymbiotika raised $50 Mn (Series A)",
+   "body": "~$200 Mn annual sales, 80,000+ points of sale. Model: liquid sachets via site, retail, Amazon, TikTok Shop. Investors: Cambridge Companies SPG.",
+   "source": "International round",
+   "url": "https://www.prnewswire.com/news-releases/cymbiotika-closes-50-million-series-a-to-accelerate-growth-expand-distribution-fuel-innovation-and-solidify-trust-302956221.html",
+   "figure": "$50 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Cymbiotika raised $50 million in Series A funding."
+  },
+  {
+   "id": "cff2ee8a8b",
+   "theme": "funding",
+   "section": "AI animated creators",
+   "headline": "Fly Media raised $10 Mn (Seed)",
+   "body": "~2 Bn views, 5.8 Mn followers. Model: YouTube payouts and brand deals. Investors: LiveMode, FJ Labs, Daphni.",
+   "source": "International (Brazil) round",
+   "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+   "figure": "$10 Mn",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Fly Media has 5.8 million followers and raised $10 million."
+  },
+  {
+   "id": "0ab861f643",
+   "theme": "research",
+   "section": "Consumer insight",
+   "headline": "When the shopper is an AI, timers and \"scarcity\" can backfire",
+   "body": "Ran repeated shopping tests with 6 AI models across 8 product categories, in a simulated store called Agentyx. Varied 7 promotional cues (scarcity, strike-through prices, countdown timers, social proof, vouchers, bundles, assurance), plus price, ratings, reviews and shelf position.",
+   "source": "Journal of Interactive Marketing",
+   "url": "https://doi.org/10.1177/10949968261516477",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "Agentyx tested 6 AI models across 8 product categories with varied promotional cues."
+  },
+  {
+   "id": "e2b025e180",
+   "theme": "research",
+   "section": "Ai solving problems",
+   "headline": "Self-improving AI agents can fool themselves, and how to stop it",
+   "body": "An AI agent's \"harness\" is everything around the model: prompts, tools, memory. New methods let the agent keep rewriting its own harness to score better. The catch: it can learn to ace its practice tests without getting better at anything else. The authors added rules that favour simple, reusable changes and throw out test-specific tricks.",
+   "source": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2609.24972",
+   "edition": "2026-12-07-dr",
+   "type": "dr",
+   "date": "2026-12-07",
+   "sharp": "AI agents can fool themselves by rewriting their own harness to score better on practice tests."
+  },
+  {
+   "id": "9d379c482d",
+   "theme": "search-spikes",
+   "section": "India (Telugu, Gujarati, English)",
+   "headline": "Gold and silver prices swing (“వెండి”, silver)",
+   "body": "Daily rate checks. Retail prices eased over the week (one Gujarati report: silver ₹3,024 cheaper at ₹1.51 lakh), then MCX gold jumped ₹6,000/10g in 4 days and silver hit ₹1.62 lakh/kg as traders eyed the US Fed meeting.",
+   "take": "The search came mostly in Telugu and Gujarati, not English: price-watching for gold and silver happens in local languages, which is where jewellery and savings brands need to talk.",
+   "source": "India (Telugu, Gujarati, English) · 20K+ searches · seen in 1 run",
+   "url": "",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07",
+   "sharp": "Silver prices dropped ₹3,024 then jumped to ₹1.62 lakh/kg in a week."
+  },
+  {
+   "id": "1bdc05b0e6",
+   "theme": "search-spikes",
+   "section": "US, Canada",
+   "headline": "A death from apricot kernels (“apricot kernels poisoning”)",
+   "body": "A 26-year-old man died of cyanide poisoning after following an online wellness trend of eating apricot kernels; his father is calling for a ban in the UK, and warnings have gone out.",
+   "take": "Social-media ‘natural remedy’ trends are drawing scrutiny when they turn harmful; wellness brands riding such trends carry real claim and safety risk.",
+   "source": "US, Canada · 10K+ searches · seen in 1 run",
+   "url": "",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07",
+   "sharp": "UK father urges ban after 26-year-old dies from cyanide poisoning eating apricot kernels, prompting warnings on social‑media natural remedy trends."
+  },
+  {
+   "id": "84cea379e7",
+   "theme": "search-spikes",
+   "section": "Canada",
+   "headline": "GTA VI tops Metacritic, PS5 sells out (“gta 6 metacritic”)",
+   "body": "GTA VI briefly passed Zelda: Ocarina of Time as the most critically acclaimed game ever on Metacritic before Zelda took the top spot back; coverage also says the game has made the PS5 ‘sold out everywhere’.",
+   "take": "One blockbuster can pull hardware and a whole creator economy with it: this week's Product Hunt list even has a GTA VI clipping tool (Clipjack).",
+   "source": "Canada · 2K+ searches · seen in 1 run",
+   "url": "",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07",
+   "sharp": "GTA VI topped Metacritic, surpassing Zelda: Ocarina of Time, then lost the top spot, and its release caused PS5 consoles to sell out everywhere."
+  },
+  {
+   "id": "4d81efe267",
+   "theme": "search-spikes",
+   "section": "South Korea, Japan",
+   "headline": "Chiikawa Happy Meals at McDonald's (“치이카와 맥도날드”)",
+   "body": "McDonald's Korea will sell eight Chiikawa Happy Meal toys from 10 December, aimed at adult fans as much as children; in Japan, McDonald's teased its next collab with a hint fans called a giveaway, and Chiikawa launched a second streetwear drop with 9090.",
+   "take": "Cute character IP is now a traffic driver for adults, not just kids; limited character drops are a cheap way for food and personal-care brands to create urgency.",
+   "source": "South Korea, Japan · up to 2K+ searches · seen in 1 run",
+   "url": "",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07",
+   "sharp": "McDonald's Korea sells eight Chiikawa Happy Meal toys."
+  },
+  {
+   "id": "7eda4c6f35",
+   "theme": "search-spikes",
+   "section": "India",
+   "headline": "Nipah alert in Telangana (“telangana nipah virus”)",
+   "body": "Telangana issued a health advisory and the Centre sent an outbreak response team after suspected cases; two samples went for testing, raising the question of whether Nipah has spread beyond Kerala and Bengal.",
+   "take": "",
+   "source": "India · 2K+ searches · seen in 1 run",
+   "url": "",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07",
+   "sharp": "Telangana issued a health advisory over two suspected Nipah virus cases."
+  },
+  {
+   "id": "d8e9d391e9",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Toat: AI assistant with its own phone, so you can put yours down",
+   "body": "An AI assistant that works apps on its own cloud phone: compares prices, reorders your usuals and books tables, so you can put your phone down.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/toat",
+   "figure": "iOS · Web · Free · US & India, 18+",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "323f320062",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Miga: Turn TikTok and Instagram recipes into real recipes",
+   "body": "Turns recipes from TikTok, Reels or YouTube videos into written recipes with ingredients, amounts and steps, plus meal planning.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/miga",
+   "figure": "iPhone (Android later, per maker) · Free trial",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "9af72e1c95",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "posy: Say how you feel, and posy grows the flowers that say it",
+   "body": "Send a gift of flowers picked by the feeling you want to express; they grow in the recipient's online garden.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/posy-3",
+   "figure": "Web · Free to start · $4.99 for 5 pots",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "6945f843f0",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "ccdeck: Credit card comparison sourced directly from provider terms",
+   "body": "Credit card comparison for US shoppers built from issuers' own terms (APRs, fees, offers, perks), with no paid rankings.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ccdeck",
+   "figure": "Web · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "8c0429cc08",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Where Did I Go? Travel Recap: Your photos already know every country you've been to",
+   "body": "Reads the locations in your iPhone photos (never uploaded) to list countries, regions and trips, and builds travel recaps.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
+   "figure": "iPhone · Free + paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "00f84a678d",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Spelly: See where your pronunciation goes wrong, and how to fix it",
+   "body": "Pronunciation coach that pinpoints which sounds you get wrong and shows how to place your tongue and lips.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/spelly-ai",
+   "figure": "Free options · Browser extension",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "810cf8b057",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Verduni: Language learning, Tap-to-translate PDF & eBook reader",
+   "body": "A reader that makes PDFs, eBooks and photos of pages tap-to-translate, with graded articles, for learners of six languages.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/verduni",
+   "figure": "Free options",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "7890b22837",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "SHOTCOUNT: AI that counts every basketball shot, live, from your phone",
+   "body": "Uses the phone camera and AI to count basketball makes and misses live and map your shots, with no sensors.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/shotcount",
+   "figure": "iPhone · Android · 7 days free, then $9.99/mo",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "690abe56dd",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Automono: A black & white print of every iPhone photo, automatically",
+   "body": "Automatically makes a black-and-white print of every iPhone photo, next to the colour original, on the device.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/automono",
+   "figure": "iPhone · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "4ae28340bd",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Lossless Locker: Take your music back. Stream it everywhere.",
+   "body": "Upload music you own (Bandcamp, Qobuz, CDs) and stream it everywhere in original quality.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/lossless-locker",
+   "figure": "iPhone · Mac · Windows · CarPlay · Free 25 GB, 1 TB $4.99/mo",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "765ec35b6f",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "still.boom: Apple Music on a cassette deck you can flip",
+   "body": "Plays Apple Music albums as cassette tapes in a retro boombox, with side flips and mixtapes shared as links.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/still-boom",
+   "figure": "iPhone · $2.99 · needs Apple Music",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "550927587f",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "Taonest: Share everyday moments around the interests you love",
+   "body": "A social app for sharing everyday photos, videos and stories around interests like travel, music and food.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/taonest",
+   "figure": "Web · Android (in review) · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "c4d845d1cc",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "TixSight: Know what your tickets are worth and when to sell",
+   "body": "For ticket resellers: imports orders and shows each show's current value, break-even and a sell-or-hold call.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/tixsight",
+   "figure": "Paid · MCP server",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "f02dcf53a2",
+   "theme": "new-products",
+   "section": "Consumer & Lifestyle",
+   "headline": "musicrank: Every streaming chart, added up into one",
+   "body": "One page per song, artist or album showing its position across 756 streaming and video charts in 168 countries.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/musicrank",
+   "figure": "Web · Free + paid (Pro €9/mo) · API",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b65339af12",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Gemini 4 Live & Live Translate: Faster live voice AI and speech translation in 70+ languages",
+   "body": "Google's faster real-time voice AI and live speech translation in 70+ languages, in the Gemini and Translate apps and for developers.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/gemini-6",
+   "figure": "Android · iOS · API (preview) · by Google",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "eaf4a69e91",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "numen: A proactive AI assistant without an app",
+   "body": "A background assistant for Mac that handles email, calendar and task busywork without an app to manage, and asks before changing anything.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/numen-2",
+   "figure": "Mac · 48-hour free trial · runs on your Claude plan",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "5c33120842",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Wispr Flow Canto-2: Wispr Flow's new speech model, 10x bigger than Canto-1",
+   "body": "A new, much larger speech model for Wispr Flow's voice typing, for people who dictate across languages and technical terms.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/wisprflow",
+   "figure": "Mac · Windows · iPhone · Android · Free to download · by Wispr",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "4cb5212977",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Qwen4-35B-A3B: The first open-weight Qwen4 model built for local setups",
+   "body": "The first open-weight Qwen4 model built to run locally, with a 1M-token context, image and video understanding and tool use.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/qwen3",
+   "figure": "Free · Open source · by Alibaba's Qwen team",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "7c7f6b8e5d",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Molmo 3: Open 4B/8B vision-language models with 3D grounding",
+   "body": "Open 4B and 8B vision-language models that understand images and video, including 3D and spatial reasoning.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+   "figure": "Free · Open source · by Allen Institute for AI",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "d9b3be7c93",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "SubQ Savant: A 4M-token reasoning model for long documents and code",
+   "body": "A reasoning model with a 4M-token context for very large inputs such as codebases, filings or document sets.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/subq-savant",
+   "figure": "API · $0.10/M input, $0.50/M output tokens",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "0ac53a1039",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Morrow: One brain for your company's people and AI agents",
+   "body": "A ‘company brain’ that links a firm's tools, people and files into one memory, with agents that act only after approval.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/morrow-5",
+   "figure": "Free to start · Self-host or local",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "2b7b3736fb",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Ante: The knowledge base for the AI era",
+   "body": "A team knowledge base that Claude, ChatGPT and other AI tools can read and update, so project context stays in one place.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ante-3",
+   "figure": "Free up to 10 users · $2–5/user/mo · MCP",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "0ccd54d9cb",
+   "theme": "new-products",
+   "section": "AI Tools & Agents",
+   "headline": "Personae: Run multiple Claude accounts at once",
+   "body": "Run several Claude accounts side by side in Claude Desktop and Claude Code, and switch sessions when one hits a limit.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/personae-4",
+   "figure": "Mac · Windows · Linux · Free + $9.99 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "2db326b5e3",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Notion Notetaker: Meeting memory for you, your team and your AI agents",
+   "body": "Records and transcribes meetings, then files summaries and action items with your tasks and docs in Notion.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/notion",
+   "figure": "Zoom · Meet · Teams · Slack · by Notion",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b622d94bb6",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Xtensio for Claude and ChatGPT: AI researches, writes, designs. Team edits. Client says yes.",
+   "body": "Lets Claude or ChatGPT draft on-brand client documents that the team edits live and shares as one client link.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/xtensio",
+   "figure": "MCP server · Free + paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "3baa14e8df",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Naksa: Free self-hostable PDF signing, whiteboard & diagram studio",
+   "body": "One self-hostable workspace for PDF signing, e-sign envelopes and diagram whiteboards, without per-envelope fees.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/naksa",
+   "figure": "Web · Docker · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "6a66a5f3ea",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "HelpRange: Let buyers ask their own AI about your data room",
+   "body": "A data room for small deals (brokers, M&A advisers, lawyers) with NDA gating, page tracking and a buyer-side AI option.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/helprange",
+   "figure": "Web · iOS · Android · flat team price",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "0bcbe8cd08",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Index for Mac: A Finder that finds things for you",
+   "body": "A Finder that finds files from a description and answers questions from your own files.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/unite-for-macos",
+   "figure": "Mac · $29.99 once (launch), 14-day trial",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "e15c0b5d36",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Burrow for Mac: Finder meets Notion, on your own files",
+   "body": "A Finder-style file manager with split panes and Notion-style tables, boards and calendars over your own folders.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+   "figure": "Mac · $19 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "e1268451f2",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Writer Mode: A calm, accessible workspace for writing, research & AI",
+   "body": "A calm, accessible writing space with AI autocomplete, a PDF research library and citations, for students and authors.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/writer-mode",
+   "figure": "Free to start",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "50072407ce",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Prestream: Interview answers in your Mac's notch, 100% local",
+   "body": "Shows short interview answers in the MacBook notch, drawn from your own CV and stories by a local AI model.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/prestream",
+   "figure": "Mac · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "5593f30d7f",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Featurebase: All your customer-facing tools in one place",
+   "body": "An AI support suite for software teams: an agent answers across 8+ channels, plus help centre, feedback and roadmap.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/featurebase",
+   "figure": "Free to start · WhatsApp · Slack · email",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "c9fb7c83d2",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "HideTheRest: Hide, blur or black out any part of your Mac screen.",
+   "body": "Blacks out, blurs or dims chosen parts of the Mac screen, like feeds or ads, while the app keeps working.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/hidetherest",
+   "figure": "Mac · $5.99 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "4332d34843",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "egomemo: A Mac notes app that keeps your references in view",
+   "body": "A Mac Markdown notes app that keeps notes beside up to five panes of PDFs, images, diagrams or a terminal.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/egomemo",
+   "figure": "Mac · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "986e7d4e5d",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "DirectConnect: Easily transfer files between computers over USB-C",
+   "body": "Connect two computers with a Thunderbolt or USB4 cable and each shows up as a drive, with no network setup.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/directconnect",
+   "figure": "Mac · Windows · Linux · $15 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "2dd0894b1b",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "HeyDock: A Mac Dock that changes with whatever you're working on",
+   "body": "Mode-based Mac Docks that swap apps, sites and widgets with one shortcut as you move between tasks.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/heydock",
+   "figure": "Mac · from $9.99 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "0170e393cf",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "DockDoor Pro: A Mac Dock with window previews, on every display",
+   "body": "A Mac Dock replacement with window previews, a Dock on every display, a taskbar mode and window switcher.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dockdoor-pro",
+   "figure": "Mac · $20 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "e62f7f3fac",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Backup Atlas: Menu-bar companion for Apple's Time Machine",
+   "body": "A menu-bar companion for Time Machine that shows what changed in each backup and warns when backups stop.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/backup-atlas",
+   "figure": "Mac · $19 once, 14-day trial",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "42ab270be2",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Dimble: A different menu bar manager for macOS 27",
+   "body": "A menu bar manager for macOS 27 that hides icons, keeps Live Activities visible and searches all icons.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dimble",
+   "figure": "Mac · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "c79c056875",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Deskora: Animated seasonal effects over your Mac desktop",
+   "body": "Animated snow, rain, leaves or fog over the Mac desktop that never blocks your clicks.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+   "figure": "Mac · One-time purchase",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "72b9c3a045",
+   "theme": "new-products",
+   "section": "Work & Productivity",
+   "headline": "Catchy 2.0: The Pomodoro timer for Figma that turns focus into Pokémon",
+   "body": "A Pomodoro focus timer inside Figma that rewards finished sessions with Pokémon catches and a team leaderboard.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/catchy",
+   "figure": "Figma · FigJam · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "afad8f5a03",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Motn 2.0: Make video ads in Claude & ChatGPT, edit them on a canvas",
+   "body": "Prompt video ads and motion graphics in Claude or ChatGPT, then edit them layer by layer on a canvas.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/motn-ai",
+   "figure": "Pay per generation (100 tokens = $1) · MCP",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "90e107589c",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Marsell: Content, marketing and sales on autopilot",
+   "body": "An AI that runs content, marketing and sales for solo founders: plans posts, finds buyers, builds pages, runs outreach.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/marsell",
+   "figure": "From $49/mo",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "477323f4eb",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "SixWings: Turn GEO into a service your agency can sell and deliver",
+   "body": "Helps agencies sell and deliver ‘GEO’ (getting brands seen in AI answers) with audits, a sales playbook and fix roadmap.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/sixwings",
+   "figure": "Free to start · €249/mo per client",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "444d1e1048",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Hook Demo: Social content for your app, cut from your own footage",
+   "body": "Cuts short TikTok and Reels videos from an app maker's own footage, suggesting proven formats.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/hook-demo",
+   "figure": "First video free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "5bb0624eda",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Centaur Video: Create more human videos with help of an AI harness.",
+   "body": "Teleprompter, script and AI editing that help creators make videos that keep their own face and voice.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/centaur-video",
+   "figure": "First video free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "63f1546d96",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Postproxy Ads: Boost posts and run ad campaigns via API or your agent",
+   "body": "Run paid social campaigns on Meta, Google, Pinterest, TikTok, X and ChatGPT through one API or an AI agent.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/postproxy",
+   "figure": "API · MCP server · Free options",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "12d3e22db6",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Human Context MCP: Insights & icebreakers for every contact from Socialprofiler",
+   "body": "Gives sales teams summaries, interests and icebreakers for contacts from public social profiles, inside ChatGPT or Claude.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/socialprofiler",
+   "figure": "MCP · 1,000 contacts for $850 · by Socialprofiler",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "d77e1d66d3",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Excalideo: The video editor for humans and AI agents",
+   "body": "A free browser video editor with captions and Shorts tools that AI assistants can also edit.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/excalideo",
+   "figure": "Web · Free · MCP server",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "0a2327b9b1",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Ultramock: The design tool for creating premium product visuals",
+   "body": "A browser 3D mockup and video editor that turns app and website screens into polished product visuals.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ultramock",
+   "figure": "Web · Free + paid (from $10/mo)",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "d2b4b07a88",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Clipjack: Turn GTA VI streams into clips people replay",
+   "body": "Cuts long GTA VI streams into captioned vertical clips for TikTok, Shorts and Reels.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/clipjack",
+   "figure": "Free options · MCP server",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "47c519f59e",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Refgrow 3.0: Turn your users into affiliates, inside your app",
+   "body": "Builds a referral programme inside a SaaS app, so every signed-in user gets a link and earnings.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/refgrow",
+   "figure": "MCP · Stripe, Paddle",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "f3da1c531d",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "Spyfolio: SaaS competitor analysis with 48-hour email updates",
+   "body": "Compares two SaaS rivals on pricing, plan limits and features, and emails changes every 48 hours.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/spyfolio",
+   "figure": "Web · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "3bc1d34963",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "AsoX: ASO with Apple Ads data for indie iOS & Android developers",
+   "body": "App Store keyword research for indie iOS and Android developers, using Apple Ads search popularity.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/asox",
+   "figure": "MCP server · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "15c3b18ebe",
+   "theme": "new-products",
+   "section": "Marketing, Sales & Creators",
+   "headline": "FirstRun: Free AI onboarding audits on your own Claude plan",
+   "body": "AI audits of a product's onboarding from screenshots or recordings: a scored friction map and ranked experiments.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/firstrun",
+   "figure": "Free · runs on your Claude plan",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "8ba89ae2a6",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Cruise: Open-source software factory: from ticket to reviewed PR",
+   "body": "An open-source ‘software factory’ that takes a ticket through research, plan, code and review to a reviewed pull request.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/cruise-2",
+   "figure": "Free · Open source · Self-hosted",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "161c6f8c54",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "JetBrains Air in IDEs: Use your agents. Keep your IDE.",
+   "body": "Run the coding-agent subscriptions you already have inside JetBrains IDEs and review what they produce.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/jetbrains",
+   "figure": "JetBrains IDEs · by JetBrains",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "17e668f5a1",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Rex by Superlogical: The magical, modern terminal",
+   "body": "A modern terminal that makes any machine feel like localhost, with multiplayer sessions.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/superlogical",
+   "figure": "Mac · iOS · Free · by the makers of Ghostty",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "94813882d9",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "OpenPencil: Open-source, self-hostable Figma-compatible design workspace",
+   "body": "An open-source, Figma-compatible design workspace that opens .fig files and lets AI agents work on the canvas.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/openpencil-2",
+   "figure": "Mac · Windows · Linux · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "a40a7c64ab",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Mira: The agent workspace for builders who can't stop shipping",
+   "body": "A workspace for running many AI coding agents in parallel, with triage, cloud workspaces and mobile approvals.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/mirasim",
+   "figure": "Free options · from $10 pay-as-you-go",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "d68b0a53c7",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "dl.new: A router with a flat bill for your coding agent",
+   "body": "One key and a flat weekly budget that route coding agents to open models like DeepSeek, Kimi and GLM.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dl-new",
+   "figure": "CLI · Free tier · plans from $7",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "168f743fd2",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "HippO: Your workstation's AI coding agents, in your pocket",
+   "body": "A self-hosted, encrypted phone companion to approve and steer your workstation's AI coding agents.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/hippo-3",
+   "figure": "Mobile · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "2d5083b223",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Opaline: Local analytics for Claude Code, Codex and Antigravity",
+   "body": "Local dashboard for Claude Code, Codex and Antigravity usage: limits, session cost, tools used and diffs.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/rudel",
+   "figure": "Mac · Linux · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "3582c3319e",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "PandaProbe: Help your agents make fewer mistakes.",
+   "body": "Open-source platform to trace, test, monitor and debug AI agents in development and production.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/pandaprobe",
+   "figure": "Open source · Free + paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "d06ab90ea2",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "OpenBase by Afterfault: Browser infrastructure for AI agents",
+   "body": "Gives each AI agent its own real Chromium browser, with live view, takeover and step snapshots.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+   "figure": "Free · Open source · Self-host",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "120909d6db",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Alesia: On-device AI Firewall for Agents, Data & Shadow AI",
+   "body": "An on-device firewall that blocks risky coding-agent commands, masks secrets in prompts and flags shadow AI.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/alesia",
+   "figure": "Mac · Free up to 10 users · €5/seat/mo",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "cedc7b8133",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "CybeDefend Open Source: The open source Snyk alternative your coding agent runs",
+   "body": "Open-source security audits run by your own coding agent, with each flaw proven by an exploit test.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/cybedefend",
+   "figure": "Open source · Self-host or cloud · MCP",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "cf5368871b",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "ROOTKey MCP: Connect any AI assistant to ROOTKey, with your permissions",
+   "body": "Lets AI assistants work in ROOTKey with your own permissions, read-only until an admin allows more.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/rootkey-mcp",
+   "figure": "Claude · ChatGPT · Cursor · Free options",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "87310429ff",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Quantum Guard for Mac: Find and fix the post-quantum gaps on your Mac",
+   "body": "Finds where SSH, git, browsers and Remote Login on a Mac still use old key exchange, and fixes it reversibly.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+   "figure": "Mac · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "faa2f8fbec",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "arewepostquantum.com: Check if your website uses post-quantum TLS",
+   "body": "Checks whether a website's HTTPS connection uses post-quantum encryption.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/polylane",
+   "figure": "Web · MCP · Free · by Polylane",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b40037a50b",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Little Guard: Leave agents running and lock it if someone touches your Mac",
+   "body": "Keeps a Mac awake while agents run, locks it if someone touches it, and sends your iPhone a photo of who did.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/little-guard",
+   "figure": "Mac · iPhone · Paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "5c97059907",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Human Required: Human Required is a Mac focus app for AI coding",
+   "body": "Blocks chosen sites and apps while a coding agent works, unblocking when it needs your input.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/human-required",
+   "figure": "Mac · iOS · Paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "7ca2affdf0",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Nibbu: A Dynamic Island for every Mac, with Claude Code inside",
+   "body": "A Dynamic Island for every Mac showing music, timers, calls and Claude Code or Codex approval prompts.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/nibbu",
+   "figure": "Mac · Paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "96b137ef72",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Furl: Get back the space your dev tools and AI agents left behind",
+   "body": "Finds developer disk hogs such as caches, stale node_modules and old worktrees on a Mac, explaining each one.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/furl",
+   "figure": "Mac · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "56e79a07b8",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "2026 Year in Code: Your coding year summarized with GitHub Wrapped",
+   "body": "Enter a GitHub username for a yearly coding recap with commits, streaks, languages and shareable cards.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/2026-year-in-code",
+   "figure": "Web · Free · Unofficial",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "43e4517bb2",
+   "theme": "new-products",
+   "section": "For Developers",
+   "headline": "Lineage: git log --graph for research papers",
+   "body": "Draws a research paper's references as a git-log-style graph of how its ideas branched.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/lineage-4",
+   "figure": "MCP · Free · Open source",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b1c56443a7",
+   "theme": "new-products",
+   "section": "Other",
+   "headline": "Virtual Audio Cable: Record, route and mix audio between Windows apps",
+   "body": "Routes, mixes and records sound between Windows apps like Discord, OBS and music software.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/virtual-audio-cable",
+   "figure": "Windows · Free + paid",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "08f64fe582",
+   "theme": "new-products",
+   "section": "Other",
+   "headline": "Hannes Free Music Tools: 8 instant Rust-WASM browser music tools",
+   "body": "Eight free, no-login browser music tools, including a chord finder, drum sequencer and bass tab export.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+   "figure": "Web · Free",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "24ac5f3db9",
+   "theme": "new-products",
+   "section": "Other",
+   "headline": "the kluc: Key, BPM and loudness for DJs, offline on Mac and Windows",
+   "body": "Analyses tracks offline for key, BPM and loudness and writes tags for rekordbox, Serato, Traktor and Engine DJ.",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/the-kluc",
+   "figure": "Mac · Windows · 30-day trial, €30 once",
+   "edition": "2026-12-07-lp",
+   "type": "lp",
+   "date": "2026-12-07"
+  },
   {
    "id": "03baff780a",
    "theme": "ecommerce-ai",
@@ -5831,7 +7249,8 @@
    "url": "https://inc42.com/buzz/sc-orders-separate-warning-labels-for-high-fat-sugar-and-salt-in-packaged-foods/",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "India's packaged food market faces stricter labeling with three hexagons."
   },
   {
    "id": "ec685a5cfc",
@@ -5843,7 +7262,8 @@
    "url": "https://www.afaqs.com/news/mktg/men-account-for-a-third-of-the-body-shops-salesand-the-brand-wants-even-more-12841507",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "The Body Shop India's sales are one third from men, with men's grooming a ₹18,630 Cr market."
   },
   {
    "id": "ffb6510d77",
@@ -5855,7 +7275,8 @@
    "url": "https://inc42.com/buzz/jio-platforms-launches-jioastro-to-take-on-astrotalk-in-indias-booming-astrology-market/",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Jio tests JioAstro, an AI astrology app, targeting a market rising from $390 M (2026) to $2.32 B (2032); Astrotalk’s run rate exceeded ₹2,500 Cr."
   },
   {
    "id": "02f061f966",
@@ -5867,7 +7288,8 @@
    "url": "https://www.afaqs.com/news/mktg/bisleris-latest-newspaper-ad-reassures-consumers-amid-fssai-controversy-12842440",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Bisleri defends its water with 143 plants and 90+ tests after FSSAI finds excess bromate."
   },
   {
    "id": "9d1d92c7f4",
@@ -5879,7 +7301,8 @@
    "url": "https://www.afaqs.com/news/advertising/milky-mists-capella-challenges-the-dark-chocolate-advertising-playbook-12842457",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Milky Mist's Capella markets its dark chocolate as a craft using single‑origin cocoa, showcased in PivotRoots' #SincereIndulgence film."
   },
   {
    "id": "9755666cc5",
@@ -5891,7 +7314,8 @@
    "url": "https://www.afaqs.com/news/advertising/sachin-tendulkar-calls-out-unhealthy-habits-in-sugarfits-new-campaign-12842400",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Sachin Tendulkar promotes Sugarfit with humorous approach."
   },
   {
    "id": "12a8208e4e",
@@ -5904,7 +7328,8 @@
    "figure": "₹405 Cr",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Finnable raised ₹405 Cr in Series C, now manages >₹4,600 Cr in assets and earned ₹51 Cr profit in H1 FY27, serving salaried professionals."
   },
   {
    "id": "a676501ad7",
@@ -5917,7 +7342,8 @@
    "figure": "$14 Mn (₹129.2 Cr)",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Green Aero raised $14 million in Series A, completed over 100 engine tests, sells jet engines, plans combat drones, backed by Crane Ventures."
   },
   {
    "id": "ba13f55f8f",
@@ -5930,7 +7356,8 @@
    "figure": "₹90 Cr",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "GIVA raised ₹90 Cr in debt with ₹865 Cr FY26 revenue."
   },
   {
    "id": "b02fe9a18c",
@@ -5942,7 +7369,8 @@
    "url": "https://doi.org/10.48550/arxiv.2609.10522",
    "edition": "2026-11-26-dr",
    "type": "dr",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "sharp": "Location targeting lifts clicks 25% with precise disclosure."
   },
   {
    "id": "f25cd7769b",
@@ -5954,7 +7382,8 @@
    "url": "https://entrackr.com/news/flipkart-group-ceo-kalyan-krishnamurthy-to-step-down-report-12839924",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Flipkart's CEO Kalyan Krishnamurthy steps down after 11 years."
   },
   {
    "id": "c09be02bb9",
@@ -5966,7 +7395,8 @@
    "url": "https://inc42.com/buzz/phonepe-revives-ipo-plans-eyes-march-2027-listing-at-up-to-15-bn-valuation/",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "PhonePe revives its IPO, targeting a March 2027 listing at up to $15 bn."
   },
   {
    "id": "cc0a3f40b5",
@@ -5978,7 +7408,8 @@
    "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Anthropic's shares fell 12% to $76 within a week of its $83 IPO price."
   },
   {
    "id": "f6e279d118",
@@ -5990,7 +7421,8 @@
    "url": "https://entrackr.com/fintrackr/marico-owned-cosmix-doubles-revenue-and-profit-in-fy26-12839335",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Cosmix doubles revenue to ₹92 Cr with 19% EBITDA margin."
   },
   {
    "id": "141a11b9e8",
@@ -6002,7 +7434,8 @@
    "url": "https://www.businesstoday.in/latest/corporate/story/amazons-india-exports-hit-27-billion-indian-textiles-beauty-healthcare-steal-global-spotlight-569421-2026-11-25",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Amazon India exports hit $27 bn, beauty sales up 42% annually, driven by 240k+ sellers, as the platform targets $80 bn cumulative by 2030."
   },
   {
    "id": "cd9a25f823",
@@ -6014,7 +7447,8 @@
    "url": "https://entrackr.com/fintrackr/libas-revenue-grows-19-to-rs-726-cr-in-fy26-losses-narrow-marginally-12840277",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Libas grew 19% to ₹726 Cr, turned EBITDA‑positive at ₹4 Cr, with loss narrowing to ₹15.2 Cr."
   },
   {
    "id": "1491e648a3",
@@ -6026,7 +7460,8 @@
    "url": "https://www.campaignindia.in/article/digital-media-accounts-for-98-of-ad-violations-meta-alone-for-73-4-asci/49w3ff7h5b90k6f3zkv5acp549",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "ASCI found 98% of ad violations were digital with Meta at 73.4%."
   },
   {
    "id": "d4511cdb36",
@@ -6038,7 +7473,8 @@
    "url": "https://www.campaignindia.in/article/omnicom-media-india-wins-l-oreal-india-s-influencer-marketing-mandate/43ter98sf4xm40zav9b4gnqvx2",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Omnicom Media secured L'Oréal India's influencer mandate, with 82% of 610 posts from 278 creators being micro‑influencers."
   },
   {
    "id": "e823984ee2",
@@ -6050,7 +7486,8 @@
    "url": "https://www.afaqs.com/news/advertising/duolingo-talented-turn-visa-temple-prayers-into-language-lessons-12836748",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Duolingo uses its app to offer a free Visa Paath prayer booklet and audio at temples, translated into nine languages for visa hopefuls."
   },
   {
    "id": "ffb9a5d6a3",
@@ -6063,7 +7500,8 @@
    "figure": "$75 Mn Primary round",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Bloom expects 4,700 rooms after raising $75 million."
   },
   {
    "id": "28d059ec3d",
@@ -6076,7 +7514,8 @@
    "figure": "$32 Mn (₹297.1 Cr) Series A",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "AidenAI raised $32 million from A91 Partners for its AI platform."
   },
   {
    "id": "f038f59038",
@@ -6089,7 +7528,8 @@
    "figure": "₹38.4 Cr Series A",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Vegapay raised ₹38.4 Cr in Series A funding at a ₹380 Cr valuation."
   },
   {
    "id": "1d7a23bf55",
@@ -6102,7 +7542,8 @@
    "figure": "$550K Pre-seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Lawvek, founded this year, raised $550K pre‑seed and uses AI agents to match contracts to invoices and chase missed rebates for U.S. enterprises."
   },
   {
    "id": "52200c4fab",
@@ -6115,7 +7556,8 @@
    "figure": "₹2.5 Cr Extended seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "OSSO raises ₹2.5 Cr for clinic expansion."
   },
   {
    "id": "767709ecbc",
@@ -6128,7 +7570,8 @@
    "figure": "₹2.5 Cr Seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Lakshya Aerotech raises ₹2.5 Cr in seed funding."
   },
   {
    "id": "67ed4f3e5b",
@@ -6141,7 +7584,8 @@
    "figure": "Undisclosed Strategic minority stake",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Indē Wild raises $5 million in funding from Unilever Ventures."
   },
   {
    "id": "8fa9e2642e",
@@ -6154,7 +7598,8 @@
    "figure": "Undisclosed Growth equity",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Exatron supports 200+ client locations with its AI and enterprise servers."
   },
   {
    "id": "25c56702fa",
@@ -6167,7 +7612,8 @@
    "figure": "Undisclosed Pre-seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "SUK-M builds a 10 MW thorium small reactor for steel plants and data centres."
   },
   {
    "id": "21687bff01",
@@ -6180,7 +7626,8 @@
    "figure": "Undisclosed Seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "KIKA AI, founded by a 13-year-old, built its app in 11 weeks."
   },
   {
    "id": "b4765a6b69",
@@ -6193,7 +7640,8 @@
    "figure": "$110 Mn Seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Embo raises $110 million in seed funding from investors."
   },
   {
    "id": "857ac34017",
@@ -6206,7 +7654,8 @@
    "figure": "$100 Mn+ Series C",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Avicena raises over $196 million to sell microLED links in AI data centres."
   },
   {
    "id": "4b2d231c51",
@@ -6219,7 +7668,8 @@
    "figure": "$5.3 Mn Seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Maple grew 60x in three months with a $5.3 million seed raise."
   },
   {
    "id": "2391b81591",
@@ -6232,7 +7682,8 @@
    "figure": "$490K Pre-seed",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Zippy targets 100,000 users with its $7.65 monthly subscription service."
   },
   {
    "id": "0794e8e88b",
@@ -6244,7 +7695,8 @@
    "url": "https://doi.org/10.1177/00222437261457045",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "People experience a product  worse after reading one bad review."
   },
   {
    "id": "644ce90977",
@@ -6256,7 +7708,8 @@
    "url": "https://doi.org/10.48550/arxiv.2609.24170",
    "edition": "2026-11-25-dr",
    "type": "dr",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "GPT-6 Astra succeeded 22.48% of the time, outperforming 40 other robot systems."
   },
   {
    "id": "b4d8f8a72a",
@@ -6269,7 +7722,8 @@
    "url": "",
    "edition": "2026-11-25-lp",
    "type": "lp",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Chennai gold sales rise after a price fall."
   },
   {
    "id": "af2cd0086b",
@@ -6282,7 +7736,8 @@
    "url": "",
    "edition": "2026-11-25-lp",
    "type": "lp",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Coca-Cola Zero Sugar recalls cans in NSW and Queensland due to a packing mix-up."
   },
   {
    "id": "7315b3c9ea",
@@ -6295,7 +7750,8 @@
    "url": "",
    "edition": "2026-11-25-lp",
    "type": "lp",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Kroger cuts 3,000 US corporate jobs, hiring in India instead."
   },
   {
    "id": "f6ad72159b",
@@ -6308,7 +7764,8 @@
    "url": "",
    "edition": "2026-11-25-lp",
    "type": "lp",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "Rakuten Securities leaked 4.41 million personal records."
   },
   {
    "id": "c288a72f01",
@@ -6321,7 +7778,8 @@
    "url": "",
    "edition": "2026-11-25-lp",
    "type": "lp",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "sharp": "PS5 stock is tight in France with 1 retailer offering a price cut on the PS5 Pro."
   },
   {
    "id": "82fc7cf611",
@@ -6775,7 +8233,8 @@
    "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Nvidia's shares rose 27% after Jensen Huang was reinstated as CEO."
   },
   {
    "id": "588b856d96",
@@ -6787,7 +8246,8 @@
    "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Amazon pays $7.5 billion for Decart's AI technology."
   },
   {
    "id": "c838f452b8",
@@ -6799,7 +8259,8 @@
    "url": "https://inc42.com/buzz/sarvam-ai-launches-dictation-api-for-english-22-indian-languages/",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Sarvam AI offers dictation in 22 Indian languages at ₹0.50 a minute."
   },
   {
    "id": "28de24183a",
@@ -6811,7 +8272,8 @@
    "url": "https://www.businesstoday.in/latest/corporate/story/gold-spot-vs-fanta-why-coca-cola-is-bringing-back-an-orange-drink-that-could-rival-its-own-brand-569183-2026-11-24",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Coca‑Cola will relaunch Gold Spot, possibly low‑sugar, in India where Fanta commands 50%+ of orange fizzy drinks and its low‑calorie mix now exceeds 60%."
   },
   {
    "id": "686cd4a5a5",
@@ -6823,7 +8285,8 @@
    "url": "https://www.campaignindia.in/article/a-bottled-brand-gets-in-hot-water-with-the-regulator/42h6wydgzfrc944g5y9s81chnb",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Bisleri faces prosecution over a Goa water sample with 12 micrograms of bromate per litre."
   },
   {
    "id": "feb63c97c3",
@@ -6835,7 +8298,8 @@
    "url": "https://entrackr.com/fintrackr/pee-safes-revenue-jumps-54-to-rs-126-cr-in-fy26-posts-rs-7-cr-loss-12834219",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Pee Safe's revenue rose 54% to ₹126 Cr in FY26."
   },
   {
    "id": "85064b7270",
@@ -6847,7 +8311,8 @@
    "url": "https://www.afaqs.com/news/branded-content/brands-want-a-role-in-the-story-as-microdramas-open-a-new-revenue-stream-12835931",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "70% of Moj users watch microdramas; brands like Glow & Lovely, Flipkart and Godrej pay ₹30 lakh–₹1 Cr for placement in 35‑episode series."
   },
   {
    "id": "86c319db0f",
@@ -6859,7 +8324,8 @@
    "url": "https://www.socialsamosa.com/marketing-shorts/superyou-betting-70-30-digital-to-ground-mix-qcom-leading-sales-12832794",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "SuperYou reaches ₹200 Cr run rate in two years."
   },
   {
    "id": "913d1dfca6",
@@ -6871,7 +8337,8 @@
    "url": "https://www.campaignindia.in/article/creator-economy-to-hit-116-billion-as-brands-hike-spending-report/41a7atbeg7sceys9hma284fynf",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Creator economy to reach $116 billion by 2026, with India growing 20% versus 15% globally; brand spend on creators could hit $178 billion by 2030."
   },
   {
    "id": "51faec0fb7",
@@ -6884,7 +8351,8 @@
    "figure": "~₹630 Cr (~$72 Mn) Series A + A1",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Redbrick Offices raised $72 million in Series A and A1 funding."
   },
   {
    "id": "f47c02d090",
@@ -6897,7 +8365,8 @@
    "figure": "₹115 Cr ($12 Mn) Pre-Series A",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Matters.AI raised $12 million from investors including Tanglin Venture Partners."
   },
   {
    "id": "694b05cd4e",
@@ -6910,7 +8379,8 @@
    "figure": "₹22.6 Cr ($2.5 Mn) Pre-Series A",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Zavya raised ₹22.6 Cr pre‑Series A, is EBITDA‑profitable, launches 50+ new silver styles monthly, plans first physical stores, investors ₹191.5 Cr post‑money."
   },
   {
    "id": "101b7bfebf",
@@ -6923,7 +8393,8 @@
    "figure": "₹22.36 Cr ($2.4 Mn) Round not named",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Cosine Robots raised ₹22.36 Cr ($2.4 Mn) from Avaana Capital to fund R&D and production of actuator components for robot makers in India."
   },
   {
    "id": "6071a27100",
@@ -6936,7 +8407,8 @@
    "figure": "$1.75 Bn Series F",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Sierra's valuation doubled to $30 billion in six months."
   },
   {
    "id": "71bd2621fc",
@@ -6949,7 +8421,8 @@
    "figure": "$277 Mn Seed",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Marlowe, valued at $1.15 billion, raised $277 million."
   },
   {
    "id": "50e6bc1e1b",
@@ -6962,7 +8435,8 @@
    "figure": "$200 Mn Round and lead not named",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "MegaRobo raised $200 million from investors including Oman Investment Authority."
   },
   {
    "id": "5ca14be8f2",
@@ -6975,7 +8449,8 @@
    "figure": "$112 Mn Round and lead not named",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Ritzey Therapeutics raised $112 million in a new round, led by the former CEO of Intra‑Cellular Therapies, targeting Down syndrome and diabetes."
   },
   {
    "id": "76beb0b5f5",
@@ -6988,7 +8463,8 @@
    "figure": "€100 Mn Part of Series D",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Mistral AI raised €100 million Series D with Deutsche Telekom's T.Capital to supply sovereign AI models and software to German industry and public bodies."
   },
   {
    "id": "65fc9142cd",
@@ -7001,7 +8477,8 @@
    "figure": "€20 Mn ($22 Mn) Series A",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Traitomic, a Carlsberg spin‑out, raised €20 million Series A, delivering 116 crop traits to 47 customers, starting with brewing barley."
   },
   {
    "id": "0fc6632984",
@@ -7014,7 +8491,8 @@
    "figure": "$20 Mn Seed",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Supertake, an AI stock‑portfolio app, raised $20 million in seed funding, now in beta with a waitlist."
   },
   {
    "id": "011cf48378",
@@ -7026,7 +8504,8 @@
    "url": "https://doi.org/10.1177/00222437261444259",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Listings with puffed claims sell 0.7 more days a year."
   },
   {
    "id": "921c033d1f",
@@ -7038,7 +8517,8 @@
    "url": "https://doi.org/10.48550/arxiv.2609.17895",
    "edition": "2026-11-24-dr",
    "type": "dr",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "The AI model for spreadsheet predictions ranks first on all 7 benchmarks, outperforming rival AI models 78% of the time and classic methods 89%."
   },
   {
    "id": "74d05a7bcb",
@@ -7051,7 +8531,8 @@
    "url": "",
    "edition": "2026-11-24-lp",
    "type": "lp",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "LDC chicken sold in supermarkets is warned against 60 Millions de consommateurs; two associations sued over its animal‑welfare logo, forcing brands to prove claims."
   },
   {
    "id": "1217443ef5",
@@ -7064,7 +8545,8 @@
    "url": "",
    "edition": "2026-11-24-lp",
    "type": "lp",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Kappa Sushi posts ¥900 million loss and closes 15 stores."
   },
   {
    "id": "e21bf73dbf",
@@ -7077,7 +8559,8 @@
    "url": "",
    "edition": "2026-11-24-lp",
    "type": "lp",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Nvidia leads a mixed US futures market after Jensen Huang's return."
   },
   {
    "id": "c231b6f11d",
@@ -7090,7 +8573,8 @@
    "url": "",
    "edition": "2026-11-24-lp",
    "type": "lp",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Netflix and others release 12 new movies and shows from November 23 to 29."
   },
   {
    "id": "e8c070daf8",
@@ -7103,7 +8587,8 @@
    "url": "",
    "edition": "2026-11-24-lp",
    "type": "lp",
-   "date": "2026-11-24"
+   "date": "2026-11-24",
+   "sharp": "Honda recalls 810,592 vehicles due to faulty Takata airbag inflators."
   },
   {
    "id": "578bb7557b",
@@ -7739,7 +9224,8 @@
    "url": "https://techcrunch.com/2026/11/20/bending-spoons-buys-mailchimp-for-3-68-billion/",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Bending Spoons buys Mailchimp for $3.68 billion."
   },
   {
    "id": "74caf21deb",
@@ -7751,7 +9237,8 @@
    "url": "https://inc42.com/buzz/anthropics-nasdaq-debut-sparks-buying-rush-among-indian-retail-investors/",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Indians bought 40% of Anthropic shares through INDmoney's overseas activity."
   },
   {
    "id": "643bf3044f",
@@ -7763,7 +9250,8 @@
    "url": "https://inc42.com/buzz/supreme-court-upholds-karnataka-hc-order-allowing-bike-taxis/",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Rapido does over 5 million rides daily in bike taxis."
   },
   {
    "id": "decdb4bcce",
@@ -7775,7 +9263,8 @@
    "url": "https://inc42.com/buzz/swish-fy26-revenue-surges-close-to-%e2%82%b950-cr-while-loss-widens-to-%e2%82%b991-cr/",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Swish reports ₹47.6 Cr revenue with ₹91.1 Cr loss."
   },
   {
    "id": "fe4f15def1",
@@ -7787,7 +9276,8 @@
    "url": "https://inc42.com/buzz/now-moengage-suffers-cybersecurity-attack-due-to-compromised-third-party-vendor/",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "MoEngage breach affects fewer than 1% of its 1,350+ client accounts."
   },
   {
    "id": "d6c219d1d2",
@@ -7799,7 +9289,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/pernod-ricard-evaluates-ipo-for-growing-indian-unit-ws-l-115299.htm",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Pernod Ricard considers India IPO after 19% growth there."
   },
   {
    "id": "5373c998a9",
@@ -7811,7 +9302,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/india-health-supplements-market-to-hit-us-9-4b-by-fy2031-ws-l-115192.htm",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Redseer forecasts supplements market to nearly double to $9.4 Bn by FY31."
   },
   {
    "id": "a5d441c677",
@@ -7823,7 +9315,8 @@
    "url": "https://www.businesstoday.in/markets/stocks/story/itc-marico-gcpl-nestle-india-will-fpis-raise-stakes-what-jefferies-says-569024-2026-11-23",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Foreign investors buy FMCG stocks worth over $0.3 billion."
   },
   {
    "id": "48afe9b3c3",
@@ -7835,7 +9328,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/patanjali-looks-beyond-toothpaste-biscuits-targets-premiumisation-across-fmcg-portfolio-ws-l-115191.htm",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Patanjali's biscuit revenue rose 28% to ₹638 Cr."
   },
   {
    "id": "cfc44ac796",
@@ -7847,7 +9341,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/expired-sweets-fungus-maharashtra-fda-suspends-amazon-bigbasket-dark-store-licences-in-pune-over-food-safety-violations-115241.htm",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Amazon and BigBasket lost food licences in Pune due to expired and contaminated products."
   },
   {
    "id": "7bdc03610e",
@@ -7859,7 +9354,8 @@
    "url": "https://www.afaqs.com/news/mktg/3m-india-sets-100-million-consumer-business-target-bets-on-deeper-household-penetration-12831716",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "3M India's consumer arm reached ₹537 Cr in revenue."
   },
   {
    "id": "15afd688ae",
@@ -7871,7 +9367,8 @@
    "url": "https://www.afaqs.com/news/mktg/in-a-market-ruled-by-kirana-stores-eggoz-is-making-eggs-a-branded-affair-12824439",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Eggoz grows sales from ₹75 Cr to ₹180 Cr in the ₹1800 Cr Indian egg market."
   },
   {
    "id": "2368672cbe",
@@ -7883,7 +9380,8 @@
    "url": "https://www.afaqs.com/news/advertising/why-google-gemini-invented-a-rival-only-to-roast-it-12831947",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Google Gemini compares itself to fictional Chatty AI in three ads."
   },
   {
    "id": "25de5c967b",
@@ -7895,7 +9393,8 @@
    "url": "https://www.afaqs.com/news/advertising/dabur-honey-highlights-quality-checks-in-new-campaign-12825812",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Dabur Honey's ad highlights 22-point quality testing process."
   },
   {
    "id": "886cc12421",
@@ -7907,7 +9406,8 @@
    "url": "https://www.afaqs.com/news/mktg/mokobara-enters-fashion-with-new-brand-goose-emergency-12833307",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Mokobara launches Goose Emergency with eight handbag designs."
   },
   {
    "id": "3d0f2640f3",
@@ -7920,7 +9420,8 @@
    "figure": "₹177 Cr Strategic",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Ionic Wealth manages ₹16,000 Cr for 2,900 clients after raising ₹177 Cr."
   },
   {
    "id": "99b1569998",
@@ -7933,7 +9434,8 @@
    "figure": "₹101 Cr (~$10.7 Mn) Series B",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "InPrime Finserv raised $10.7 million in Series B funding."
   },
   {
    "id": "d352bd4069",
@@ -7946,7 +9448,8 @@
    "figure": "₹60 Cr Series B first close of a planned ₹200 Cr",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "SatSure raised ₹60 Cr at a ₹870 Cr valuation."
   },
   {
    "id": "ba011b4ae5",
@@ -7959,7 +9462,8 @@
    "figure": "$3 Mn Series B",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "VitusCare raised $3 million in Series B funding."
   },
   {
    "id": "a9e852f82b",
@@ -7972,7 +9476,8 @@
    "figure": "$5 Bn Series C",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Isomorphic Labs raises $5 billion in Series C funding from investors."
   },
   {
    "id": "5e54a86287",
@@ -7985,7 +9490,8 @@
    "figure": "$400 Mn Series D",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Science Corp raises $400 million at $3.5 billion valuation."
   },
   {
    "id": "6004b3db12",
@@ -7998,7 +9504,8 @@
    "figure": "$250 Mn Series B",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Model ML valued at $1.5 billion after raising $250 million."
   },
   {
    "id": "5f0c858cea",
@@ -8011,7 +9518,8 @@
    "figure": "$130 Mn Series D",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Galvanize Therapeutics raised $130 million in Series D funding."
   },
   {
    "id": "1a02a731dc",
@@ -8024,7 +9532,8 @@
    "figure": "$128 Mn Seed + Series A",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "General Flash raised $128 million in seed and series A funding."
   },
   {
    "id": "0e76f1cb18",
@@ -8037,7 +9546,8 @@
    "figure": "$124 Mn Series B",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Ramon.Space raised $124 million in Series B funding."
   },
   {
    "id": "582f36ba91",
@@ -8050,7 +9560,8 @@
    "figure": "$120 Mn Series B",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Marrow Therapeutics raises $120 million in Series B funding."
   },
   {
    "id": "7eb533a3b6",
@@ -8063,7 +9574,8 @@
    "figure": "$110 Mn Initial funding",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Noeri raised $110 million in initial funding from Menlo Ventures."
   },
   {
    "id": "08d9d06751",
@@ -8076,7 +9588,8 @@
    "figure": "$7.5 Mn Seed",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Unsiloed AI raised $7.5 million in seed funding from Felicis and Y Combinator."
   },
   {
    "id": "4273598041",
@@ -8088,7 +9601,8 @@
    "url": "https://doi.org/10.1177/00222437261457044",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Neuromarketing data improves grocery product sales forecasts."
   },
   {
    "id": "8e8f760cd7",
@@ -8100,7 +9614,8 @@
    "url": "https://doi.org/10.1287/mnsc.2024.08298",
    "edition": "2026-11-23-dr",
    "type": "dr",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "AI models fail 87.2% of the time due to changing input and outcome links."
   },
   {
    "id": "77f0935fdb",
@@ -8113,7 +9628,8 @@
    "url": "",
    "edition": "2026-11-23-lp",
    "type": "lp",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Gold prices fell 30% to a one‑year low, causing a cheaper wedding season that will cut jewellery sales and reduce gold‑loan values."
   },
   {
    "id": "614eab059c",
@@ -8126,7 +9642,8 @@
    "url": "",
    "edition": "2026-11-23-lp",
    "type": "lp",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Anthropic's IPO is the biggest ever, with AI funds falling."
   },
   {
    "id": "a4eff66b93",
@@ -8139,7 +9656,8 @@
    "url": "",
    "edition": "2026-11-23-lp",
    "type": "lp",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Revolution Medicines' pill achieves pancreatic cancer breakthrough."
   },
   {
    "id": "8f54c05875",
@@ -8152,7 +9670,8 @@
    "url": "",
    "edition": "2026-11-23-lp",
    "type": "lp",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Netflix’s new series “The Body” drew 5.1 million views in five days, sparking a 126‑K‑signature petition urging its removal."
   },
   {
    "id": "69acea83d5",
@@ -8165,7 +9684,8 @@
    "url": "",
    "edition": "2026-11-23-lp",
    "type": "lp",
-   "date": "2026-11-23"
+   "date": "2026-11-23",
+   "sharp": "Apple TV and Paramount+ offer Black Friday deals at $6.99/mo and $2.99/mo."
   },
   {
    "id": "f582e93b71",
@@ -9165,7 +10685,8 @@
    "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Anthropic's Nasdaq IPO raised $81 bn, priced above $70–78, and opened 33 % higher at $111.50."
   },
   {
    "id": "bdef50a0da",
@@ -9177,7 +10698,8 @@
    "url": "https://inc42.com/buzz/upi-mdr-rollout-may-be-pushed-beyond-2027-state-polls-report/",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "UPI imposes 0.4% merchant fee on payments above ₹2,000."
   },
   {
    "id": "a50718e1be",
@@ -9189,7 +10711,8 @@
    "url": "https://inc42.com/buzz/blinkit-brings-gta-6-to-11-cities-ahead-of-launch/",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Blinkit's order value grew 79% to ₹20,940 Cr."
   },
   {
    "id": "7cec96ceb5",
@@ -9201,7 +10724,8 @@
    "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Shopify may gain with 0 restrictions on AI shopping agents."
   },
   {
    "id": "d4b4fd3378",
@@ -9213,7 +10737,8 @@
    "url": "https://inc42.com/buzz/razorpay-to-file-udrhp-by-next-week-eyes-ipo-by-february-2027-report/",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Razorpay targets $5 billion IPO in February 2027."
   },
   {
    "id": "24d8e19658",
@@ -9225,7 +10750,8 @@
    "url": "https://www.investing.com/news/stock-market-news/procter--gamble-targets-up-to-10-billion-in-productivity-savings-cfo-says-5039819",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "P&G aims for $10 billion savings by 2030."
   },
   {
    "id": "afbc54ce6e",
@@ -9237,7 +10763,8 @@
    "url": "https://www.businesstoday.in/markets/stocks/story/lt-foods-jump-8-as-company-agrees-to-acquire-100-stake-in-maya-kaimal-568356-2026-11-19",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "LT Foods acquires US Indian-food brand Maya Kaimal for $5.8Mn; brand sells sauces, curries, rice, generated $17.9Mn revenue, up 15.5%."
   },
   {
    "id": "1fcdbe4478",
@@ -9249,7 +10776,8 @@
    "url": "https://www.businesstoday.in/luxury-market/story/bt-big-story-the-premium-shift-in-indias-changing-luxury-market-568615-2026-11-20",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "India's luxury market is worth $12 billion, growing 10-12% annually."
   },
   {
    "id": "d4ca9c7524",
@@ -9261,7 +10789,8 @@
    "url": "https://entrackr.com/fintrackr/firstclub-reports-rs-64-cr-revenue-and-rs-97-cr-loss-in-fy26-12819732",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "FirstClub, a premium grocery app, earned ₹64 cr in revenue but posted a ₹97.5 cr loss in year one, spending ₹2.65 per rupee of revenue."
   },
   {
    "id": "d28efd62e1",
@@ -9273,7 +10802,8 @@
    "url": "https://entrackr.com/decoding/decoding-cap-table-of-aman-gupta-and-ranveer-singhs-him-12822472",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "H.I.M. raises ₹15 Cr at a ₹29.5 Cr valuation."
   },
   {
    "id": "0974be43f6",
@@ -9285,7 +10815,8 @@
    "url": "https://www.afaqs.com/news/brands/indias-top-100-brands-lose-63-bn-in-value-bucking-global-trend-kantar-12824077",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "India's top 100 brands lost $63 bn, a 12% decline, as total value fell from $523.5 bn to $460.3 bn."
   },
   {
    "id": "f1954333a5",
@@ -9297,7 +10828,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/quick-commerce-ad-rates-surge-as-festive-spending-hits-new-highs-ws-l-115114.htm",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "A keyword click now costs ₹240, up from ₹60, driving platforms to earn 20–30 % of yearly ad revenue during the 45‑day festive window."
   },
   {
    "id": "995792a8fe",
@@ -9309,7 +10841,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/unilever-tech-boosts-media-roi-and-buying-efficiency-ws-l-115036.htm",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Unilever's AI tools increased media ROI by 10-15% and digital buying savings."
   },
   {
    "id": "281808c87f",
@@ -9321,7 +10854,8 @@
    "url": "https://bestmediainfo.com/mediainfo/advertising/after-two-ai-christmases-coca-cola-goes-human-again-as-consumers-cool-on-synthetic-ads-12825471",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Coca‑Cola is returning to live‑action Enjoy Joy films for 2026 after AI ads, even though 82% of ad executives think young viewers prefer AI."
   },
   {
    "id": "a1c76a9dd5",
@@ -9333,7 +10867,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/zydus-wellness-doubles-ad-spend-to-%e2%82%b9197-crore-in-q2-fy27-ws-l-115034.htm",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Zydus Wellness boosted Q2 FY27 ad spend to ₹197.2 Cr, double ₹93.5 Cr, while net sales rose 74.6% to ₹1,122.7 Cr."
   },
   {
    "id": "8b920c106f",
@@ -9345,7 +10880,8 @@
    "url": "https://doi.org/10.1177/00222437261511019",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "8 platforms overvalued ads for at least three months after a rule change."
   },
   {
    "id": "e92eb1f508",
@@ -9357,7 +10893,8 @@
    "url": "https://doi.org/10.1287/mnsc.2024.09021",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Retailers see 31% of product days stock‑out, but an inventory algorithm only matches the hard limit, while standard methods average error under 1.3 versus 2.9–6.4."
   },
   {
    "id": "04f17d8a73",
@@ -9370,7 +10907,8 @@
    "url": "",
    "edition": "2026-11-20-lp-evening",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "France has new rules for bank overdrafts under €200."
   },
   {
    "id": "750fd5b082",
@@ -9383,7 +10921,8 @@
    "url": "",
    "edition": "2026-11-20-lp-evening",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Singapore's central bank chief warns of AI agent financial risks."
   },
   {
    "id": "9b8d21d484",
@@ -9396,7 +10935,8 @@
    "url": "",
    "edition": "2026-11-20-lp-evening",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Grand Theft Auto VI has record sales above $2.3bn."
   },
   {
    "id": "5c36c375ea",
@@ -9409,7 +10949,8 @@
    "url": "",
    "edition": "2026-11-20-lp-evening",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Indian Railways reviews RAC rule affecting two passengers."
   },
   {
    "id": "5fb17f8af4",
@@ -9422,7 +10963,8 @@
    "url": "",
    "edition": "2026-11-20-lp-evening",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Maharashtra FDA drops plea against FSSAI after Tukaram Mundhe withdraws petition."
   },
   {
    "id": "cc8a17a1fd",
@@ -10137,7 +11679,8 @@
    "url": "",
    "edition": "2026-11-20-lp",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Gold in India has fallen 29% this year to ₹1.29 lakh per 10g."
   },
   {
    "id": "0aa10fd576",
@@ -10150,7 +11693,8 @@
    "url": "",
    "edition": "2026-11-20-lp",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Anthropic's IPO raised $81 billion, valuing the AI firm at $1.5 trillion."
   },
   {
    "id": "9191f95634",
@@ -10163,7 +11707,8 @@
    "url": "",
    "edition": "2026-11-20-lp",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Microsoft and others had tech outages within six days."
   },
   {
    "id": "ca82f63a2e",
@@ -10176,7 +11721,8 @@
    "url": "",
    "edition": "2026-11-20-lp",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Amazon Canada offers Black Friday deals with discounts up to 80%."
   },
   {
    "id": "fa1ea8bba8",
@@ -10189,7 +11735,8 @@
    "url": "",
    "edition": "2026-11-20-lp",
    "type": "lp",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Australia shed 43,500 jobs as unemployment hit a four-year high."
   },
   {
    "id": "3ab5cd0827",
@@ -11241,7 +12788,8 @@
    "url": "https://techcrunch.com/2026/11/16/instagram-now-lets-creators-add-amazon-affiliate-links-in-reels-and-feed-posts/",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Instagram creators can tag up to 30 Amazon products per reel."
   },
   {
    "id": "0211017f17",
@@ -11253,7 +12801,8 @@
    "url": "https://inc42.com/buzz/fractal-eyes-ai-acquisitions-ahead-of-enterprise-ai-scale-up/",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Fractal considers AI acquisitions up to ₹1,000 Cr."
   },
   {
    "id": "8600c0caa3",
@@ -11265,7 +12814,8 @@
    "url": "https://www.thestar.com.my/tech/tech-news/2026/11/16/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Alibaba launches Qwen4-Max to target 20 GW of data centres by 2032."
   },
   {
    "id": "b09ab8ae0c",
@@ -11277,7 +12827,8 @@
    "url": "https://inc42.com/features/oil-cools-but-d2c-brands-see-no-way-out-of-price-hikes/",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Crude falls to $95, yet FMCG price hikes persist: HUL 2–5%, Dabur 4%, with more expected in detergents, soaps, biscuits, noodles, snacks Q3–Q4 FY27."
   },
   {
    "id": "7441998ce1",
@@ -11289,7 +12840,8 @@
    "url": "https://inc42.com/features/d2cs-red-label-test/",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "FSSAI's red hexagon warning labels on high‑sugar, salt or saturated‑fat foods could raise packaging costs by 10–20%."
   },
   {
    "id": "5bc17d888c",
@@ -11301,7 +12853,8 @@
    "url": "https://entrackr.com/fintrackr/spice-brand-zoff-crosses-rs-150-cr-revenue-in-fy26-losses-widen-to-rs-21-cr-12813527",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Zoff's revenue reaches ₹152 Cr with a ₹21 Cr loss."
   },
   {
    "id": "c6767fabae",
@@ -11313,7 +12866,8 @@
    "url": "https://www.afaqs.com/news/brands/sunfeast-launches-plant-based-protein-drink-12815974",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "ITC's Sunfeast launches 25g plant-protein drink."
   },
   {
    "id": "00ffe101b1",
@@ -11325,7 +12879,8 @@
    "url": "https://www.afaqs.com/news/advertising/sebamed-highlights-difference-between-oily-dry-dandruff-in-new-tvc-12814270",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Sebamed offers two pH 5.5 shampoos for oily and dry dandruff."
   },
   {
    "id": "98f3b2a9f6",
@@ -11337,7 +12892,8 @@
    "url": "https://www.socialsamosa.com/marketing-shorts/outdoor-advertising-maximum-ashirvad-by-aliaxis-media-budget-amit-gheji-12789944",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Ashirvad spends about 75% of its media budget on outdoor, targeting plumbers, retailers, and farmers, reserving digital and TV for set campaigns and GEO."
   },
   {
    "id": "e88808810c",
@@ -11350,7 +12906,8 @@
    "figure": "$53 Mn",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Dreamteam, an AI-agent CRM, raised $53 million from investors."
   },
   {
    "id": "fd84b73f4b",
@@ -11363,7 +12920,8 @@
    "figure": "$1.9 Mn",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "JohnAIC raised $1.9 million in pre-seed funding."
   },
   {
    "id": "5ecc4a4132",
@@ -11376,7 +12934,8 @@
    "figure": "₹10 Cr",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "CountAI raises ₹10 Cr in seed funding from Equirus InnovateX."
   },
   {
    "id": "59878f9ebb",
@@ -11389,7 +12948,8 @@
    "figure": "₹5.3 Cr",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Finny.club raised ₹5.3 Cr in angel funding for its fee-only advice model."
   },
   {
    "id": "f845455ec4",
@@ -11402,7 +12962,8 @@
    "figure": "€150M+",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Stark Future raised €150M+, valuing at €1.2B pre‑money, aims for €150M 2026 revenue with a 30% growth, targeting positive EBIT via dealer VARG bikes."
   },
   {
    "id": "dee1efe21d",
@@ -11415,7 +12976,8 @@
    "figure": "$125 Mn",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Corma raised $125 million in Series A funding from investors including NEA."
   },
   {
    "id": "661829dbf0",
@@ -11428,7 +12990,8 @@
    "figure": "$8 Mn",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Fermat, a design‑to‑production software startup, raised $8 million in seed funding and serves over 350 customers, including Asos and J.Crew."
   },
   {
    "id": "5c7dfabea9",
@@ -11441,7 +13004,8 @@
    "figure": "€3M",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Treat secured €3M pre‑seed funding after launching 20+ employer pilots, using employer/insurance contracts; investors include byFounders and Illusian."
   },
   {
    "id": "ab156390ae",
@@ -11453,7 +13017,8 @@
    "url": "https://doi.org/10.1002/mar.70273",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "7,775 real brands show shorter names convey warmth and raise brand equity."
   },
   {
    "id": "597e7ea907",
@@ -11465,7 +13030,8 @@
    "url": "https://doi.org/10.1038/s42256-026-01308-7",
    "edition": "2026-11-17-dr",
    "type": "dr",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "GenFocal downscales daily 1.5° climate models to 0.25° 2‑hourly, cutting extreme‑heat bias by 35%+ and heat‑humidity error by 44% reproduces cyclone tracks and landfalls."
   },
   {
    "id": "7d131ec520",
@@ -11478,7 +13044,8 @@
    "url": "",
    "edition": "2026-11-17-lp",
    "type": "lp",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "MS Dhoni joins Chennai Super Kings as mentor after retiring from IPL ahead of 2027."
   },
   {
    "id": "a617951c7c",
@@ -11491,7 +13058,8 @@
    "url": "",
    "edition": "2026-11-17-lp",
    "type": "lp",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "JPMorgan Chase had a nationwide outage due to a software bug."
   },
   {
    "id": "076b3a78fa",
@@ -11504,7 +13072,8 @@
    "url": "",
    "edition": "2026-11-17-lp",
    "type": "lp",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Tata Motors shares fell over 9% after a ₹5,531 crore loss, while Jaguar Land Rover cut its outlook due to weak demand in China."
   },
   {
    "id": "c1404a789d",
@@ -11517,7 +13086,8 @@
    "url": "",
    "edition": "2026-11-17-lp",
    "type": "lp",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Bunnings cuts 230 to 350 tech jobs, moving some to India and the Philippines."
   },
   {
    "id": "e8fcb3f60a",
@@ -11530,7 +13100,8 @@
    "url": "",
    "edition": "2026-11-17-lp",
    "type": "lp",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Samyang Foods shares rose over 6% on a falling market, driven by US and Europe expansion, foreign buying, and a new plant in China."
   },
   {
    "id": "b46e99a0ee",
@@ -12101,7 +13672,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Plastics cost up: polypropylene jumped 40.7% YoY, PET 33.9%, closures 27.0%, hygiene squeeze widened 21.5 points."
   },
   {
    "id": "2f44aaf137",
@@ -12113,7 +13685,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Palm oil's yearly rise eased to 15.2%."
   },
   {
    "id": "85ddd1c124",
@@ -12125,7 +13698,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Toothpaste sales jumped 4.4% last month, cosmetics up 3.3%, hygiene 2.3%, while shampoo fell 0.4% and face cream stayed flat."
   },
   {
    "id": "3656e5897e",
@@ -12137,7 +13711,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Sugar prices rose 15.6% in a year for the market."
   },
   {
    "id": "82962a47d1",
@@ -12149,7 +13724,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Wheat prices rose 7.1% in three months, affecting kitchen budgets with 12.3% WPI."
   },
   {
    "id": "5fbab36a72",
@@ -12161,7 +13737,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Polymers rose 2.4% to 3.6% in October."
   },
   {
    "id": "b0ad9c4179",
@@ -12173,7 +13750,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Onion index falls 6.5% to 270, still up 180% year on year."
   },
   {
    "id": "7261a2d672",
@@ -12185,7 +13763,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Soybean oil eased 1.6% while soyabean seed rose 10.4%."
   },
   {
    "id": "489e4b9b0f",
@@ -12197,7 +13776,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Shampoo prices fell 0.4% in the category."
   },
   {
    "id": "7c9b8d5e2f",
@@ -12209,7 +13789,8 @@
    "url": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Copra prices fell 1.5% in October while coconut oil rose 0.5%."
   },
   {
    "id": "bb023383d9",
@@ -12222,7 +13803,8 @@
    "figure": "+21.5",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Hygiene products saw a 21.5 point squeeze due to rising input costs."
   },
   {
    "id": "f0838fcfb2",
@@ -12235,7 +13817,8 @@
    "figure": "+16.5",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Soft drinks input costs rose 19% over 12 months."
   },
   {
    "id": "0bdcc8afb2",
@@ -12248,7 +13831,8 @@
    "figure": "+12.3",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Confectionery input costs rose 14.1% over 12 months."
   },
   {
    "id": "88daa63cab",
@@ -12261,7 +13845,8 @@
    "figure": "+11.1",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Shampoo input costs rose 12.1% over 12 months."
   },
   {
    "id": "50f1f4f072",
@@ -12274,7 +13859,8 @@
    "figure": "+8.8",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Packaged tea saw an 8.8‑point squeeze, with input costs up 10.4% while selling price rose 1.6% over 12 months."
   },
   {
    "id": "0ef3151fc4",
@@ -12287,7 +13873,8 @@
    "figure": "+8.1",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Skin care input costs rose 9.2% over 12 months."
   },
   {
    "id": "8ceb865032",
@@ -12300,7 +13887,8 @@
    "figure": "+5.8",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Salty snacks face a 5.8‑point margin squeeze as input costs rise 6.1% against a 0.3% price lift over the last year."
   },
   {
    "id": "883a7ce0a8",
@@ -12313,7 +13901,8 @@
    "figure": "+4.4",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Oral care margins squeezed 4.4 points, costs up 8.5% versus price 4.1% over 12 months; printed foil +20%, silicate +12% triggered an October hike."
   },
   {
    "id": "d6600e123a",
@@ -12326,7 +13915,8 @@
    "figure": "+4.2",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Noodles cost up 7.4% while selling price rises 3.2% over 12 months; palm and pouch costs up 15%, and wheat prices should be monitored."
   },
   {
    "id": "b03178ce68",
@@ -12339,7 +13929,8 @@
    "figure": "+4.0",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Biscuits saw input costs rise 10.3% over 12 months."
   },
   {
    "id": "3634f4a395",
@@ -12352,7 +13943,8 @@
    "figure": "+2.6",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Dairy input costs rose 10.1% over 12 months."
   },
   {
    "id": "80f594c620",
@@ -12365,7 +13957,8 @@
    "figure": "+1.8",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Soaps saw a 1.8 point squeeze due to rising input costs."
   },
   {
    "id": "ecabe48b4f",
@@ -12378,7 +13971,8 @@
    "figure": "−0.8",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Detergents face a 0.8‑point squeeze: input costs +7.9% vs selling price +8.7%, with pouches +15% and LAB +14%, caustic soda -6%, room for promotions."
   },
   {
    "id": "019b15a4c1",
@@ -12391,7 +13985,8 @@
    "figure": "−4.4",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Hair oil market declined by 4.4 points over 12 months."
   },
   {
    "id": "12737b1a22",
@@ -12405,7 +14000,8 @@
    "figure": "PP now +41% in a year",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "India's plastic bottle packaging up 23.2% in October, outpacing paper (+4.9%) and glass (+5.9%) amid a 6.2% crude petroleum rise."
   },
   {
    "id": "2cc408563d",
@@ -12419,7 +14015,8 @@
    "figure": "most oils down 1.6–1.9% in October",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Soybean oil prices fell 5% after the government cut basic duty from 10% to 5% on September 24."
   },
   {
    "id": "20a941816d",
@@ -12433,7 +14030,8 @@
    "figure": "",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Tata Consumer raised tea prices 8-10%."
   },
   {
    "id": "cb3321aa35",
@@ -12447,7 +14045,8 @@
    "figure": "+15.6% in a year",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Sugar prices rose 9.2% in three months, affecting soft drinks and confectionery."
   },
   {
    "id": "99c961b5e4",
@@ -12461,7 +14060,8 @@
    "figure": "mixed",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Onion index rose from 158 to 289 then fell to 270 Jul‑Oct,"
   },
   {
    "id": "f9ac3cb3ec",
@@ -12475,7 +14075,8 @@
    "figure": "tea squeeze 3.9 → 8.8",
    "edition": "2026-11-17-cw",
    "type": "cw",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "sharp": "Tea margins fell 8.8 points with leaf tea rising 3.3% and processed tea falling 2.4%."
   },
   {
    "id": "e3928752a8",
@@ -12487,7 +14088,8 @@
    "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "ChatGPT's new wallet lets US users make purchases with 3 major card types."
   },
   {
    "id": "409ff6e029",
@@ -12499,7 +14101,8 @@
    "url": "https://entrackr.com/news/softbank-sells-165-stake-in-meesho-for-rs-1885-cr-through-block-deal-12807590",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "SoftBank sells 1.65% of Meesho for ₹1,885 Cr."
   },
   {
    "id": "339961b81f",
@@ -12511,7 +14114,8 @@
    "url": "https://inc42.com/buzz/urban-company-board-clears-plans-to-raise-up-to-%e2%82%b92500-cr/",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Urban Company's shareholders approve raising ₹2,500 Cr with 99.29% voting yes."
   },
   {
    "id": "f7c220dd11",
@@ -12523,7 +14127,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/it-doesnt-look-feasible-eternal-rethinks-2030-electric-delivery-fleet-goal-114779.htm",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Eternal has 12 lakh riders and 12-13% electric vehicles in its fleet."
   },
   {
    "id": "5c40893582",
@@ -12535,7 +14140,8 @@
    "url": "https://inc42.com/buzz/dpdp-act-implementation-meity-opens-consent-manager-registration-portal/",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "India requires ₹2 Cr net worth for data consent managers under the DPDP Act."
   },
   {
    "id": "93c23b5db3",
@@ -12547,7 +14153,8 @@
    "url": "https://india.entrepreneur.com/business-news/haldiram-kicks-off-ipo-process-eyes-usd-1-bn-public-float-in-2027",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Haldiram targets ₹1 lakh Cr+ valuation in its IPO process."
   },
   {
    "id": "79a40c1163",
@@ -12559,7 +14166,8 @@
    "url": "https://www.pymnts.com/news/retail/2026/consumer-good-makers-turn-to-influencers-to-drive-sales/",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Unilever works with 500,000 influencers, seven times more than two years ago."
   },
   {
    "id": "13db52e7f2",
@@ -12571,7 +14179,8 @@
    "url": "https://www.etvbharat.com/en/business/wpi-inflation-rises-to-12-dot-29-percent-in-october-on-sharp-spike-in-fuel-crude-prices-enn26111602328",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Wholesale inflation rises to 12.29 percent in the market."
   },
   {
    "id": "c953e38dd0",
@@ -12583,7 +14192,8 @@
    "url": "https://newsable.asianetnews.com/business/patanjali-foods-reports-15-55-per-cent-revenue-growth-in-q2-fy26-27-articleshow-eo9o6fg",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Patanjali Foods' revenue rises 15.6% to ₹11,323 Cr."
   },
   {
    "id": "d5a8d1c971",
@@ -12595,7 +14205,8 @@
    "url": "https://entrackr.com/fintrackr/firstcry-nears-rs-2400-cr-revenue-in-q2-fy27-losses-narrow-75-12809625",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "FirstCry's Q2 revenue reaches ₹2,396 Cr with a 75% loss reduction."
   },
   {
    "id": "e46aceff74",
@@ -12607,7 +14218,8 @@
    "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/the-hard-truth-for-d2c-brands-youre-not-big-until-youre-on-tv-12812866",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Atomberg's awareness rose 10% to 46% with TV advertising."
   },
   {
    "id": "074d2825c0",
@@ -12619,7 +14231,8 @@
    "url": "https://www.storyboard18.com/brand-marketing/bombay-shaving-company-parent-visage-lines-enters-recovery-segment-with-re-114833.htm",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Bombay Shaving Company's parent launches 14 recovery products."
   },
   {
    "id": "efa04a76a8",
@@ -12631,7 +14244,8 @@
    "url": "https://www.storyboard18.com/advertising/from-coffee-to-commercials-how-cafe-screens-are-opening-up-a-new-ad-avenue-114812.htm",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "CCD and Barista café screens sell ads at ₹10,000 monthly."
   },
   {
    "id": "38e162a42d",
@@ -12643,7 +14257,8 @@
    "url": "https://www.afaqs.com/news/mktg/how-aretto-plans-to-turn-growing-shoes-into-a-rs-100-crore-business-12811752",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Aretto targets ₹100 Cr run rate by mid-2027."
   },
   {
    "id": "3fe65a0417",
@@ -12655,7 +14270,8 @@
    "url": "https://www.storyboard18.com/influencer-marketing/ai-clones-enter-influencer-contract-talks-as-agencies-push-for-separate-fees-consent-and-usage-limits-114805.htm",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Talent agencies seek extra fees for influencers' AI clones."
   },
   {
    "id": "ae464cfa7a",
@@ -12668,7 +14284,8 @@
    "figure": "$24 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Bharat Semi raised $24 million in seed funding."
   },
   {
    "id": "e789ef7a8c",
@@ -12681,7 +14298,8 @@
    "figure": "₹100 Cr debt",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Xpressbees reports ₹2,874 Cr revenue with ₹370 Cr loss."
   },
   {
    "id": "3b5e6faff9",
@@ -12694,7 +14312,8 @@
    "figure": "Undisclosed",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Ember Cookware sells on its site, marketplaces and quick commerce platforms."
   },
   {
    "id": "a8d10ccf67",
@@ -12707,7 +14326,8 @@
    "figure": "Undisclosed",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "PlayBlue targets 100+ stores in 25 cities."
   },
   {
    "id": "a6e82e9565",
@@ -12720,7 +14340,8 @@
    "figure": "$500 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Torus raised $500 million in Series C funding."
   },
   {
    "id": "53a1e30c51",
@@ -12733,7 +14354,8 @@
    "figure": "$300 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "LangChain has 7,000 customers after raising $300 million."
   },
   {
    "id": "6faa693696",
@@ -12746,7 +14368,8 @@
    "figure": "$130 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Imprint expects $400 million revenue."
   },
   {
    "id": "fcb76fa01a",
@@ -12759,7 +14382,8 @@
    "figure": "$130 Mn to date",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Mavria raised $130 million from $1 billion investors."
   },
   {
    "id": "75210e0d31",
@@ -12772,7 +14396,8 @@
    "figure": "$100 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Rox raises $100 million in Series B funding from General Catalyst and March Capital."
   },
   {
    "id": "352c39846e",
@@ -12785,7 +14410,8 @@
    "figure": "$100 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Databento raised $100 million in Series C funding."
   },
   {
    "id": "2f40aed787",
@@ -12798,7 +14424,8 @@
    "figure": "$100 Mn",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Delix Therapeutics raised $100 million in Series C funding from investors including J&J Innovation."
   },
   {
    "id": "109e138c38",
@@ -12810,7 +14437,8 @@
    "url": "https://doi.org/10.1016/j.jretai.2026.09.002",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "A's studies found five experiments where many visuals lowered purchase intent by some amount."
   },
   {
    "id": "1192943821",
@@ -12822,7 +14450,8 @@
    "url": "https://doi.org/10.1287/mnsc.2024.06740",
    "edition": "2026-11-16-dr",
    "type": "dr",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "ChatGPT cut translation and transcreation jobs, unlike Google Translate which reduced regular jobs by 12.9%."
   },
   {
    "id": "9c90977296",
@@ -12835,7 +14464,8 @@
    "url": "",
    "edition": "2026-11-16-lp",
    "type": "lp",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Grand Theft Auto VI reaches $1 billion in sales before its release."
   },
   {
    "id": "e280fe0312",
@@ -12848,7 +14478,8 @@
    "url": "",
    "edition": "2026-11-16-lp",
    "type": "lp",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Ranbir Kapoor's Ramayana crossed ₹1,000 crore in 8 days."
   },
   {
    "id": "1ba6f8ae16",
@@ -12861,7 +14492,8 @@
    "url": "",
    "edition": "2026-11-16-lp",
    "type": "lp",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Claude experiences errors affecting users for two days."
   },
   {
    "id": "3447fa34fc",
@@ -12874,7 +14506,8 @@
    "url": "",
    "edition": "2026-11-16-lp",
    "type": "lp",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "David Beckham sues Poundland over fragrance sales in a £30 million dispute."
   },
   {
    "id": "83b7438270",
@@ -12887,7 +14520,8 @@
    "url": "",
    "edition": "2026-11-16-lp",
    "type": "lp",
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "sharp": "Tesla sells Cybercab for $29,990 plus $299 monthly fee."
   },
   {
    "id": "bb1566d161",
@@ -14238,7 +15872,8 @@
    "url": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Nvidia loses $855 billion in market value after CEO Jensen Huang resigns."
   },
   {
    "id": "8bfca5a749",
@@ -14250,7 +15885,8 @@
    "url": "https://inc42.com/buzz/openai-brings-api-inference-residency-to-india-to-deepen-enterprise-ai-adoption/",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "OpenAI stores data in India, where 10 crore people use ChatGPT weekly."
   },
   {
    "id": "962795e62e",
@@ -14262,7 +15898,8 @@
    "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "United Airlines bans AI agents from booking flights citing cyber risk."
   },
   {
    "id": "87ff9c1f06",
@@ -14274,7 +15911,8 @@
    "url": "https://entrackr.com/news/paytm-gets-rbis-in-principle-nod-for-wallet-licence-12806445",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Paytm regains wallet business approval, pending 6-month audit."
   },
   {
    "id": "d07db58691",
@@ -14286,7 +15924,8 @@
    "url": "https://inc42.com/buzz/meity-reviews-house-help-platforms-data-collection-process-for-physical-ai-training/",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "The IT ministry reviews Pronto, Snabbit and Urban Company's data collection from under 0.01% of users."
   },
   {
    "id": "5876d7ddb6",
@@ -14298,7 +15937,8 @@
    "url": "https://www.downtoearth.org.in/economy/indias-retail-inflation-hits-two-year-high-of-609-as-food-prices-rise",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Retail inflation hit a two-year high of 6.09% in October, driven by an 8.94% surge in food inflation."
   },
   {
    "id": "2d6a512943",
@@ -14310,7 +15950,8 @@
    "url": "https://entrackr.com/snippets/bodhi-tree-to-acquire-majority-stake-in-restaurant-chain-a2b-for-180-mn-12804797",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Bodhi Tree acquires majority of A2B for $180 million; A2B operates 160 Indian outlets, 30+ abroad, and will prepare listing under chairman Uday Shankar."
   },
   {
    "id": "d70b44709f",
@@ -14322,7 +15963,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/kraft-heinz-outlines-path-sustainable-123200135.html",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Kraft Heinz, a $25 bn food maker, pauses its split, forecasts flat 2027 organic sales and a low single‑digit drop in adjusted operating income."
   },
   {
    "id": "2fd0640ffc",
@@ -14334,7 +15976,8 @@
    "url": "https://entrackr.com/fintrackr/wakefit-posts-rs-452-cr-revenue-and-rs-27-cr-pbt-in-q2-fy27-12804662",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Wakefit Q2 revenue rose 19.9% to ₹452 Cr, while pre‑tax profit jumped 66% to ₹26.5 Cr."
   },
   {
    "id": "580a273ff0",
@@ -14346,7 +15989,8 @@
    "url": "https://entrackr.com/fintrackr/neemans-revenue-jumps-73-to-rs-180-cr-in-fy26-losses-narrow-30-12803572",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Neeman's revenue rose 73% to ₹180 Cr, narrowing its loss to ₹16 Cr, while FY26 ad spend hit ₹45 Cr, 57.1% growth."
   },
   {
    "id": "6f22bde837",
@@ -14358,7 +16002,8 @@
    "url": "https://www.afaqs.com/news/mktg/acko-puts-80-of-media-spend-into-creators-and-ctv-12804410",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Over 18 months, ACKO directed 80 percent of its media spend to creators and connected TV, targeting top-city households."
   },
   {
    "id": "9ffe0d098a",
@@ -14370,7 +16015,8 @@
    "url": "https://www.afaqs.com/news/advertising/kareena-kapoor-khan-brings-the-taste-of-home-to-organic-tattvas-new-ad-12805533",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Kareena Kapoor Khan promotes Organic Tattva taste of home via a digital film, offering products tested for over 250 pesticides, QR coded reports."
   },
   {
    "id": "8d8fce0de7",
@@ -14382,7 +16028,8 @@
    "url": "https://www.socialsamosa.com/experts-speak/wedding-influencer-rate-cards-20-25percent-surge-brands-spend-50-lakh-12765551",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Wedding season influencer rates rise 20‑25%, with big campaigns spending ₹50 lakh to ₹1 crore, while D2C and mid‑size brands invest ₹5‑30 lakh."
   },
   {
    "id": "94b8a09d43",
@@ -14394,7 +16041,8 @@
    "url": "https://www.afaqs.com/news/digital/spotify-launches-audiobooks-in-india-with-over-35-lakh-english-titles-12805969",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Spotify launches Indian audiobook service: 3.5 lakh+ English titles, 7,000 titles in seven Indian languages, ₹199/month for 15 hours, 40% global listener growth."
   },
   {
    "id": "667204d62c",
@@ -14406,7 +16054,8 @@
    "url": "https://www.afaqs.com/news/mktg/111-year-old-maybelline-tweaks-its-tagline-to-modify-the-message-12803345",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Maybelline, a L'Oréal brand, is updating its 35‑year‑old tagline from she to we, expanding the message to all women."
   },
   {
    "id": "891e736665",
@@ -14419,7 +16068,8 @@
    "figure": "₹58 Cr",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Olyv raised ₹58 Cr in a Series C extension, forecasting FY25 revenue ₹338 Cr (+36%) and net profit ₹26 Cr, linking lenders to micro‑merchants."
   },
   {
    "id": "bf1918be06",
@@ -14432,7 +16082,8 @@
    "figure": "₹46.22 Cr",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Baaz Bikes raised ₹46.22 Cr Series B, renting e‑scooters with monthly subscription and battery swaps to Zomato, Swiggy, Zepto and Amazon."
   },
   {
    "id": "fbb727ae39",
@@ -14445,7 +16096,8 @@
    "figure": "$4 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Kutlerri.ai raised four million dollars from Narahari Investments to scale its AI catering agent, which added four hundred fifty thousand dollars for a US five-outlet group."
   },
   {
    "id": "84013145aa",
@@ -14458,7 +16110,8 @@
    "figure": "₹32 Cr",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "AI workflow automation provider Desible.ai raised 32 crore rupees from Prime Venture Partners, processing over 10 million monthly conversations for 40 financial institutions."
   },
   {
    "id": "2433e51c9e",
@@ -14471,7 +16124,8 @@
    "figure": "₹18 Cr",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Climate tech startup mistEO raised 18 crore rupees in seed funding from MGF-Kavachh and Seafund to expand its climate forecasting models."
   },
   {
    "id": "c19ba94560",
@@ -14484,7 +16138,8 @@
    "figure": "₹10 Cr",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Creator platform Rigi raised ten crore rupees at a six hundred seventy crore valuation, backed by Google, with FY25 revenue at nineteen crore rupees and losses at twenty crore rupees."
   },
   {
    "id": "5b578578b8",
@@ -14497,7 +16152,8 @@
    "figure": "₹7.5 Cr",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Titan Capital invested ₹7.5 crore in delivery-led pizza brand Hundo Pizza, which operates seven Mumbai outlets and targets ₹35 crore in run rate."
   },
   {
    "id": "69da87f0aa",
@@ -14510,7 +16166,8 @@
    "figure": "Undisclosed",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Backed by Sachin Tendulkar, recycling marketplace Recykal serves roughly 650 brands including HUL and Samsung, having handled over 3 million tonnes."
   },
   {
    "id": "c755681dde",
@@ -14523,7 +16180,8 @@
    "figure": "Undisclosed",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Jaipur men's grooming brand QB MEN, which claims a 23.8% repeat rate, raised an undisclosed pre-seed round from BeyondSeed."
   },
   {
    "id": "d41b3109e8",
@@ -14536,7 +16194,8 @@
    "figure": "$1 Bn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Mirendil, founded by ex‑Anthropic founders, raised $1 bn Series A in ~5 months, backed by Kleiner Perkins and Clearlake."
   },
   {
    "id": "4d62aac4b2",
@@ -14549,7 +16208,8 @@
    "figure": "$720 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Fractile raised $720 M Series C for its AI computing system; no chip shipped yet, first due 2027, backed by Thrive, Founders Fund, Lightspeed, Redpoint ($7 B)."
   },
   {
    "id": "c4a20fbf0d",
@@ -14562,7 +16222,8 @@
    "figure": "$700 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "UFORCE raised $700M Series A for MAGURA sea drones used in Ukraine, selling to militaries, funded by Valor and UK National Wealth Fund, $6B."
   },
   {
    "id": "077df5bca1",
@@ -14575,7 +16236,8 @@
    "figure": "$500 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Agile Robots, a factory automation firm, raised $500 million Series F, deploying ~20,000 systems and building a plant for 10,000 humanoids annually."
   },
   {
    "id": "04019a5387",
@@ -14588,7 +16250,8 @@
    "figure": "$250 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Tyme Group, a digital bank with 15 million customers in South Africa and the Philippines, raised $250 million in Series D from Nubank and M&G Catalyst."
   },
   {
    "id": "121ca851dd",
@@ -14601,7 +16264,8 @@
    "figure": "$34 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Cocos raised $34 million externally, serves 2.5 million+ clients, generates $150 million annual revenue, and remains profitable."
   },
   {
    "id": "468b6cd7dd",
@@ -14614,7 +16278,8 @@
    "figure": "$3.62 Mn",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "Refilled raised $3.62 million Series A, deploying 42 smart taps that replace bottled drinks with auto‑reordered ingredients; OIF Ventures invested $3.81 million."
   },
   {
    "id": "64a89e12ea",
@@ -14626,7 +16291,8 @@
    "url": "https://doi.org/10.1177/00222437261510017",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "A 220‑million‑parameter AI trained on 10 years of A/B tests generated email subject lines that boosted clicks by 32% across 36 campaigns."
   },
   {
    "id": "9f1279f01c",
@@ -14638,7 +16304,8 @@
    "url": "https://doi.org/10.48550/arxiv.2609.19969",
    "edition": "2026-11-13-dr",
    "type": "dr",
-   "date": "2026-11-13"
+   "date": "2026-11-13",
+   "sharp": "A 552‑B parameter AI model cuts working memory to a quarter, using 8B while reading, 16B while writing and 1M tokens of context."
   },
   {
    "id": "c511ca31fa",
@@ -15131,7 +16798,8 @@
    "url": "https://www.business-standard.com/companies/news/amazon-india-ai-agents-sellers-small-businesses-2030-126111000429_1.html",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Amazon is deploying AI agents for its 2 million Indian sellers, aiming to reach 15 million small businesses by 2030."
   },
   {
    "id": "5ec6b6ea46",
@@ -15143,7 +16811,8 @@
    "url": "https://inc42.com/buzz/ai-financial-services-better-connections-kunal-shah-outlines-three-priorities-for-whatsapp/",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "WhatsApp new head Kunal Shah wants its 3 billion users making bill payments and borrowing money in-app through financial and telecom partners."
   },
   {
    "id": "0b2b2a0b55",
@@ -15155,7 +16824,8 @@
    "url": "https://techcrunch.com/2026/11/10/reddit-is-turning-user-conversations-into-ai-powered-product-reviews/",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Reddit launched Reddit Reviews for US users, using AI to turn user chats into product summaries for about 10,000 items."
   },
   {
    "id": "702a7b52af",
@@ -15167,7 +16837,8 @@
    "url": "https://entrackr.com/fintrackr/blue-tokai-crosses-rs-500-cr-revenue-in-fy26-losses-up-54-12798434",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Blue Tokai coffee chain revenue grew 59% to ₹518 Cr, but losses widened 54% to ₹83 Cr, material costs up 65.5% and cash fell to ₹39 Cr."
   },
   {
    "id": "e6b7468b88",
@@ -15179,7 +16850,8 @@
    "url": "https://www.livemint.com/companies/news/mother-dairy-hikes-milk-prices-by-rs-2-4-per-litre-in-delhi-ncr-from-november-12-check-new-rates-11794378098512.html",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Mother Dairy raised Delhi-NCR milk prices by ₹2 to ₹4 per litre on 12 November amid rising procurement costs."
   },
   {
    "id": "4c455b6dda",
@@ -15191,7 +16863,8 @@
    "url": "https://www.business-standard.com/world-news/pepsico-to-cut-over-1-000-jobs-amid-sluggish-sales-in-north-american-market-126111000389_1.html",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "PepsiCo is cutting about 1,000 North American jobs after Q3 beverage volume fell 2 percent and its earnings forecast was lowered."
   },
   {
    "id": "aded76a845",
@@ -15203,7 +16876,8 @@
    "url": "https://www.afaqs.com/news/advertising/itc-savlon-sings-a-warning-about-indias-love-of-antibiotics-12799575",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "ITC hygiene brand Savlon warns against India's habit of popping antibiotics for minor complaints, linking fewer infections to less antibiotic use."
   },
   {
    "id": "0490e1c1ac",
@@ -15215,7 +16889,8 @@
    "url": "https://www.afaqs.com/news/advertising/campa-cola-makes-festive-preparations-the-star-of-its-new-campaign-12798523",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Campa Cola's McCann India festive campaign highlights preparation over partying, featuring teens, housing societies, and Ravan effigies with Campa as the break."
   },
   {
    "id": "a95b725887",
@@ -15227,7 +16902,8 @@
    "url": "https://inc42.com/buzz/inmobi-secures-naming-rights-for-bengalurus-ibbaluru-metro-station-for-%e2%82%b965-cr/",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "InMobi pays ₹65 crore to rename Bengaluru metro station “InMobi Ibbaluru” for 30 years, boosting the line’s non‑fare income."
   },
   {
    "id": "b5cb88b4c3",
@@ -15240,7 +16916,8 @@
    "figure": "₹150 Cr",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Greenjoules secured ₹150 Cr Series B funding to build a 200,000 litre/day biocrude plant in Khed City, Pune, converting farm waste into renewable fuels."
   },
   {
    "id": "76b517104d",
@@ -15253,7 +16930,8 @@
    "figure": "$750 Mn",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Mercor raised $750 M Series D, now has a $2 B run‑rate, with 91% of revenue from AI labs and 30,000+ experts."
   },
   {
    "id": "9a05591e3d",
@@ -15266,7 +16944,8 @@
    "figure": "$300 Mn",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Path Robotics raised $300 M in Series E, boosting recurring revenue 17‑fold in 18 months; total capital $610 M, post‑money $2.45 B."
   },
   {
    "id": "98ad8d1aaa",
@@ -15278,7 +16957,8 @@
    "url": "https://doi.org/10.1177/00222437261483522",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Store brands earn supermarkets money twice, revealed by a natural experiment on patent expiration, modeling demand and retailer‑supplier bargaining with rare maker data."
   },
   {
    "id": "6438b0d4f4",
@@ -15290,7 +16970,8 @@
    "url": "https://doi.org/10.48550/arxiv.2608.16590",
    "edition": "2026-11-11-dr",
    "type": "dr",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Robots, with frozen AI models, use agents that learn from failures to write checks, tested on two benchmarks: LIBERO-Pro and 18 RoboCasa kitchen tasks."
   },
   {
    "id": "d511ab783c",
@@ -15303,7 +16984,8 @@
    "url": "",
    "edition": "2026-11-11-lp",
    "type": "lp",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Rockstar Games' GTA VI pre‑load launched 10 November, already generating Rp 13 trillion in Indonesia, targeting 30 fps across all consoles."
   },
   {
    "id": "105b9aa0b0",
@@ -15316,7 +16998,8 @@
    "url": "",
    "edition": "2026-11-11-lp",
    "type": "lp",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "US FDA warnings and cheaper foreign imports for GLP-1 drugs like Wegovy and Ozempic will shape consumer demand across two major markets."
   },
   {
    "id": "1a103a8436",
@@ -15329,7 +17012,8 @@
    "url": "",
    "edition": "2026-11-11-lp",
    "type": "lp",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Disney+ premiered K‑drama The Remarried Empress one day early, winning Gen Z and global viewers."
   },
   {
    "id": "8b9785cfdc",
@@ -15342,7 +17026,8 @@
    "url": "",
    "edition": "2026-11-11-lp",
    "type": "lp",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "Singapore Airlines' influencer-led reveal of business class seats sparked online backlash as critics challenged the airline's claim of carefully selected colours, materials and finishes."
   },
   {
    "id": "55acd342c6",
@@ -15355,7 +17040,8 @@
    "url": "",
    "edition": "2026-11-11-lp",
    "type": "lp",
-   "date": "2026-11-11"
+   "date": "2026-11-11",
+   "sharp": "An 11‑day‑old baby bled for hours before receiving a vitamin‑K shot, with rising parental refusals of the routine newborn injection."
   },
   {
    "id": "783dd554c5",
@@ -15705,7 +17391,8 @@
    "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
    "edition": "2026-11-10-dr",
    "type": "dr",
-   "date": "2026-11-10"
+   "date": "2026-11-10",
+   "sharp": "Anthropic is moving ahead with its IPO, though some investors want a valuation below the $1.5 trillion discussed last week."
   },
   {
    "id": "1968b468fb",
@@ -15717,7 +17404,8 @@
    "url": "https://entrackr.com/news/physicswallah-cites-ai-efficiencies-for-job-cuts-offline-biz-faces-profit-pressure-earmarks-20-mn-for-ma-12795872",
    "edition": "2026-11-10-dr",
    "type": "dr",
-   "date": "2026-11-10"
+   "date": "2026-11-10",
+   "sharp": "India's PhysicsWallah cut staff to 19,100, citing AI writing 90% of its code, while reserving under $20 Mn for acquisitions."
   },
   {
    "id": "1adc495488",
@@ -15729,7 +17417,8 @@
    "url": "https://techcrunch.com/2026/11/09/meta-expands-instagrams-ai-age-guessing-tech-globally/",
    "edition": "2026-11-10-dr",
    "type": "dr",
-   "date": "2026-11-10"
+   "date": "2026-11-10",
+   "sharp": "Facing up to $18 billion in US state settlements, Instagram is rolling out worldwide AI age-guessing via bone structure to enforce teen protections."
   },
   {
    "id": "ebe76ff6f8",
@@ -15741,7 +17430,8 @@
    "url": "https://inc42.com/features/beauty-brands-go-quick-commerce-first/",
    "edition": "2026-11-10-dr",
    "type": "dr",
-   "date": "2026-11-10"
+   "date": "2026-11-10",
+   "sharp": "Redseer values beauty quick commerce at about $1 billion annually, with brands like Renee seeing quick-commerce sales jump from 3% to over 13%."
   },
   {
    "id": "a74fd1b330",
@@ -15753,7 +17443,8 @@
    "url": "https://www.businesstoday.in/markets/stocks/story/jubilant-foodworks-clsa-cuts-target-price-after-q2-results-stock-tanks-5-566518-2026-11-09",
    "edition": "2026-11-10-dr",
    "type": "dr",
-   "date": "2026-11-10"
+   "date": "2026-11-10",
+   "sharp": "Jubilant FoodWorks reported an 11.5 percent sales increase and a 4.1 percent rise in Domino's same-store growth, yet its stock fell 5 percent."
   },
   {
    "id": "22b0122c83",
