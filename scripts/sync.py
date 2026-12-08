@@ -61,7 +61,8 @@ NEWS_HEADS = {
 }
 
 MONTHS = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
-DATE_RE = re.compile(rf"\b\d{{1,2}} (?:{MONTHS})[a-z]* 20\d\d\b")
+# "7 Dec 2026", "7 December 2026" or "2026-12-07" (the emails have used both)
+DATE_RE = re.compile(rf"\b\d{{1,2}} (?:{MONTHS})[a-z]* 20\d\d\b|\b20\d\d-[01]\d-[0-3]\d\b")
 SHORT_DATE_RE = re.compile(rf"\b\d{{1,2}} (?:{MONTHS})\b")
 URL_RE = re.compile(r"\((https?://[^)\s]+)\)|(https?://\S+)")
 ROMAN_RE = re.compile(r"^(?:#+\s*)?(I|II|III|IV|V|VI)\.\s+(.+)$")
@@ -346,8 +347,24 @@ def parse_notes(lines: list[str], date: str, ed_id: str) -> list[dict]:
 
 def parse_funding(lines: list[str], date: str, ed_id: str) -> list[dict]:
     text = "\n".join(lines)
-    starts = list(re.finditer(r"\|\s*\[([^\]]+)\]\((https?://[^)]+)\)", text))
+    # A row starts with a linked company name, after a "|" or at the start of a line (both styles occur).
+    starts = list(re.finditer(r"(?m)(?:^|\|)[ \t]*\[([^\]]+)\]\((https?://[^)]+)\)", text))
     cards = []
+    if not starts:
+        # Plain table rows with no link: | Company | Indian | **$12.5 Mn** · Series A · ... | Industry | About |
+        for raw in lines:
+            cells = [clean(c) for c in raw.strip().strip("|").split("|")]
+            if len(cells) < 5 or cells[0].lower() in ("company", "") or set(cells[0]) <= set("-: "):
+                continue
+            company, origin, amount, industry, about = cells[:5]
+            amt_parts = [p.strip() for p in amount.split(" · ")]
+            money, stage = amt_parts[0], (amt_parts[1] if len(amt_parts) > 1 else "")
+            investors = " · ".join(amt_parts[2:])
+            body = about + (f" Investors: {investors}." if investors else "")
+            cards.append({"id": card_id(ed_id, "fund", company), "theme": "funding", "section": industry or "Funding",
+                          "headline": f"{company} raised {money}" + (f" ({stage})" if stage else ""),
+                          "body": body.strip(), "source": f"{origin.split(' (')[0]} round" if origin else "",
+                          "url": "", "figure": money})
     for raw in lines:
         m = re.match(r"^-\s*\*\*(.+?)\*\*\s*\(([^)]+)\)\s*—\s*(.+)$", raw.strip())
         if not m:
@@ -493,11 +510,12 @@ def parse_launch_pad(path: Path) -> tuple[dict, list[dict]]:
             part = "launches"
             continue
         if part == "spikes":
-            m = re.match(r"^\*\*\d+\.\s*(.+?)\*\*\s*(?:\((.+)\))?\s*$", s)
+            # "**1. Term**", "**1. Term** (Market · 2K+ searches)" or "**1. Term** — Market · 2K+ searches"
+            m = re.match(r"^\*\*\d+\.\s*(.+?)\*\*\s*(?:\((.+)\)|(?:—|–|-)\s*(.+))?\s*$", s)
             if not m:
                 continue
             term = clean(m.group(1))
-            meta, why, take = clean(m.group(2) or ""), "", ""
+            meta, why, take = clean(m.group(2) or m.group(3) or ""), "", ""
             for s2 in [clean(x).lstrip("- ").strip() if not x.startswith(("_", "*")) or x.startswith("**") else x for x in stripped[i + 1:i + 12]]:
                 if re.match(r"^(\*\*)?\d+\.", s2) or s2.startswith(("**Everything else", "Everything else", "##")):
                     break
@@ -520,8 +538,26 @@ def parse_launch_pad(path: Path) -> tuple[dict, list[dict]]:
                 "url": "",
             })
         elif part == "launches":
-            if s.startswith("### "):
-                category = clean(s[4:]).title().replace("Ai ", "AI ").replace("Ai&", "AI &")
+            if s.startswith("### ") or (re.match(r"^[A-Z][A-Z &]{5,}$", s) and "|" not in s):
+                category = clean(s.lstrip("# ")).title().replace("Ai ", "AI ").replace("Ai&", "AI &")
+                continue
+            # Test-edition layout: **Name** / tagline · [See it](url) / What it does: ... / Idea angle: ...
+            bm = re.match(r"^\*\*([^*]{2,60})\*\*$", s)
+            if bm and i + 1 < len(stripped) and "producthunt.com" in stripped[i + 1]:
+                nxt = stripped[i + 1]
+                tagline = clean(nxt.split(" · [")[0])
+                what, angle = "", ""
+                for s2 in stripped[i + 2:i + 8]:
+                    if s2.startswith("**") and s2.endswith("**"):
+                        break
+                    if s2.lower().startswith("what it does:"):
+                        what = clean(s2.split(":", 1)[1])
+                    elif s2.lower().startswith("idea angle:"):
+                        angle = clean(s2.split(":", 1)[1])
+                name = clean(bm.group(1))
+                cards.append({"id": card_id(ed_id, "ph", name), "theme": "new-products",
+                              "section": category or "Product Hunt", "headline": f"{name}: {tagline}" if tagline else name,
+                              "body": what, "take": angle, "source": "Product Hunt", "url": first_url(nxt), "figure": ""})
                 continue
             m = re.match(r"^\|\s*\[([^\]]+)\]\((https?://[^)]+)\)\s*(?:(?:—|<br>|:)\s*(.+?))?\s*\|(.+)$", s)
             if m:

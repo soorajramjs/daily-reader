@@ -77,6 +77,37 @@ def check_edition(path: Path, kind: str) -> tuple[dict, list[str]]:
         made = sum(1 for c in cards if c["theme"] in NEWS)
         if anchors != made:
             probs.append(f"count    {anchors} news items in file, {made} cards made")
+        # Every section the email has must give at least one card. This does not depend on how the
+        # parser spots items, so a new date or headline style can't hide a whole section.
+        themes = {c["theme"] for c in cards}
+        current = None
+        filled: dict[str, int] = {}
+        for ln in sec.get("news", []):
+            head = ln.strip().lstrip("#").strip().upper()
+            if head in sync.NEWS_HEADS:
+                current = sync.NEWS_HEADS[head]
+                filled.setdefault(current, 0)
+            elif current and len(ln.strip()) > 40:
+                filled[current] += 1
+        for theme, lines in filled.items():
+            if lines and theme not in themes:
+                probs.append(f"missing  the email has a {sync.THEMES[theme]} section, but no cards came from it")
+        checks = {"funding": "funding", "research": "research"}
+        if sync.INCLUDE_NOTES:
+            checks["notes"] = "my-notes"
+        for part, theme in checks.items():
+            body = [x for x in sec.get(part, []) if len(x.strip()) > 40]
+            if len(body) >= 2 and theme not in themes:
+                probs.append(f"missing  the email has a {part} section, but no cards came from it")
+    elif kind == "lp":
+        text = "\n".join(raw)
+        if re.search(r"What the world is searching", text) and not any(c["theme"] == "search-spikes" for c in cards):
+            probs.append("missing  the email has search spikes, but no cards came from them")
+        if "producthunt.com" in text and not any(c["theme"] == "new-products" for c in cards):
+            probs.append("missing  the email has Product Hunt launches, but no cards came from them")
+    elif kind == "cw":
+        if not any(c["section"] == "FMCG cost map" for c in cards):
+            probs.append("missing  no cost-map rows came from this Commodity Watch")
     return ed, probs
 
 
