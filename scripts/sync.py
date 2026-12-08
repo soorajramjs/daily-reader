@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 INCLUDE_NOTES = True  # "From your notes" + "Connects to your notes" are published
-MAX_AI_PER_RUN = 100  # the switchboard key for this app allows 300 calls a day; the rest is left for Ask
+MAX_AI_PER_RUN = 75  # sync key (SYNC_SWITCHBOARD_KEY) allows 150 a day = two runs; Ask has its own key
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -687,7 +687,8 @@ PARSERS = {"dr": parse_daily_reader, "lp": parse_launch_pad, "cw": parse_commodi
 # ---------------------------------------------------------------- AI one-liners
 def ai_sharp_lines(cards: list[dict]) -> None:
     url = os.environ.get("SWITCHBOARD_URL")
-    key = os.environ.get("SWITCHBOARD_KEY")
+    # Its own key, so the sync can never use up the Ask box's daily allowance.
+    key = os.environ.get("SYNC_SWITCHBOARD_KEY") or os.environ.get("SWITCHBOARD_KEY")
     cache_path = CONTENT / "ai-sharp.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     if not url or not key:

@@ -52,8 +52,8 @@ Both parts go through my [inference-switchboard](../../inference-switchboard), u
 
 | Where | What | Lane | If the switchboard is down |
 |---|---|---|---|
-| `sync.py --ai` on my PC | One sharp line (max 22 words) per new card, for Shorts | `fast` | Cards show their headline; the gap is filled next run |
-| `/api/ask` on Vercel | Answers a question from the 10 best-matching cards, citing them | `smart` | The Ask page says it's busy and links to search |
+| `sync.py --ai` on my PC (own key, `SYNC_SWITCHBOARD_KEY`, 150 a day) | One sharp line (max 24 words) per new card, for Shorts | `fast` | Cards show their headline; the gap is filled next run |
+| `/api/ask` on Vercel (key `SWITCHBOARD_KEY`, 1,000 a day) | Answers a question from the 10 best-matching cards, citing them | `smart` | The Ask page says it's busy and links to search |
 
 - Sharp lines are cached in `content/ai-sharp.json`, so each card is written once and never re-billed.
 - Put `SWITCHBOARD_URL` and `SWITCHBOARD_KEY` in `.env.local` for the sync, and in Vercel's settings for the Ask box.

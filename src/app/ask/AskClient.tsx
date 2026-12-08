@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-type Cite = { n: number; date: string; type: string; headline: string; url: string };
+type Cite = { n: number; label: string; title: string; href: string; url: string };
 
 const EXAMPLES = [
   "Which FMCG categories are most squeezed by input costs?",
@@ -96,15 +96,17 @@ export default function AskClient() {
           {cites.map((c) => (
             <div key={c.n} className="item">
               <div className="lab">
-                [{c.n}] {c.type} · <Link href={`/day/${c.date}`}>{c.date}</Link>
+                [{c.n}] <Link href={c.href}>{c.label}</Link>
               </div>
               <h3>
                 {c.url ? (
                   <a className="plain" href={c.url} target="_blank" rel="noreferrer">
-                    {c.headline}
+                    {c.title}
                   </a>
                 ) : (
-                  c.headline
+                  <Link className="plain" href={c.href}>
+                    {c.title}
+                  </Link>
                 )}
               </h3>
             </div>
