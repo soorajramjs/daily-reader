@@ -12,6 +12,16 @@
  },
  "editions": [
   {
+   "id": "2026-12-09-dr",
+   "type": "dr",
+   "name": "Daily Reader",
+   "date": "2026-12-09",
+   "title": "Swiggy Instamart to exit ~10 smaller cities as its quarterly loss hits ₹895 Cr",
+   "summary": "Swiggy's Instamart pulls out of about 10 smaller cities, PhonePe turns its first profit, and FMCG leaders are told to trade margin for volume. slice raised $100 Mn, a Journal of Marketing paper says your body's age beats your birthday for predicting spending, and your notes run from PepsiCo's snack equation to AI's debt.",
+   "consolidated": false,
+   "count": 29
+  },
+  {
    "id": "2026-12-08-lp",
    "type": "lp",
    "name": "Launch Pad",
@@ -726,6 +736,432 @@
  ],
  "cards": [
   {
+   "id": "9ff53ea5f0",
+   "theme": "ecommerce-ai",
+   "section": "E-commerce & AI",
+   "headline": "Swiggy Instamart to exit ~10 smaller cities as its quarterly loss hits ₹895 Cr",
+   "body": "Instamart plans to leave about 10 mostly Tier II and III cities. Its adjusted EBITDA loss widened to ₹895 Cr in Q2 FY27, though Swiggy says losses have peaked; the shares jumped up to 9.9%.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/",
+   "connects": "for the long tail cities they restrict the number of stores [75% of store additions happen in the top 10 cities] (Summary- Sauce Consumer Trends 2025). This confirms your note: quick commerce pays in dense top cities, and the smaller ones are the first to be cut.",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Swiggy Instamart will exit roughly 10 Tier II/III cities as its Q2 FY27 adjusted EBITDA loss widens to ₹895 cr, while shares rise 9.9%."
+  },
+  {
+   "id": "fc44d319ef",
+   "theme": "ecommerce-ai",
+   "section": "E-commerce & AI",
+   "headline": "PhonePe turns profitable with ₹201 Cr in H1 FY27 and buys Flipkart's lending arm",
+   "body": "PhonePe posted its first group profit, ₹201 Cr, as revenue rose 25% to ₹4,889 Cr and lending revenue rose 143%. It will buy Flipkart Finance for an initial ₹56.7 Cr, subject to RBI approval.",
+   "source": "Entrackr",
+   "url": "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "PhonePe posts ₹201 Cr profit in H1 FY27."
+  },
+  {
+   "id": "8420b5782e",
+   "theme": "ecommerce-ai",
+   "section": "E-commerce & AI",
+   "headline": "Blinkit's price gap over the cheapest rival shrinks to 12%; Eternal tops $42 Bn",
+   "body": "Eternal hit a record ₹404.65 a share, a $42.2 Bn value. A Kotak note says Blinkit's price premium fell from about 28% to 12% in three months as Zepto and Flipkart cut discounts.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Blink's price premium dropped from 28% to 12% in three months, while Eternal hit a record $42.2B valuation."
+  },
+  {
+   "id": "7f6007ddba",
+   "theme": "fmcg-consumer",
+   "section": "FMCG & Consumer",
+   "headline": "FMCG leaders urge giving up peak margins for volume; BCG sees ~12% consumption growth",
+   "body": "At the CII FMCG Summit, leaders said big FMCG firms should reinvest high margins in ads, innovation and distribution. BCG's Abheek Singhi forecast about 12% nominal consumption growth over 2–3 years, with a weak monsoon a rural risk.",
+   "source": "Punjab Kesari (ANI)",
+   "url": "https://english.punjabkesari.com/business/fmcg-leaders-seek-budget-push-to-boost-consumption-urge-companies-to-reinvest-peak-margins",
+   "connects": "Debate is going to shift from revenue growth to profitability / margin growth. (Summary- JP Morgan Indian Economy - Conference). The summit pushes the other way: spend margin to buy volume. Your note's own caveat, how durable volume growth is, is the crux.",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "BCG forecasts 12% consumption growth for FMCG firms over 2-3 years."
+  },
+  {
+   "id": "86f89e1e13",
+   "theme": "fmcg-consumer",
+   "section": "FMCG & Consumer",
+   "headline": "Boba Bhai's early investor exits part of its stake at 6.3x; revenue up to ₹70 Cr",
+   "body": "Warmup Ventures sold part of its stake for a 6.3x return in Boba Bhai's $18 Mn Series B. The bubble-tea chain has 120+ stores; FY26 revenue rose to about ₹70 Cr from ₹28 Cr, with a ₹12.5 Cr loss.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/warmup-ventures-partially-exits-boba-bhai-with-6-3x-return/",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Boba Bhai's revenue rises to ₹70 Cr with a ₹12.5 Cr loss."
+  },
+  {
+   "id": "b0b60ad93f",
+   "theme": "fmcg-consumer",
+   "section": "FMCG & Consumer",
+   "headline": "Diaper maker Swara lists flat at its ₹111 IPO price after a 0.66x subscription",
+   "body": "FirstCry's diaper maker listed at ₹111 on BSE, equal to its IPO price, after its cut-down ₹631.69 Cr issue was subscribed only 0.66 times. FY26 revenue was ₹1,163.9 Cr, up 23.4%.",
+   "source": "Entrackr",
+   "url": "https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "FirstCry’s diaper maker listed at ₹111 on BSE, matching its IPO price after a 0.66x subscription; FY26 revenue rose 23.4% to ₹1,163.9 Cr."
+  },
+  {
+   "id": "5fda425bbd",
+   "theme": "ads-launches",
+   "section": "Ads & Brand Launches",
+   "headline": "Zee's microdrama app BULLET grows Mom Talks sponsorship 65%; Cadbury, Sensodyne sign on",
+   "body": "Season 2 sponsorship revenue rose 65%, with brands like Cadbury Dairy Milk Milkinis and Sensodyne Pronamel Kids. Branded content is 70–75% of BULLET's ad revenue; average deals are ₹35–40 lakh.",
+   "source": "afaqs!",
+   "url": "https://www.afaqs.com/news/mktg/bullets-mom-talks-sees-sponsorship-revenue-soar-65-as-brands-embrace-bite-sized-content-12878504",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Zee’s BULLET microdrama app’s season‑two sponsorship revenue jumped 65%, with Cadbury Dairy Milk Milkinis and Sensodyne Pronamel Kids on board."
+  },
+  {
+   "id": "df6be9e3ed",
+   "theme": "ads-launches",
+   "section": "Ads & Brand Launches",
+   "headline": "Titan signs Sobhita Dhulipala for women's watches, now over 25% of its watch range",
+   "body": "The 'Unapologetically Iconic' campaign pairs a new women's collection, priced ₹4,000–17,000, with the actor's evening looks. Women's watches are over 25% of Titan's watch portfolio.",
+   "source": "afaqs!",
+   "url": "https://www.afaqs.com/news/advertising/titan-highlights-womens-personal-style-with-sobhita-dhulipala-12874372",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Titan's women's watches are over 25% of its range."
+  },
+  {
+   "id": "4608760638",
+   "theme": "ads-launches",
+   "section": "Ads & Brand Launches",
+   "headline": "India Gate rice launches a 6-poet spoken-word series, starting with Piyush Mishra",
+   "body": "KRBL's India Gate launched 'Spoken': six artists each perform a poem on an Indian value, with the brand kept out of the poems. Piyush Mishra's episode releases on 10 December on YouTube and Reels.",
+   "source": "afaqs!",
+   "url": "https://www.afaqs.com/news/advertising/india-gate-explores-indian-values-through-spoken-with-piyush-mishra-12877109",
+   "connects": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "KRBL's India Gate rice launches a six-artist spoken‑word series, starting with Piyush Mishra on 10 December via YouTube and Reels."
+  },
+  {
+   "id": "0d0af329b4",
+   "theme": "funding",
+   "section": "Digital banking",
+   "headline": "slice raised $100 Mn Two tranches (Goodwater Capital, Neo Group)",
+   "body": "Deposits reached ₹7,352 Cr (Nov 2026) from ₹1,695 Cr two years earlier; 20 Mn+ users. H1 FY27 net profit ₹63.98 Cr. Model: small finance bank earning from lending, credit cards, deposits and UPI products. Investors: ~$570 Mn (~₹5,300 Cr) valuation.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/news/slice-announces-100-mn-funding-at-570-mn-valuation-12877260",
+   "figure": "$100 Mn Two tranches",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Slice, a small finance bank, raised $100 M in two tranches, reaching deposits ₹7,352 Cr and 20 M+ users, with H1 FY27 net profit ₹63.98 Cr."
+  },
+  {
+   "id": "cb15104753",
+   "theme": "funding",
+   "section": "Cloud kitchens & QSR",
+   "headline": "Curefoods raised ₹125 Cr Debt (BlackSoil Capital)",
+   "body": "FY26 revenue up 23% to ₹916.2 Cr; loss widened to ₹192.2 Cr. Money goes to working capital and Krispy Kreme outlets at airports and multiplexes. Model: runs food brands (EatFit, CakeZone, Nomad Pizza, Krispy Kreme) via cloud kitchens and outlets.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
+   "figure": "₹125 Cr Debt",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Curefoods raised ₹125 crore debt; FY26 revenue rose 23% to ₹916.2 crore, loss widened ₹192.2 crore, funding supports working capital and Krispy Kreme airport outlets."
+  },
+  {
+   "id": "4f160e5ef0",
+   "theme": "funding",
+   "section": "Solar & energy tech",
+   "headline": "Ecozen Solutions raised Over $10 Mn Debt (lenders not named)",
+   "body": "FY26 revenue ~₹1,492 Cr, up 30%; 6 lakh+ solar pump controllers deployed. Building a 3–4 GW plant in Talegaon, Maharashtra. Model: makes and sells solar pump controllers, cold storage and rooftop solar, with financing.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454",
+   "figure": "Over $10 Mn Debt",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Ecozen Solutions raised over $10 million debt, forecasts FY26 revenue of ₹1,492 Cr, deployed 600k+ solar pump controllers, building 3‑4 GW plant in Talegaon."
+  },
+  {
+   "id": "271b76ebe7",
+   "theme": "funding",
+   "section": "D2C kids' lifestyle",
+   "headline": "Basil raised ₹60 Cr Series A (Vertex Ventures (lead), Prime Venture Partners)",
+   "body": "Founded Feb 2024; 3 lakh+ families served, 5x growth FY25 to FY26, ₹80 Cr annual run-rate. Moving into school essentials and offline. Model: sells patented kids' lunchboxes, bottles and bags via its site, Amazon and quick commerce.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
+   "figure": "₹60 Cr Series A",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Basil serves 3 lakh+ families with ₹80 Cr annual run-rate."
+  },
+  {
+   "id": "595ed0f6c9",
+   "theme": "funding",
+   "section": "Thermal energy storage",
+   "headline": "EarthEn Energy raised $4.2 Mn Seed (Transition VC (lead))",
+   "body": "Its HEAT Battery stores factory waste heat in ceramic pebbles for 4–24 hours; projects in India, UAE, Europe and a US pilot. Model: builds heat and power storage systems for industrial customers; pricing not stated.",
+   "source": "Indian round",
+   "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
+   "figure": "$4.2 Mn Seed",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "EarthEn Energy raised $4.2 M seed to deploy HEAT Battery storing waste heat in ceramic pebbles for 4–24 hours in India, UAE, Europe, US."
+  },
+  {
+   "id": "e186942c2d",
+   "theme": "funding",
+   "section": "D2C fragrance",
+   "headline": "Blur India raised Undisclosed Seed (The Chennai Angels (lead), Kerala Angels)",
+   "body": "Youth fragrance brand founded 2022; won the ELLE Beauty Award 2024. Funds go to D2C, e-commerce and new products. Model: digital-first brand selling fragrances to young Indians online.",
+   "source": "Indian round",
+   "url": "https://dealroom.co/news/179110-fragrance-startup-blur-india-raises-seed-round-from-the-chennai-angels/",
+   "figure": "Undisclosed Seed",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Blur India, a youth fragrance brand, raised undisclosed seed funds in 2022."
+  },
+  {
+   "id": "bcdb188c98",
+   "theme": "funding",
+   "section": "Defence autonomy",
+   "headline": "Overland AI raised $360 Mn Series B (incl. $60 Mn debt) (Benchmark)",
+   "body": "Seattle maker of self-driving ground vehicles used by the US Army and Marines; $230 Mn+ in contracts won. Model: sells autonomous vehicles and software to military customers under contract. Investors: $1.5 Bn valuation.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/179946-overland-ai-raises-360m-series-b-to-build-autonomous-military-vehicles-a/",
+   "figure": "$360 Mn Series B (incl. $60 Mn debt)",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Overland AI raises $360 million at $1.5 billion valuation."
+  },
+  {
+   "id": "4b5c050792",
+   "theme": "funding",
+   "section": "Quantum computing",
+   "headline": "Atom Computing raised $355 Mn Late-stage (USIT (lead))",
+   "body": "Raised a $100 Mn Series C about six months earlier; aims for a fault-tolerant machine by 2029–30. Model: builds neutral-atom quantum computers; revenue model not stated. Investors: $5.9 Bn valuation.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/179920-atom-computing-raises-355m-at-5-9b-valuation/",
+   "figure": "$355 Mn Late-stage",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Atom Computing raised $355 million at a $5.9 billion valuation."
+  },
+  {
+   "id": "234d4d4357",
+   "theme": "funding",
+   "section": "Enterprise AI agents",
+   "headline": "Brain Co. raised $150 Mn Series B (Kleiner Perkins)",
+   "body": "Builds auditable AI agents for insurers, banks, real estate and governments. Model: embeds engineers with clients, starting with one process (claims, underwriting, permits) and expanding. Investors: $1 Bn valuation.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/",
+   "figure": "$150 Mn Series B",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Brain Co. raised $150 million at a $1 billion valuation."
+  },
+  {
+   "id": "a72cd7667b",
+   "theme": "funding",
+   "section": "Robot training data",
+   "headline": "Mecka raised $126 Mn Series C (Lightspeed)",
+   "body": "Founded April 2025; says it hit a $100 Mn revenue run rate in June. Raised a $60 Mn Series B in October. Model: captures human touch and motion data with gloves and cameras, sold to labs training humanoid robots. Investors: $1.4 Bn valuation.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/180091-mecka-raises-126m-series-c-at-1-4b-valuation-for-robot-training-data/",
+   "figure": "$126 Mn Series C",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Mecka hits $100Mn revenue run rate with $126Mn Series C funding."
+  },
+  {
+   "id": "a341add577",
+   "theme": "funding",
+   "section": "Two-wheeler rental (Brazil)",
+   "headline": "Mottu raised $125 Mn Late-stage (Uber (lead), Baillie Gifford)",
+   "body": "~250,000 motorcycles in Brazil and Mexico; ~$400 Mn revenue expected this year (+64%); profitable since 2024. Model: rents motorcycles plus servicing to delivery and bike-taxi riders who can't get bank loans. Investors: $1.2 Bn valuation.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/180068-uber-leads-125m-round-in-brazil-s-mottu-at-1-2b-valuation/",
+   "figure": "$125 Mn Late-stage",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Mottu is valued at $1.2 billion after raising $125 million."
+  },
+  {
+   "id": "dea738abfb",
+   "theme": "funding",
+   "section": "Consumer telehealth (Singapore)",
+   "headline": "Ordinary Folk raised $7 Mn Series B first close (Rohto Pharmaceutical, Monk's Hill Ventures)",
+   "body": "Owns the Noah and Zoey brands; ~200,000 users in Singapore, Hong Kong and Japan; metabolic-care revenue up 209%. Model: online consults and prescriptions for hair loss, weight, sexual and hormonal health, with its own pharmacy.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/180137-ordinary-folk-raises-7m-series-b-first-close-for-japan-push/",
+   "figure": "$7 Mn Series B first close",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Ordinary Folk has 200,000 users and 209% revenue growth in metabolic care."
+  },
+  {
+   "id": "00b09a07db",
+   "theme": "funding",
+   "section": "AI food ordering (US)",
+   "headline": "Bites raised $6 Mn Seed (GV (lead), Premji Invest)",
+   "body": "From ex-Grubhub CEO Matt Maloney; 100,000+ restaurants listed within a month; ordering live inside ChatGPT. Model: flat $1 fee per order, a commission-free alternative to DoorDash and Uber Eats.",
+   "source": "International round",
+   "url": "https://dealroom.co/news/179960-grubhub-co-founder-s-ai-native-ordering-app-bites-raises-6m-seed/",
+   "figure": "$6 Mn Seed",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Bites lists 100,000+ restaurants with a $1 fee per order model."
+  },
+  {
+   "id": "8d6cbf3a65",
+   "theme": "research",
+   "section": "Consumer insight",
+   "headline": "Your body's age predicts spending better than your birthday",
+   "body": "Biological age captures parts of ageing that birth-date age misses, and improves predictions of consumer activities and spending. It helps most where energy, health and thinking limit what people do: technology use, social and physical activity, and discretionary entertainment spend. It adds little for routine or necessity buying. The effect runs through chronic disease, cognition and vitality, not how healthy people feel.",
+   "source": "Journal of Marketing",
+   "url": "https://doi.org/10.1177/00222429261508777",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "Biological age predicts consumer spending better than birth age, especially for discretionary entertainment spend."
+  },
+  {
+   "id": "22b43acce5",
+   "theme": "research",
+   "section": "Ai solving problems",
+   "headline": "Chatbot brains can run robots after one demo",
+   "body": "With no robot training, it succeeded 53.2% of the time on RoboTwin, beating a leading robot-trained model (46.0%). One example lifted that to 73.6%, 15.2 points above the best previous agent method. On RoboDojo, success rose from 35.67% to 47.17%. Real robots: 9 of 10 block-in-basket tries worked, 5 of 10 block stacks, and 0 of 10 cloth folds. Plans make sense, but fine motion still fails.",
+   "source": "arXiv (Tencent, Tsinghua)",
+   "url": "https://doi.org/10.48550/arxiv.2609.22966",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09",
+   "sharp": "RoboTwin and RoboDojo models achieved 53.2% and 47.17% success rates respectively."
+  },
+  {
+   "id": "060b9b623f",
+   "theme": "my-notes",
+   "section": "Pepsico India Foods (CMO inputs)",
+   "headline": "Culture, context, need: the snack equation",
+   "body": "Behavior: ~ Dynamic equation built on three pillars. Snacking choice = Culture + Context + Needs. ~ Context ~ why you are snacking? In home, OOH, alone, with people? ~ Needs ~ are you looking at it because you need fuel, moodshift, munch while doing something? Social snacking? In snacking world ~ you must understand the above equation.",
+   "meaning": "what snack someone picks depends on three things together: local taste (culture), the setting (home, outside, alone or in company) and the job the snack does (fuel, mood lift, munching, sharing).",
+   "take": "a launch brief could name all three, not just the flavour. The same PepsiCo note says India \"refuses to homogenise\", so culture may vary by state even when context and need match.",
+   "tags": [
+    "Snacks & Confectionery",
+    "Occasions & Seasonality",
+    "PepsiCo"
+   ],
+   "source": "Pepsico India Foods (CMO inputs)",
+   "url": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "0da8aea056",
+   "theme": "my-notes",
+   "section": "The Choice Factory",
+   "headline": "Shoppers can't see what moved them",
+   "body": "Example: Retail chain ran German Music and French Music and basis Music, the French and German wine saw sales spike. But when asked consumers they put Music as least important factor. Post rationalisation or confabulation at play here.",
+   "meaning": "French music sold more French wine and German music more German wine, yet shoppers rated music the least important reason. People invent reasons after the fact (\"confabulation\").",
+   "take": "asking \"why did you buy?\" misses cues like this. It pairs with note 1: \"context\" drives snacking, but shoppers may not tell you so; test it in store instead.",
+   "tags": [
+    "Market Research",
+    "Retail",
+    "Beverages"
+   ],
+   "source": "The Choice Factory",
+   "url": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "32037a513f",
+   "theme": "my-notes",
+   "section": "DSG Consumer Partner, Deepak Shahdadpuri",
+   "headline": "Old Bombay recipes, made current",
+   "body": "Bombay Canteen ~ traditional bombay recipes made relevant for current India. Veronica's, and Papa's",
+   "meaning": "an investor's example of restaurants that take familiar local food and present it for today's diners. The same note says Papa's seats 12, opens 4 days a week, and serves only 48 people a week.",
+   "take": "\"heritage, made current\" works for packaged food too. A tiny, scarce outlet like Papa's builds a brand name before it builds scale.",
+   "tags": [
+    "Restaurants & Food Delivery",
+    "Experiences & Nostalgia",
+    "Case Study"
+   ],
+   "source": "DSG Consumer Partner, Deepak Shahdadpuri",
+   "url": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "a63029324d",
+   "theme": "my-notes",
+   "section": "AI infrastructure and NeoCloud funding",
+   "headline": "When AI spending outran the cash",
+   "body": "Historically ~ for the hyperscalers, the capex was always less than operating cash flow. And they usually used most of the cash flow to fund their infrastructure.",
+   "meaning": "big cloud firms (Google, Meta, Amazon, Oracle) used to pay for data centres from their own cash. Your note adds: in 2025 their capex was $415 Bn against $603 Bn of cash flow; in 2026 capex ran higher, so they borrowed.",
+   "take": "this follows yesterday's SoftBank note from the same reading. Debt-funded build-outs are more fragile if AI demand slows.",
+   "tags": [
+    "AI Infrastructure"
+   ],
+   "source": "AI infrastructure and NeoCloud funding",
+   "url": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "a688452143",
+   "theme": "my-notes",
+   "section": "System1 Social Media Content - Creator - Short form content Effectiveness 2026",
+   "headline": "A famous creator works better with fit",
+   "body": "Ensure that recognizable creator is a good Brand Fit for your audience as well, and the effect is bigger again.",
+   "meaning": "a creator the audience knows lifts an ad; one who also suits the brand lifts it further. The same report says getting creative quality, creator fame and brand fit right lifts brand memory almost 4x.",
+   "take": "fame alone is the easy part to buy. Today's Titan and Sobhita Dhulipala story (section I) is a bet on fit: a style-led actor for a style-led women's range.",
+   "tags": [
+    "Influencer & Creator Marketing",
+    "Brand Identity & Image"
+   ],
+   "source": "System1 Social Media Content - Creator - Short form content Effectiveness 2026",
+   "url": "",
+   "edition": "2026-12-09-dr",
+   "type": "dr",
+   "date": "2026-12-09"
+  },
+  {
    "id": "7ca23e13d5",
    "theme": "ecommerce-ai",
    "section": "E-commerce & AI",
@@ -736,7 +1172,8 @@
    "connects": "",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "ChatGPT's ad business reaches $3 billion yearly run rate."
   },
   {
    "id": "75dcaa3ecd",
@@ -749,7 +1186,8 @@
    "connects": "\"Premium spending continues to rise ~ QCom, ECom is growing really fast.\" (Summary- Urban Growth, Kharcha Report). A ₹1,200 average basket, and investors doubling the value in six months, back your note's view of premium spend riding on quick commerce.",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "FirstClub seeks $100 million at a $515 million valuation."
   },
   {
    "id": "d1eb3f031f",
@@ -762,7 +1200,8 @@
    "connects": "\"AI is a multi tier cake ~ one tier is foundational model (Sarvam has it), and there are going to be other tiers: Infrastructure (Energy, Data Centre, Connectivity), Tooling, Platforms and then Applications on top.\" (Summary- Where are VCs putting their money). This is money going into the infrastructure tier of your cake, in India. It sits next to today's note on SoftBank's strain in the same layer.",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "Cortex Datacenters to invest ₹60,000 Cr in Mumbai and Pune."
   },
   {
    "id": "f05e77ff52",
@@ -775,7 +1214,8 @@
    "connects": "",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "Atomberg valued at ₹6,969 Cr in its ₹1,329.56 Cr IPO."
   },
   {
    "id": "58ee04d158",
@@ -788,7 +1228,8 @@
    "connects": "",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "Eggoz café launches with items under ₹150 and FY26 revenue at ₹180 Cr."
   },
   {
    "id": "4358af9b96",
@@ -801,7 +1242,8 @@
    "connects": "",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "SuperBottoms grows 12% to ₹94 Cr revenue."
   },
   {
    "id": "0c2a6d24c5",
@@ -814,7 +1256,8 @@
    "connects": "",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "ASCI found 312 food and beverage ads breaking its code from April to September 2026."
   },
   {
    "id": "0066cc5b78",
@@ -827,7 +1270,8 @@
    "connects": "\"Unilever: Influencer in every postcode, 50% is social media spends, new content creation machine\" (Summary- Top Mktg Moments). Your note named the \"content creation machine\"; the 12x volume and ~90% cost cut are the first hard numbers on how far it has gone.",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "Unilever creates 12 times more content at 90% lower cost."
   },
   {
    "id": "7fb9fbf8a2",
@@ -840,7 +1284,8 @@
    "connects": "",
    "edition": "2026-12-08-dr",
    "type": "dr",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "sharp": "Ferrero India targets twice the category growth in 2027."
   },
   {
    "id": "bf11ade2cc",
@@ -13249,7 +13694,8 @@
    "figure": "₹2,500 Cr QIP",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Urban Company raised ₹2,500 Cr from investors including Goldman Sachs and Norges Bank."
   },
   {
    "id": "3a834b3e8d",
@@ -13262,7 +13708,8 @@
    "figure": "₹485 Cr (~$52 Mn) Series E",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Style Union raised $52 million in Series E funding."
   },
   {
    "id": "74eb7002fc",
@@ -13275,7 +13722,8 @@
    "figure": "$47 Mn Series A ($26 Mn equity + $21 Mn debt)",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Humyn Labs raised $47 million in Series A funding."
   },
   {
    "id": "a146a183ea",
@@ -13288,7 +13736,8 @@
    "figure": "$18 Mn Series B",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Boba Bhai reports ₹68 Cr revenue, up 139%."
   },
   {
    "id": "e56d9085be",
@@ -13301,7 +13750,8 @@
    "figure": "$15 Mn Series A, first outside round since 2014",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Henfruit processes 4 crore eggs a month and raised $15 million."
   },
   {
    "id": "e7986ab88b",
@@ -13314,7 +13764,8 @@
    "figure": "$12 Mn Round not named",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "August AI helps 10 million people with a $39 monthly membership."
   },
   {
    "id": "161f740f1f",
@@ -13327,7 +13778,8 @@
    "figure": "₹110 Cr Fresh round",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Shree Anandhaas, a sweets and savouries chain, raised ₹110 Cr, posted ₹284 Cr FY25 revenue, and is valued at ₹1,908 Cr."
   },
   {
    "id": "63a5ff515f",
@@ -13340,7 +13792,8 @@
    "figure": "₹110 Cr (~$11.7 Mn) Equity",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "NEPRA raised ₹110 Cr equity via PIDG InfraCo, handles 900+ tonnes of waste daily in 4 cities, plans to boost to 1,880 tonnes."
   },
   {
    "id": "30361051ba",
@@ -13353,7 +13806,8 @@
    "figure": "$11 Mn Series B",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Botsync raises $11 million in Series B funding from IvyCap Ventures."
   },
   {
    "id": "81958b974b",
@@ -13366,7 +13820,8 @@
    "figure": "₹100 Cr First equity round",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Fatehpuria Hygiene raised ₹100 Cr from investors for expansion plans."
   },
   {
    "id": "118508e0e6",
@@ -13379,7 +13834,8 @@
    "figure": "$8 Mn (~₹75 Cr) Round not named",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Disseqt AI, HQ in Ireland with Bengaluru engineers, raised $8 million from Gresham House Ventures, partnering Infosys, Cognizant, and HCLTech to guard AI agents."
   },
   {
    "id": "b02ec170ae",
@@ -13392,7 +13848,8 @@
    "figure": "$4 Mn (~₹37 Cr) Round not named",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Soket AI raised $4 million from Bajaj Finserv's investors."
   },
   {
    "id": "c6cb84108d",
@@ -13405,7 +13862,8 @@
    "figure": "$500 Mn Series A",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Genesis AI raises $500 million Series A, reaching a $3.5 billion valuation, partners with LG CNS to ramp production of its Eno robot."
   },
   {
    "id": "30c3680708",
@@ -13418,7 +13876,8 @@
    "figure": "$280 Mn Series C",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Payhawk, a UK‑based company expense and purchasing software using AI agents, raised $280 M Series C, doubling valuation to $2 B after expanding into 33 countries."
   },
   {
    "id": "be703ec3f6",
@@ -13431,7 +13890,8 @@
    "figure": "$48.5 Mn Series A",
    "edition": "2026-11-20-dr",
    "type": "dr",
-   "date": "2026-11-20"
+   "date": "2026-11-20",
+   "sharp": "Everful ships 5 million items monthly after raising $48.5 million."
   },
   {
    "id": "8b920c106f",
@@ -19427,7 +19887,8 @@
    "url": "",
    "edition": "2026-11-12-lp",
    "type": "lp",
-   "date": "2026-11-12"
+   "date": "2026-11-12",
+   "sharp": "BYD apologised for  wrong wheel rims on some Da Tang SUVs due to a supplier coding error."
   },
   {
    "id": "22298cdb6d",
@@ -19440,7 +19901,8 @@
    "url": "",
    "edition": "2026-11-12-lp",
    "type": "lp",
-   "date": "2026-11-12"
+   "date": "2026-11-12",
+   "sharp": "DBS PayLah! app works at over 100 million China merchants."
   },
   {
    "id": "5a4fa4887d",
@@ -19453,7 +19915,8 @@
    "url": "",
    "edition": "2026-11-12-lp",
    "type": "lp",
-   "date": "2026-11-12"
+   "date": "2026-11-12",
+   "sharp": "Brazilian shoppers chase the Samsung Galaxy S25 Ultra on 11.11 and Black Friday, getting up to 12 interest‑free instalments plus Amazon coupon savings."
   },
   {
    "id": "298bfd40bb",
@@ -19466,7 +19929,8 @@
    "url": "",
    "edition": "2026-11-12-lp",
    "type": "lp",
-   "date": "2026-11-12"
+   "date": "2026-11-12",
+   "sharp": "Canva is cutting 22% of its workforce, calling its previous year the toughest yet; praised the memo and exit package, though some opposed applause."
   },
   {
    "id": "8c755f7f58",
@@ -19479,7 +19943,8 @@
    "url": "",
    "edition": "2026-11-12-lp",
    "type": "lp",
-   "date": "2026-11-12"
+   "date": "2026-11-12",
+   "sharp": "Google's November Pixel Drop adds Gemini Intelligence to the Pixel 10, Create My Widget feature, new icon styles, and Android 17 QPR2."
   },
   {
    "id": "c511ca31fa",
@@ -30824,7 +31289,8 @@
    "connects": "",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Trent will install Caffe Nero cafes inside Westside and Zudio after Starbucks negotiations collapsed."
   },
   {
    "id": "79b184b5e2",
@@ -30837,7 +31303,8 @@
    "connects": "In Meta / Instagram, you need immediate Hook whereas YouTube is where you will have a little more attention span. (Summary: Matt Swulinski, Viktor). Instagram is betting it can change that habit. Until it does, long ads still belong on YouTube.",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Instagram is testing 90‑minute videos in Brazil, with a small US test coming, while YouTube pays partners 55% of ad revenue."
   },
   {
    "id": "99f3971d38",
@@ -30850,7 +31317,8 @@
    "connects": "Eg: You are not you when you are hungry / KitKat Take A Break (Summary: WARC Multiplier Effect). Same long-running idea, new festive setting: a confirming example of sticking with one brand thought.",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Nestlé India releases a film on YouTube and Meta with VML India."
   },
   {
    "id": "9d022de55a",
@@ -30863,7 +31331,8 @@
    "connects": "",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Google Gemini features Sunil Grover in its Diwali campaign."
   },
   {
    "id": "12522d73a3",
@@ -30876,7 +31345,8 @@
    "figure": "$10 Mn Pre-Series A",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Matiks has 2.2 million users and raised $10 million."
   },
   {
    "id": "de0b74c2f6",
@@ -30889,7 +31359,8 @@
    "figure": "$9.5 Mn Seed",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "BioStack raised $9.5 million to build clinical datasets from 100 million patient records."
   },
   {
    "id": "6fe3a17d7e",
@@ -30902,7 +31373,8 @@
    "figure": "₹70 Cr ($8.5 Mn) Series A",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Rotoris sells 2,100 watches and raises $8.5 million in Series A funding."
   },
   {
    "id": "5f5c29c2c1",
@@ -30915,7 +31387,8 @@
    "figure": "$5.5 Mn Seed",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Mochatrade raised $5.5 million with a 25,000+ waitlist."
   },
   {
    "id": "b8c4037635",
@@ -30928,7 +31401,8 @@
    "figure": "₹21.15 Cr (~$2.25 Mn) Seed",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Nova Spectral AI raises $2.25 million in seed funding."
   },
   {
    "id": "bdbcc1a3e8",
@@ -30941,7 +31415,8 @@
    "figure": "₹9.7 Cr Pre-Series A",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "ReplyAll, a Bengaluru D2C brand, raised ₹9.7 Cr."
   },
   {
    "id": "e3b973ad25",
@@ -30954,7 +31429,8 @@
    "figure": "$600 Mn Series C",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Bedrock Robotics raised $600 million at a $4.1 billion valuation."
   },
   {
    "id": "f3c4722912",
@@ -30966,7 +31442,8 @@
    "url": "https://doi.org/10.1016/j.jretai.2026.09.004",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "UK stores see £3.5 million yearly sales gain from a 1-point NPS rise."
   },
   {
    "id": "9aa155eb06",
@@ -30978,7 +31455,8 @@
    "url": "https://doi.org/10.1287/mnsc.2022.01740",
    "edition": "2026-10-27-dr",
    "type": "dr",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "AI needs 37 specialist articles to reach the same accuracy as standard approaches."
   },
   {
    "id": "551fe4227a",
@@ -31082,7 +31560,8 @@
    "url": "",
    "edition": "2026-10-27-lp",
    "type": "lp",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Puducherry gives ₹1,000 to SC and ST families."
   },
   {
    "id": "e59b2dd1b0",
@@ -31095,7 +31574,8 @@
    "url": "",
    "edition": "2026-10-27-lp",
    "type": "lp",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Coopérative U's fuel volumes fell up to 40% in October."
   },
   {
    "id": "76b4d68b53",
@@ -31108,7 +31588,8 @@
    "url": "",
    "edition": "2026-10-27-lp",
    "type": "lp",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Gamm Vert closes one store on November 7."
   },
   {
    "id": "0a7ecf4d3a",
@@ -31121,7 +31602,8 @@
    "url": "",
    "edition": "2026-10-27-lp",
    "type": "lp",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Sukesan Udon launched a limited menu in 25 stores."
   },
   {
    "id": "48e818d19c",
@@ -31134,7 +31616,8 @@
    "url": "",
    "edition": "2026-10-27-lp",
    "type": "lp",
-   "date": "2026-10-27"
+   "date": "2026-10-27",
+   "sharp": "Maharashtra government challenges FSSAI's food safety system in court."
   },
   {
    "id": "dcf7ced6f0",
@@ -31394,7 +31877,8 @@
    "connects": "",
    "edition": "2026-10-26-dr",
    "type": "dr",
-   "date": "2026-10-26"
+   "date": "2026-10-26",
+   "sharp": "Swiggy's shares fell 24.5% in a week to 54.7% below IPO price."
   },
   {
    "id": "54ed2f2760",
@@ -31407,7 +31891,8 @@
    "connects": "",
    "edition": "2026-10-26-dr",
    "type": "dr",
-   "date": "2026-10-26"
+   "date": "2026-10-26",
+   "sharp": "Jio Platforms' IPO closes 22.19x subscribed."
   },
   {
    "id": "1d02aca256",
@@ -31420,7 +31905,8 @@
    "connects": "",
    "edition": "2026-10-26-dr",
    "type": "dr",
-   "date": "2026-10-26"
+   "date": "2026-10-26",
+   "sharp": "Instacart, worth over $13 billion, held early sale talks with DoorDash."
   },
   {
    "id": "a80f3414d0",
@@ -31433,7 +31919,8 @@
    "connects": "",
    "edition": "2026-10-26-dr",
    "type": "dr",
-   "date": "2026-10-26"
+   "date": "2026-10-26",
+   "sharp": "Netflix gained 24% more viewing hours in India."
   },
   {
    "id": "488be87d20",
