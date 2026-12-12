@@ -31,18 +31,27 @@ If the token is wrong or expired, the Vercel build stops with "GitHub said 401/4
 
 ## 3. Every day
 
-The only manual step is the push.
+Nothing is manual.
 
 | When | What happens | Who |
 |---|---|---|
 | 12:50 PM weekdays | The emails go out and their `.md` files are saved (already happens) | existing email tasks |
 | 1:45 PM and 6:30 PM weekdays | `sync.py --ai` updates `content/` and `public/cards.json` | Windows task (below) |
-| Any time after | **GitHub Desktop → Commit → Push** (this repo, and `daily-reader-private` if the library changed) | me |
-| About a minute later | Vercel rebuilds; the new edition is live | Vercel |
+| Straight after | `autopush.ps1` pushes `daily-reader-private` if the library changed, then this repo's sync output | Windows task |
+| About two minutes later | Vercel rebuilds; the new edition is live | Vercel |
 
 - If the PC was off, the next run catches up, because sync rebuilds from every file in the archive.
-- If there's nothing new, GitHub Desktop shows no changes, so there's nothing to push.
-- To run it by hand: `python scripts\sync.py` (add `--ai` for the sharp lines).
+- The auto-push commits only `content/data.json`, `content/ai-sharp.json` and `public/cards.json`. Code you're editing is
+  never included. If you have your own commits waiting, or GitHub has newer ones, it commits but leaves the push to you.
+- Every run writes one line to `scripts\autopush.log` (git-ignored), e.g. `library: nothing; site: pushed`.
+- To run it by hand: `python scripts\sync.py --ai`, then `powershell -ExecutionPolicy Bypass -File scripts\autopush.ps1`.
+
+**Once on a new PC: let git sign in to GitHub.** GitHub Desktop's login isn't shared with the git the task uses. Run this
+once in a terminal; it opens a browser to sign in, and the login is saved for the task:
+
+```powershell
+git -C D:\daily-reader-private fetch origin
+```
 
 ### Set up the Windows task (once)
 

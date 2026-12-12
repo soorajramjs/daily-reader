@@ -85,8 +85,9 @@ This site splits every edition into small insight cards, then lets you read them
 python scripts\sync.py
 ```
 
-Then open GitHub Desktop, commit, and push this repo. If the library changed, push the private repo too, so Vercel's next
-build pulls the new copy. A Windows scheduled task can run the sync for you; see [docs/setup.md](docs/setup.md).
+A Windows scheduled task does this every weekday after the emails go out, then runs `scripts/autopush.ps1`. That pushes the
+private library first (if it changed), then only the sync's output in this repo, and Vercel rebuilds the site. Nothing to
+do by hand. Setup and the log are in [docs/setup.md](docs/setup.md).
 
 ## Files that matter
 
@@ -94,7 +95,8 @@ build pulls the new copy. A Windows scheduled task can run the sync for you; see
 |---|---|
 | `scripts/sync.py` | Reads the email archive, makes cards, optional AI one-liners |
 | `scripts/pull-private.mjs` | Brings the private library in before dev and build (private folder, or private repo + token) |
-| `scripts/register-task.ps1` | Sets up the daily Windows task that runs the sync |
+| `scripts/register-task.ps1` | Sets up the daily Windows task that runs the sync, then the auto-push |
+| `scripts/autopush.ps1` | Pushes the sync's output (and the private library, if changed) so the site updates on its own |
 | `content/data.json` | All editions and cards (made by the sync, committed) |
 | `public/cards.json` | Slim copy used by search, Shorts and All insights |
 | `src/app/api/ask/route.ts` | The Ask box: finds matching cards, asks the switchboard |
