@@ -32,19 +32,20 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
         {r.tags.length ? ` · ${r.tags.slice(0, 6).join(", ")}` : ""}
       </p>
 
+      {/* First on the page, so the password box is never buried under the emailed cards. */}
+      {r.pointers.length > 0 && (
+        <section>
+          <h2 className="group-h">All my notes from this reading</h2>
+          <LockedNotes slug={r.slug} count={r.pointers.length} />
+        </section>
+      )}
+
       {r.notes.length > 0 && (
         <section>
           <h2 className="group-h">In the Daily Reader</h2>
           {r.notes.map((c) => (
             <CardItem key={c.id} card={c} showDate showReading={false} />
           ))}
-        </section>
-      )}
-
-      {r.pointers.length > 0 && (
-        <section>
-          <h2 className="group-h">All my notes from this reading</h2>
-          <LockedNotes slug={r.slug} count={r.pointers.length} />
         </section>
       )}
     </div>
