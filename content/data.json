@@ -12,6 +12,16 @@
  },
  "editions": [
   {
+   "id": "2026-12-12-dr",
+   "type": "dr",
+   "name": "Daily Reader",
+   "date": "2026-12-12",
+   "title": "Test edition: five notes, from Bombay Shaving to attention ceilings*",
+   "summary": "Bombay Shaving's style-first fight with Gillette, India's urban headroom, luck, love, and the attention ceiling every platform puts on an ad.",
+   "consolidated": false,
+   "count": 5
+  },
+  {
    "id": "2026-12-11-lp",
    "type": "lp",
    "name": "Launch Pad",
@@ -755,6 +765,81 @@
   }
  ],
  "cards": [
+  {
+   "id": "3be2f05bb3",
+   "theme": "my-notes",
+   "section": "Shantanu, Bombay Shaving Company",
+   "headline": "Style first beats technology first",
+   "body": "Gillete ~ technology first BSC ~ style first, color first, consumer first etc.",
+   "meaning": "",
+   "take": "",
+   "tags": [],
+   "source": "Shantanu, Bombay Shaving Company",
+   "url": "",
+   "edition": "2026-12-12-dr",
+   "type": "dr",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "d4bb5a8afb",
+   "theme": "my-notes",
+   "section": "Fluke ~ Brian Klaas",
+   "headline": "One snooze can change a life",
+   "body": "Snooze button effect ~ how much would your life change if you hadnt hit the snooze button of an alarm",
+   "meaning": "",
+   "take": "",
+   "tags": [],
+   "source": "Fluke ~ Brian Klaas",
+   "url": "",
+   "edition": "2026-12-12-dr",
+   "type": "dr",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "793b4cb04b",
+   "theme": "my-notes",
+   "section": "Orkla DHRP",
+   "headline": "India's cities still have room to grow",
+   "body": "- Headroom for further urbanization in India ~ currently only 35% of India sits in Urban ~ projected to rise & this will lead to 75% of nation's GDP",
+   "meaning": "",
+   "take": "",
+   "tags": [],
+   "source": "Orkla DHRP",
+   "url": "",
+   "edition": "2026-12-12-dr",
+   "type": "dr",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "21d683b2e7",
+   "theme": "my-notes",
+   "section": "Arthur Brooks- Meaning of Life, Big Think",
+   "headline": "Two kinds of love",
+   "body": "Types of Love: 1. Romantic Love 2. Platonic Love ~ deep deep friendship",
+   "meaning": "",
+   "take": "",
+   "tags": [],
+   "source": "Arthur Brooks- Meaning of Life, Big Think",
+   "url": "",
+   "edition": "2026-12-12-dr",
+   "type": "dr",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "27046368f4",
+   "theme": "my-notes",
+   "section": "Attention Economy ~ Karen Nelson Field",
+   "headline": "Every platform has an attention ceiling",
+   "body": "Use this concept to set realistic expectations for your creative; your ad can only stretch to the upper elastic limit of the platform it is on. Do not waste production budget trying to force prolonged engagement in a highly inelastic (fast-scroll) environment. Tailor your creative triggers to quickly reach the elastic limit of the platform without expecting it to break through established attention boundaries.",
+   "meaning": "",
+   "take": "",
+   "tags": [],
+   "source": "Attention Economy ~ Karen Nelson Field",
+   "url": "",
+   "edition": "2026-12-12-dr",
+   "type": "dr",
+   "date": "2026-12-12"
+  },
   {
    "id": "b0a2d47743",
    "theme": "ecommerce-ai",
