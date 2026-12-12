@@ -102,6 +102,10 @@ h2.group-h { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; 
   background: var(--bg); color: var(--text); resize: vertical;
 }
 .ask textarea { height: 72px; }
+.lock-input {
+  display: block; width: 100%; max-width: 280px; border: 1px solid var(--line); border-radius: 6px; padding: 8px;
+  font: inherit; font-size: 14px; background: var(--bg); color: var(--text);
+}
 .ask-big textarea { height: 90px; font-size: 16px; }
 .ask button, .ask-big button, .btn {
   margin: 6px 0; font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--text);

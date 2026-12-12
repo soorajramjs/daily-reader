@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import CardItem from "@/components/CardItem";
-import { groupBy, readings } from "@/lib/data";
+import LockedNotes from "@/components/LockedNotes";
+import { readings } from "@/lib/data";
 
 export const dynamicParams = false;
 
@@ -18,8 +19,6 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const r = readings().find((x) => x.slug === slug);
   if (!r) notFound();
-  const sections = groupBy(r.pointers, (p) => p.s);
-  const hasSections = sections.length > 1;
 
   return (
     <div className="page narrow">
@@ -45,19 +44,7 @@ export default async function ReadingPage({ params }: { params: Promise<{ slug: 
       {r.pointers.length > 0 && (
         <section>
           <h2 className="group-h">All my notes from this reading</h2>
-          {sections.map(([sec, ps]) => (
-            <div key={sec || "_"}>
-              {hasSections && sec && <h3 className="sub-h">{sec}</h3>}
-              <ol className="pointers">
-                {ps.map((p, i) => (
-                  <li key={i}>
-                    <div className="ptext">{p.t}</div>
-                    {p.g.length > 0 && <div className="src">{p.g.slice(0, 4).join(" · ")}</div>}
-                  </li>
-                ))}
-              </ol>
-            </div>
-          ))}
+          <LockedNotes slug={r.slug} count={r.pointers.length} />
         </section>
       )}
     </div>

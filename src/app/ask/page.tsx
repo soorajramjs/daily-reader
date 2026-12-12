@@ -8,8 +8,8 @@ export default function AskPage() {
     <div className="page narrow">
       <h1>Ask the archive</h1>
       <p className="lede">
-        Ask anything. The answer uses only what&rsquo;s here: the Daily Reader editions and my whole reading library, and
-        links back to each item it used.
+        Ask anything. The answer uses only what&rsquo;s here: the Daily Reader editions, plus my reading notes once
+        they&rsquo;re unlocked, and links back to each item it used.
       </p>
       <Suspense fallback={null}>
         <AskClient />

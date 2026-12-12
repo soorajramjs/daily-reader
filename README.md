@@ -43,7 +43,7 @@ This site splits every edition into small insight cards, then lets you read them
 ## Caveats
 
 - **The emails are the source.** Cards are cut from my emails and keep their wording. Check the linked article before quoting a number.
-- **My reading notes are included.** "From my notes" quotes my own reading library word for word, with what each note means. They are my pointers from books, reports and talks, not the works themselves.
+- **My reading notes are behind a password.** "From my notes" cards (the ones already emailed) are open to everyone. The full library, every note from every reading, is mine: it is not in this repo, and on the site it opens only with a password. They are my pointers from books, reports and talks, not the works themselves.
 - **Formats changed over time.** The early editions used five different layouts. The parser handles all of them, but a few cards from October read rougher.
 - **AI is optional.** Without a switchboard key, the site still works fully. Only the Ask box and the one-line Shorts rewrites stay off.
 
@@ -53,7 +53,12 @@ This site splits every edition into small insight cards, then lets you read them
 
 1. The emails are written and archived as `.md` files (outside this repo).
 2. `scripts/sync.py` reads that folder, splits each edition into cards and writes `content/data.json` and `public/cards.json`.
-3. I push from GitHub Desktop. Vercel rebuilds the static site in about a minute.
+   It also exports my tagged reading library as `library.json` into a **private companion repo**, never into this one.
+3. Before every build, `scripts/pull-private.mjs` brings `library.json` in: from the private folder on my PC, or on Vercel
+   from the private GitHub repo with a read-only token. The copy is git-ignored, so the public repo only ever holds the script.
+4. The site is static, except "All my notes", which is fetched from `/api/notes` only after the password sets a cookie.
+   The notes are never baked into a page. Ask uses them too, but only for an unlocked browser.
+5. I push from GitHub Desktop. Vercel rebuilds the site in about a minute.
 
 ## What you get
 
@@ -64,8 +69,8 @@ This site splits every edition into small insight cards, then lets you read them
 | **Themes** | One consolidated page per theme across all editions, by month, with sub-filters |
 | **All insights** | Every card in one list: search it, or filter by theme, email and month |
 | **Shorts** | One insight at a time, swipe or arrow keys, shuffled each visit |
-| **More of own readings** | My whole reading library: 121 books, reports, talks and papers, every note in my own words |
-| **Ask** | A question box that answers only from the cards and cites them (needs a switchboard key) |
+| **More of own readings** | My whole reading library: 121 books, reports, talks and papers. Names, tags, counts and emailed notes are open; every note in my own words opens with a password |
+| **Ask** | A question box that answers only from the cards, plus my notes once unlocked, and cites them (needs a switchboard key) |
 | **Full edition** | Every card from a single email, grouped by section |
 | **Dark mode** | Follows your system setting |
 
@@ -80,17 +85,20 @@ This site splits every edition into small insight cards, then lets you read them
 python scripts\sync.py
 ```
 
-Then open GitHub Desktop, commit, and push. A Windows scheduled task can run the sync for you; see [docs/setup.md](docs/setup.md).
+Then open GitHub Desktop, commit, and push this repo. If the library changed, push the private repo too, so Vercel's next
+build pulls the new copy. A Windows scheduled task can run the sync for you; see [docs/setup.md](docs/setup.md).
 
 ## Files that matter
 
 | File | What it does |
 |---|---|
 | `scripts/sync.py` | Reads the email archive, makes cards, optional AI one-liners |
+| `scripts/pull-private.mjs` | Brings the private library in before dev and build (private folder, or private repo + token) |
 | `scripts/register-task.ps1` | Sets up the daily Windows task that runs the sync |
 | `content/data.json` | All editions and cards (made by the sync, committed) |
 | `public/cards.json` | Slim copy used by search, Shorts and All insights |
 | `src/app/api/ask/route.ts` | The Ask box: finds matching cards, asks the switchboard |
+| `src/lib/notes-lock.ts`, `src/app/api/notes/` | The password lock on "All my notes" (`NOTES_PASSWORD`) |
 | `src/lib/data.ts` | Helpers the pages use to read the data |
 
 ## License

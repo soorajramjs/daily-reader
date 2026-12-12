@@ -49,3 +49,6 @@ scripts/*.log
 
 .vercel
 .env*
+
+# private: pulled in at build time by scripts/pull-private.mjs, never committed
+content/library.json

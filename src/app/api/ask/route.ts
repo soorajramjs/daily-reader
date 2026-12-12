@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { cards, readings, THEMES, TYPE_NAME } from "@/lib/data";
+import { unlocked } from "@/lib/notes-lock";
 
 export const runtime = "nodejs";
 
@@ -80,10 +81,10 @@ function words(question: string): string[] {
 }
 
 /** Rare words count more than common ones (e.g. "rural" beats "india"). */
-function retrieve(question: string): Doc[] {
+function retrieve(question: string, withLibrary: boolean): Doc[] {
   const ws = words(question);
   if (!ws.length) return [];
-  const all = index();
+  const all = withLibrary ? index() : index().filter((d) => d.kind === "email");
   const idf = new Map(ws.map((w) => [w, Math.log(1 + all.length / (1 + all.filter((d) => d.hay.includes(w)).length))]));
   const scored = all
     .map((d) => {
@@ -100,7 +101,7 @@ function retrieve(question: string): Doc[] {
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score);
   const pick = (kind: Doc["kind"], n: number) => scored.filter((x) => x.d.kind === kind).slice(0, n).map((x) => x.d);
-  // a balance of emailed items (dated, sourced) and my own reading notes (deeper context)
+  // a balance of emailed items (dated, sourced) and my own reading notes (deeper context, only when unlocked)
   return [...pick("email", 6), ...pick("library", 8)];
 }
 
@@ -118,7 +119,7 @@ export async function POST(req: Request) {
   const q = (question ?? "").trim().slice(0, 400);
   if (q.length < 4) return NextResponse.json({ error: "empty", message: "Ask a fuller question." }, { status: 400 });
 
-  const found = retrieve(q);
+  const found = retrieve(q, unlocked(req));
   if (!found.length) {
     return NextResponse.json({
       answer: "Nothing in the editions or my readings covers this. Try different words, or search All insights.",

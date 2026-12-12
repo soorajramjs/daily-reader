@@ -1,7 +1,7 @@
 """Daily Reader sync.
 
 Reads the three email archives (Daily Reader, Launch Pad, Commodity Watch) from the
-Digest Tracker folder, splits every edition into insight cards and writes JSON into
+archive folder (DR_SOURCE), splits every edition into insight cards and writes JSON into
 content/. It only READS the source folder; it never writes there.
 
     python scripts/sync.py            # parse everything, write content/
@@ -38,6 +38,8 @@ for _env in (ROOT / ".env.local", ROOT / ".env"):
 if not os.environ.get("DR_SOURCE"):
     sys.exit("Set DR_SOURCE in .env.local to the folder holding Archive, Launch Pad and Commodity Watch.")
 SOURCE = Path(os.environ["DR_SOURCE"])
+# The private companion folder (see scripts/pull-private.mjs). Default: daily-reader-private, two levels up.
+PRIVATE = Path(os.environ.get("PRIVATE_DIR") or ROOT.parent.parent / "daily-reader-private")
 
 FOLDERS = {"dr": "Archive", "lp": "Launch Pad", "cw": "Commodity Watch"}
 EDITION_NAMES = {"dr": "Daily Reader", "lp": "Launch Pad", "cw": "Commodity Watch"}
@@ -772,8 +774,11 @@ def export_library() -> None:
         out.append({"name": name, "kind": TYPE_LABELS.get(kind, kind or "Other"), "added": f.get("modified", ""),
                     "tags": top, "pointers": pointers})
     out.sort(key=lambda r: (-len(r["pointers"]), r["name"].lower()))
-    (CONTENT / "library.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"Wrote content/library.json: {len(out)} readings, {sum(len(r['pointers']) for r in out)} notes.")
+    # The library is private: it goes to the private folder (its own private repo), never into this repo.
+    # scripts/pull-private.mjs copies it into content/ (git-ignored) before every dev run and build.
+    PRIVATE.mkdir(parents=True, exist_ok=True)
+    (PRIVATE / "library.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Wrote library.json to the private folder: {len(out)} readings, {sum(len(r['pointers']) for r in out)} notes.")
 
 
 def link_notes_to_library(cards: list[dict]) -> None:
@@ -869,7 +874,9 @@ def main() -> None:
     for e in editions:
         e.pop("file", None)
     data = {"themes": THEMES, "editions": editions, "cards": cards}
-    (CONTENT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    # The emails sometimes name my own tracker file; the site says it generically.
+    text = re.sub(r"your [A-Z]\w+ Tracker", "the funding tracker", json.dumps(data, ensure_ascii=False, indent=1))
+    (CONTENT / "data.json").write_text(text, encoding="utf-8")
     slim = [{"id": c["id"], "d": c["date"], "t": c["theme"], "e": c["edition"], "y": c["type"],
              "h": c["headline"], "b": c.get("body", "")[:400], "s": c.get("source", ""), "u": c.get("url", ""),
              "x": c.get("sharp", ""), "k": c.get("take", "")[:300], "f": c.get("figure", ""), "c": c.get("section", ""),
