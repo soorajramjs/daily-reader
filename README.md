@@ -26,6 +26,10 @@
 
 <br>
 
+> **Want the full code?** [Message me on LinkedIn](https://www.linkedin.com/in/sooraj-ram-4a206a162), more than happy to share it.<br>
+> I'd rather teach people than feed bots that copy code in bulk, some of it to train AI, and credit no one.<br>
+> So this came through my gateway: the idea is open to everyone, the code goes person to person.
+
 ## What is this
 
 Every weekday I get emails I built for myself: **The Daily Reader** (news, funding, research), **The Launch Pad** (what the
